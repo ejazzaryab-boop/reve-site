@@ -13,24 +13,20 @@ related_guides = ["can-clue-track-peptides", "peptide-and-cycle-tracking-glossar
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
 faq_heading = "Questions about logging this in Flo"
 summary = """
-**No, Flo has no peptide or medication dose log, and its medication log is birth control.** The types are a pill, a ring, a patch, an injection, an IUD, or an implant. You turn on a reminder, and for the pill you mark it taken on time. Flo logs more than 80 symptoms and events, and predicts your period, ovulation, and fertile days. Revé logs the dose, the time, the schedule, a reminder, and the cycle phase on each entry.
+**No. Flo has no peptide or dose log. Its medication logging is built around birth control, and its reminders cover birth control, medication, or a habit, with no field for a dose.** The types are a pill, a ring, a patch, an injection, an IUD, or an implant. You turn on a reminder, and for the pill you mark it taken on time. Flo logs more than 80 symptoms and events, and predicts your period, ovulation, and fertile days. Revé logs the dose, the time, the schedule, a reminder, and the cycle phase on each entry.
 """
 
 [[faq]]
-q = "Can I log emergency contraception in Flo?"
-a = "No. Flo's birth control article says that, at the moment, there is no option to log emergency contraception in the app."
+q = "Can I log an injection in Flo?"
+a = "Yes. Flo lists an injection among its birth control types: a pill, a ring, a patch, an injection, an IUD, or an implant. Flo's glossary describes the reminder as one to get an injection. The injection type is a contraceptive injection, and there is no field for a dose."
 
 [[faq]]
-q = "Why did my fertile window disappear in Flo?"
-a = "Once you turn on contraception reminders, Flo hides the fertile window and ovulation predictions. A copper IUD is the exception. Ovulation stays on the calendar as a gray circle. Flo's glossary says the app then treats you as using birth control and adjusts predictions and content."
+q = "Can Flo remind me to take something that isn't birth control?"
+a = "Yes. Flo's free version can also remind you if you take medication, or if you are building a new habit, such as drinking more water. Medication and lifestyle notifications can be turned on or off under Menu, then Reminders."
 
 [[faq]]
-q = "Do I have to be 18 to log birth control in Flo?"
-a = "Yes. Flo says logging that you have taken your birth control is available for users who are 18 or older."
-
-[[faq]]
-q = "What does Flo Premium add?"
-a = "Cycle patterns, expert videos and articles, unlimited Health Assistant chats, a Symptom Checker, and on iPhone a doctor's report of the last six months that you can email or print. The Symptom Checker covers polycystic ovary syndrome and endometriosis. Flo's help article says it is not available in the United Kingdom or the European Union, and the US listing also excludes Iceland, Liechtenstein, Norway, and Switzerland."
+q = "Can I use Flo and Revé together?"
+a = "Yes. They are separate apps. Use Flo for period, ovulation, and fertile day predictions. Use Revé to log the dose, the time, and the schedule, with a dose reminder and the cycle phase on each entry."
 
 [[faq]]
 q = "Where are the prices?"
