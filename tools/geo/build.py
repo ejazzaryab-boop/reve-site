@@ -490,11 +490,13 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
             f'            <li><a href="{e(s["url"])}" rel="noopener">{e(s["title"])}</a>'
             f'{", " + e(s["publisher"]) if s.get("publisher") else ""}'
             f'{" (" + e(s["note"]) + ")" if s.get("note") else ""}</li>' for s in sources)
+        # One "Checked …" stamp near the top (the lede). This flag drops the repeat above sources.
+        checked = "" if g.get("omit_sources_date") else f"Checked {fmt_date(g['updated'])}. "
         sources_html = f"""
       <section id="sources" class="wrap narrow content-section sources" aria-labelledby="sources-title">
         <span class="eyebrow">Sources</span>
         <h2 id="sources-title" class="serif-head">Where these facts come from</h2>
-        <p class="body-copy">Checked {fmt_date(g['updated'])}. Labels and listings change; if something here no longer matches the source, the source wins. Tell us at <a href="mailto:zareef@usereve.com">zareef@usereve.com</a>.</p>
+        <p class="body-copy">{checked}Labels and listings change; if something here no longer matches the source, the source wins. Tell us at <a href="mailto:zareef@usereve.com">zareef@usereve.com</a>.</p>
         <ol class="sources-list">
 {items}
         </ol>

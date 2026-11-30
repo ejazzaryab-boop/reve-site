@@ -178,6 +178,7 @@ Verify every drug fact against the current label before writing.
 - ☑ cycle-phase-calculator (exists)
 - ☐ **Backup-contraception window calculator**: enter the first tirzepatide dose and each increase date, get the 4-week windows on a calendar. Pure label arithmetic, useful, and nobody has it. Link it from the birth-control guide.
 - ☐ Printable injection-site rotation log
+- ☑ Printable cycle phase calendar (`printable-cycle-phase-calendar`): a blank one-page sheet where the reader writes the cycle day, the phase, and their own entries. Published Nov 30, 2026.
 - ☒ **Peptide reconstitution calculator: decide deliberately.** It's the highest-volume tool query in the niche, but it's dosing math, mostly for research-use-only compounds, on a women's health brand. My recommendation is to skip it.
 
 ### E. Own data (his most-cited format; start now, it compounds)
