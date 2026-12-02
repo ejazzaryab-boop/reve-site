@@ -18,7 +18,7 @@ summary = """
 
 [[faq]]
 q = "Can I log an injection in Flo?"
-a = "Yes. Flo lists an injection among its birth control types: a pill, a ring, a patch, an injection, an IUD, or an implant. Flo's glossary describes the reminder as one to get an injection. The injection type is a contraceptive injection, and there is no field for a dose."
+a = "Only a contraceptive injection. Flo lists an injection among its birth control types: a pill, a ring, a patch, an injection, an IUD, or an implant. Flo's glossary describes the reminder as one to get an injection. The injection type is a contraceptive injection, and there is no field for a dose."
 
 [[faq]]
 q = "Can Flo remind me to take something that isn't birth control?"
