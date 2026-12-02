@@ -31,11 +31,11 @@ a = "This sheet does not pick the next spot. Write the code for an area you used
 
 [[faq]]
 q = "How do I know which cycle phase to write?"
-a = "Write menstrual, follicular, ovulatory, or luteal only if that is the word you already use for that day. This sheet does not calculate a phase or assign one to a date. The cycle phase calculator is a separate page."
+a = "Use the [cycle phase calculator](/cycle-phase-calculator/) to estimate the phase for a date, or the phase your own tracking shows."
 
 [[faq]]
 q = "Does the Revé app include this body map?"
-a = "No. The US App Store listing describes cycle phase tags, mood, energy, sleep, appetite, changes you notice, measurements, and progress photos. It does not describe an injection site field or a body map. This page is the paper record."
+a = "No. Revé logs the dose, time and schedule with the cycle phase on each entry. Use this sheet alongside it to track sites."
 
 [[faq]]
 q = "What paper size should I choose?"
@@ -141,7 +141,7 @@ That passage is quoted from MedlinePlus. Follow your clinician's instructions. T
 <div class="site-sheet">
 <p class="sheet-kicker">Revé. Personal record.</p>
 <h2 class="sheet-title">Front and back site map</h2>
-<p class="sheet-lead">Left and right mean your own left and right. On each drawing, your left is on the right side of the page, as in a mirror. The dot on the front is the navel. It is not a code. U1 and U2 are the same codes on both drawings.</p>
+<p class="sheet-lead">Left and right mean your own left and right. On the front drawing, your left is on the right side of the page, as if you're facing someone. On the back drawing, your left is on the left side of the page, as if you're standing behind them. The dot on the front is the navel. It is not a code. U1 and U2 are the same codes on both drawings.</p>
 <div class="site-maps">
 <figure class="site-map">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 520" role="img" aria-labelledby="front-title front-desc">
@@ -176,25 +176,25 @@ That passage is quoted from MedlinePlus. Follow your clinician's instructions. T
 <figure class="site-map">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 520" role="img" aria-labelledby="back-title back-desc">
 <title id="back-title">Back body map with site codes</title>
-<desc id="back-desc">A simple back view. Your right is on the left side of the drawing. U2 and U1 are the same upper arm codes as on the front. B2 is the upper back on your right. B1 is the upper back on your left. G2 is the upper buttock on your right. G1 is the upper buttock on your left.</desc>
+<desc id="back-desc">A simple back view. Your left is on the left side of the drawing. U1 and U2 are the same upper arm codes as on the front. B1 is the upper back on your left. B2 is the upper back on your right. G1 is the upper buttock on your left. G2 is the upper buttock on your right.</desc>
 <rect width="300" height="520" fill="#ffffff"/>
 <text x="150" y="22" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="13" fill="#5A5247">BACK</text>
-<text x="16" y="44" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="11" fill="#211D17">Your right</text>
-<text x="284" y="44" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="11" fill="#211D17">Your left</text>
+<text x="16" y="44" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="11" fill="#211D17">Your left</text>
+<text x="284" y="44" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="11" fill="#211D17">Your right</text>
 <circle cx="150" cy="78" r="26" fill="#ffffff" stroke="#211D17" stroke-width="1.5"/>
 <rect x="58" y="118" width="44" height="148" rx="16" fill="#ffffff" stroke="#211D17" stroke-width="1.5"/>
 <rect x="198" y="118" width="44" height="148" rx="16" fill="#ffffff" stroke="#211D17" stroke-width="1.5"/>
-<text x="80" y="198" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="14" font-weight="600" fill="#034F32">U2</text>
-<text x="220" y="198" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="14" font-weight="600" fill="#034F32">U1</text>
+<text x="80" y="198" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="14" font-weight="600" fill="#034F32">U1</text>
+<text x="220" y="198" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="14" font-weight="600" fill="#034F32">U2</text>
 <rect x="108" y="112" width="84" height="200" rx="18" fill="#ffffff" stroke="#211D17" stroke-width="1.5"/>
 <rect x="116" y="150" width="32" height="52" fill="#F4F7F4" stroke="#034F32" stroke-width="1.25"/>
 <rect x="152" y="150" width="32" height="52" fill="#F4F7F4" stroke="#034F32" stroke-width="1.25"/>
 <rect x="116" y="230" width="32" height="64" fill="#F4F7F4" stroke="#034F32" stroke-width="1.25"/>
 <rect x="152" y="230" width="32" height="64" fill="#F4F7F4" stroke="#034F32" stroke-width="1.25"/>
-<text x="132" y="180" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="13" font-weight="600" fill="#034F32">B2</text>
-<text x="168" y="180" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="13" font-weight="600" fill="#034F32">B1</text>
-<text x="132" y="266" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="13" font-weight="600" fill="#034F32">G2</text>
-<text x="168" y="266" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="13" font-weight="600" fill="#034F32">G1</text>
+<text x="132" y="180" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="13" font-weight="600" fill="#034F32">B1</text>
+<text x="168" y="180" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="13" font-weight="600" fill="#034F32">B2</text>
+<text x="132" y="266" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="13" font-weight="600" fill="#034F32">G1</text>
+<text x="168" y="266" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, sans-serif" font-size="13" font-weight="600" fill="#034F32">G2</text>
 <rect x="112" y="330" width="34" height="148" rx="14" fill="#ffffff" stroke="#211D17" stroke-width="1.5"/>
 <rect x="154" y="330" width="34" height="148" rx="14" fill="#ffffff" stroke="#211D17" stroke-width="1.5"/>
 </svg>
@@ -302,6 +302,6 @@ Phase words are also in the [cycle tracking glossary](/guides/peptide-and-cycle-
 
 ## On your phone
 
-[Revé's US App Store listing](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) says each check-in and each measurement is tagged with your cycle phase. You can record mood, energy, sleep, appetite, and changes you notice, and you can compare logs phase by phase and cycle to cycle. The listing does not describe an injection site field or a body map. This page is the paper record.
+[Revé's US App Store listing](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) says each check-in and each measurement is tagged with your cycle phase. You can record mood, energy, sleep, appetite, and changes you notice, and you can compare logs phase by phase and cycle to cycle. This page is the paper record.
 
 For other notes on paper, use the [cycle log template](/peptide-and-cycle-log-template/). Lines you may want at a visit are on [notes for your clinician](/notes-for-your-clinician/). How a log sits next to the menstrual cycle is on the [menstrual cycle tracker](/peptide-menstrual-cycle-tracker/) page.
