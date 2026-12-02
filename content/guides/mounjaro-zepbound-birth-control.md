@@ -5,9 +5,9 @@ h1 = "Mounjaro, Zepbound and the pill: *the 4-week rule*"
 crumb = "Tirzepatide & birth control"
 category = "GLP-1s & contraception"
 description = "Tirzepatide's label says pill users should add a barrier method or switch for 4 weeks after starting and after each dose increase. Why, and how Ozempic differs."
-lede = "The tirzepatide label has a specific instruction for people on oral birth control. Here's what it says, why it's there, how the windows add up during titration, and why semaglutide's label is different."
+lede = "Checked Nov 30, 2026. The tirzepatide label has a specific instruction for people on oral birth control. Here's what it says, why it's there, how the windows add up during titration, and why semaglutide's label is different."
 published = 2026-11-18
-updated = 2026-11-18
+updated = 2026-11-30
 about = ["Tirzepatide", "Oral contraceptives", "Drug interaction", "GLP-1 receptor agonist"]
 related_guides = ["peptide-and-cycle-tracking-glossary", "best-glp-1-and-peptide-tracker-apps-for-women"]
 related_pages = ["/glp-1-tracker-for-women/"]
@@ -51,11 +51,6 @@ url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s042lbl.p
 title = "Mounjaro (tirzepatide) prescribing information"
 publisher = "U.S. FDA"
 url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215866s034lbl.pdf"
-
-[[sources]]
-title = "Can adults with type 2 diabetes taking Mounjaro also take oral contraceptives?"
-publisher = "Eli Lilly Medical Information"
-url = "https://medical.lilly.com/us/products/answers/can-adults-with-type-2-diabetes-taking-mounjaro-also-take-oral-contraceptives-200617"
 
 [[sources]]
 title = "Can Zepbound (tirzepatide) be used with oral contraceptives or hormone replacement therapy?"

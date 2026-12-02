@@ -490,11 +490,20 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
             f'            <li><a href="{e(s["url"])}" rel="noopener">{e(s["title"])}</a>'
             f'{", " + e(s["publisher"]) if s.get("publisher") else ""}'
             f'{" (" + e(s["note"]) + ")" if s.get("note") else ""}</li>' for s in sources)
+        # One stamp per page. If the lede already starts with "Checked ", do not
+        # repeat it above the source list.
+        if str(g.get("lede") or "").lstrip().startswith("Checked "):
+            checked_line = ""
+        else:
+            checked_line = (
+                f'\n        <p class="body-copy">Checked {fmt_date(g["updated"])}. '
+                f'Labels and listings change; if something here no longer matches the source, the source wins. '
+                f'Tell us at <a href="mailto:zareef@usereve.com">zareef@usereve.com</a>.</p>'
+            )
         sources_html = f"""
       <section id="sources" class="wrap narrow content-section sources" aria-labelledby="sources-title">
         <span class="eyebrow">Sources</span>
-        <h2 id="sources-title" class="serif-head">Where these facts come from</h2>
-        <p class="body-copy">Checked {fmt_date(g['updated'])}. Labels and listings change; if something here no longer matches the source, the source wins. Tell us at <a href="mailto:zareef@usereve.com">zareef@usereve.com</a>.</p>
+        <h2 id="sources-title" class="serif-head">Where these facts come from</h2>{checked_line}
         <ol class="sources-list">
 {items}
         </ol>
