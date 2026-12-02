@@ -170,14 +170,14 @@ Verify every drug fact against the current label before writing.
 - ☐ `shotsy-alternatives-for-women`
 - ☒ `best-peptide-tracker-for-women`: dropped Nov 20, 2026. A standalone page would compete with best-glp-1-and-peptide-tracker-apps-for-women. See Parked.
 - ☐ `reve-vs-back2me`, `reve-vs-meagain`, `reve-vs-steady`: honest, from their listings
-- ☐ `can-flo-track-glp-1-shots`: check the app first; answer yes or no plainly
+- ☑ `can-flo-track-peptides`: no peptide log and no medication dose log. Flo's documented medication log is birth control (pill, ring, patch, injection, IUD, implant), plus symptom logging. Guide published Nov 28, 2026. This line used to be labeled `can-flo-track-glp-1-shots`.
 - ☑ `can-clue-track-peptides`: no built-in peptide log; custom tags and Clue Plus daily notes are the hand log Clue documents. Guide published Nov 25, 2026.
 - ☐ `glp-1-tracker-apps-for-android`: honest page even though Revé is iPhone-only. It earns trust and links.
 
 ### D. Tools (his CPM calculator equivalent)
 - ☑ cycle-phase-calculator (exists)
 - ☐ **Backup-contraception window calculator**: enter the first tirzepatide dose and each increase date, get the 4-week windows on a calendar. Pure label arithmetic, useful, and nobody has it. Link it from the birth-control guide.
-- ☐ Printable injection-site rotation log
+- ☑ Printable injection-site rotation log (`printable-injection-site-rotation-log`). Guide published Nov 29, 2026.
 - ☑ Printable cycle phase calendar (`printable-cycle-phase-calendar`): a blank one-page sheet where the reader writes the cycle day, the phase, and their own entries. Published Nov 30, 2026.
 - ☒ **Peptide reconstitution calculator: decide deliberately.** It's the highest-volume tool query in the niche, but it's dosing math, mostly for research-use-only compounds, on a women's health brand. My recommendation is to skip it.
 

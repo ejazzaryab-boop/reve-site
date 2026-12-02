@@ -14,9 +14,9 @@ related_guides = ["peptide-and-cycle-tracking-glossary", "can-clue-track-peptide
 related_pages = ["/cycle-phase-calculator/", "/peptide-and-cycle-log-template/", "/peptide-menstrual-cycle-tracker/"]
 faq_heading = "Questions about this calendar"
 cta_heading = "Your check-ins, tagged to your cycle."
-boundary = "This page is general information, not medical advice. The calendar is a blank log. It does not assign a phase, recommend a dose, or tell you to change what you do. Talk with a clinician about your own care."
+boundary = "This page is general information, not medical advice. The calendar is a blank log you fill in yourself. Talk with a clinician about your own care."
 summary = """
-A blank calendar for one menstrual cycle has 38 rows on a single page. You write the cycle day, the phase, what you logged, mood, energy, sleep, appetite, and notes. The Office on Women's Health counts day 1 as the first day of bleeding and calls periods regular when they usually come every 24 to 38 days. The sheet does not fill in a phase, and it does not tell you what to do.
+A blank calendar for one menstrual cycle has 38 rows on a single page. You write the cycle day, the phase, what you logged, mood, energy, sleep, appetite, and notes. The Office on Women's Health counts day 1 as the first day of bleeding and calls periods regular when they usually come every 24 to 38 days.
 """
 
 [[faq]]
@@ -25,11 +25,11 @@ a = "Leave the extra rows blank. Day 1 is still the first day of bleeding, and y
 
 [[faq]]
 q = "What if I do not know which phase word to write?"
-a = "Leave the cell blank, or write the word you already use. The cycle phase calculator can estimate a label from a start date and a usual length. You copy that word over yourself. This sheet does not calculate it, and it does not confirm that ovulation happened."
+a = "Leave the cell blank, or write the word you already use. The cycle phase calculator can estimate a label from a start date and a usual length. You copy that word over yourself."
 
 [[faq]]
 q = "Should I change what I do because of the phase I wrote?"
-a = "No. The phase cell is a label so you can read one cycle next to a later one. This page does not tell you what to take, what to eat, or how to spend the day. Talk with a clinician about your own care."
+a = "No. The phase cell is a label so you can read one cycle next to a later one. Talk with a clinician about your own care."
 
 [[faq]]
 q = "Does this website save what I write?"
@@ -66,7 +66,7 @@ note = "US listing. Mood, energy, sleep, appetite, and cycle phase on each dose,
 
 ## The blank page
 
-Print the sheet below. It is one cycle, with 38 empty rows. Each row has a cell for the cycle day, the phase, what you logged, mood, energy, sleep, appetite, and notes. You write every cell. The page does not number the days or name the phases for you.
+Print the sheet below. It is one cycle, with 38 empty rows. Each row has a cell for the cycle day, the phase, what you logged, mood, energy, sleep, appetite, and notes. You write every cell.
 
 <style>
 .cycle-sheet { margin: 8px 0 28px; }
@@ -201,7 +201,7 @@ Four words show up for the same cycle. The cells on the sheet stay empty until y
 
 The Office on Women's Health says a typical cycle is 28 days, and that periods are still regular when they usually come every 24 to 38 days. Length can change from month to month. The sheet has 38 rows so that span fits on one page. A shorter cycle leaves rows empty.
 
-Those two ways of naming the bleeding days are both in the sources. NICHD calls the bleeding the menstrual phase. Mesen and Young start the follicular phase on the first day of bleeding and run it to ovulation, then call the rest the luteal phase. Write the word you use. The [cycle phase calculator](/cycle-phase-calculator/) can estimate a label from a start date and a usual length, for notes. Copy the word across if you want it. This sheet does not calculate it.
+Those two ways of naming the bleeding days are both in the sources. NICHD calls the bleeding the menstrual phase. Mesen and Young start the follicular phase on the first day of bleeding and run it to ovulation, then call the rest the luteal phase. Write the word you use. The [cycle phase calculator](/cycle-phase-calculator/) can estimate a label from a start date and a usual length, for notes. Copy the word across if you want it.
 
 ## The columns you write
 
@@ -219,7 +219,7 @@ The [peptide and cycle log template](/peptide-and-cycle-log-template/) is a diff
 
 ## The same check-ins on iPhone
 
-Revé's US App Store listing says you can record mood, energy, sleep, appetite, and changes you notice. Every dose you log is tagged with your cycle phase, and the listing includes supplements among the doses you log. Each check-in and each measurement is tagged the same way. You can compare those logs phase by phase and cycle to cycle. This paper page does not connect to the app. Copy a line onto a row if you want it on paper. The [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/) page describes that log.
+Revé's US App Store listing says you can record mood, energy, sleep, appetite, and changes you notice. Every dose you log is tagged with your cycle phase, and the listing includes supplements among the doses you log. Each check-in and each measurement is tagged the same way. You can compare those logs phase by phase and cycle to cycle. Copy a line onto a row if you want it on paper. The [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/) page describes that log.
 
 ## How the page prints
 
