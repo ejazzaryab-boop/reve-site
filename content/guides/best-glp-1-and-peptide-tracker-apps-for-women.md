@@ -17,20 +17,19 @@ There is no single best app. It depends on what you take and whether your menstr
 
 - **GLP-1 shots only:** Shotsy is the most widely used dedicated GLP-1 tracker (about 2.5 million installs and a 4.82-star average from roughly 50,000 ratings, per AppGoblin estimates).
 - **All-in-one with food logging, or Android:** MeAgain.
-- **GLP-1 plus your menstrual cycle:** Back2Me is built for women on GLP-1s and includes cycle tracking. Foodose, previously listed as Steady, is for women and men, and for women it includes a plan that follows your cycle.
+- **GLP-1 plus your menstrual cycle:** Back2Me is built for women on GLP-1s and includes cycle tracking. Foodose is for women and men, and for women it includes a plan that follows your cycle.
 - **Peptides, supplements and GLP-1s, with every entry tagged to cycle phase:** Revé (iPhone).
 - **Peptides and GLP-1 medications on iPhone, stored on the device with no account:** Protocol Her.
 - **Peptides with cycle-phase context, listed as free on iPhone and iPad:** Peptide Glow Up. Its listing does not mention GLP-1 medications.
-- **Research-peptide protocols with vials and site rotation:** These apps plan peptide on/off schedules, which are not menstrual cycles. PeptidePilot's US App Store listing is no longer available.
 """
 
 [[faq]]
 q = "What is the best GLP-1 tracker app for women?"
-a = "If you only need injection and side-effect logs, Shotsy is the most widely used. If you want your menstrual cycle in the same timeline as your doses, look at Back2Me, or at Revé if you also track peptides or supplements. Foodose, previously listed as Steady, is for women and men and includes a plan that follows your cycle for women."
+a = "If you only need injection and side-effect logs, Shotsy is the most widely used. If you want your menstrual cycle in the same timeline as your doses, look at Back2Me, or at Revé if you also track peptides or supplements. Foodose is for women and men and includes a plan that follows your cycle for women."
 
 [[faq]]
 q = "Which tracker apps log both GLP-1 doses and the menstrual cycle?"
-a = "Among the apps on this page, Back2Me, Protocol Her, and Revé say they track the menstrual cycle alongside GLP-1 doses. Foodose, previously listed as Steady, includes a plan that follows your cycle for women. Revé tags every dose, check-in and measurement with cycle day and phase automatically."
+a = "Among the apps on this page, Back2Me, Protocol Her, and Revé say they track the menstrual cycle alongside GLP-1 doses. Foodose includes a plan that follows your cycle for women. Revé tags every dose, check-in and measurement with cycle day and phase automatically."
 
 [[faq]]
 q = "Is a peptide 'cycle' the same as a menstrual cycle?"
@@ -78,18 +77,11 @@ url = "https://apps.apple.com/us/app/id6753613121"
 title = "Foodose: GLP-1 Diet & Dose on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/foodose-glp-1-diet-dose/id6766828479"
-note = "Previously listed as Steady. Same App Store id 6766828479."
 
 [[sources]]
 title = "GLP-1 Companion on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/id6761421051"
-
-[[sources]]
-title = "PeptidePilot: Peptide Tracker on the App Store"
-publisher = "Apple"
-url = "https://apps.apple.com/us/app/-/id6765950284"
-note = "US listing no longer available."
 
 [[sources]]
 title = "Reve: Peptide & Cycle Tracker on the App Store"
@@ -124,7 +116,6 @@ Prices change often, so check each listing. Revé's current prices are on [how m
 | [Back2Me](https://apps.apple.com/us/app/id6753613121) | iPhone | Women on GLP-1s: doses, side effects, hormones | Yes, cycle tracking | Free, in-app purchases |
 | [Foodose](https://apps.apple.com/us/app/foodose-glp-1-diet-dose/id6766828479) | iPhone, iPad, Apple Watch | GLP-1 meals, protein, fibre, dose, and coaching, for women and men | For women, a plan that follows your cycle | Free, in-app purchases |
 | [GLP-1 Companion](https://apps.apple.com/us/app/id6761421051) | iPhone | Women 40+ on GLP-1s: doses, side effects, progress | Not a focus of the listing | Free, in-app purchases |
-| PeptidePilot | Not on the US App Store | Listing no longer available | Not listed | Not listed |
 | [Protocol Her](https://apps.apple.com/us/app/protocol-her-peptide-tracker/id6778563718) | iPhone (iOS 17+) | Women: peptides and GLP-1 medications, on the device, no account | Yes, a cycle log | Free download, optional subscription |
 | [Peptide Glow Up](https://apps.apple.com/us/app/peptide-glow-up/id6762613336) | iPhone, iPad (iOS 15.1+) | Women: peptides and cycle phase | Yes; the listing says cycle sections can step aside | Free; no in-app purchases listed |
 | [Revé](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) | iPhone (iOS 17+) | Peptides, supplements, GLP-1 routines, check-ins, measurements | Yes, every dose, check-in and measurement tagged with cycle day and phase | Free download, subscription for full access |
@@ -150,7 +141,7 @@ Prices change often, so check each listing. Revé's current prices are on [how m
 
 ## Foodose
 
-[Foodose](https://apps.apple.com/us/app/foodose-glp-1-diet-dose/id6766828479) is the App Store listing previously titled Steady. It is a GLP-1 nutrition and coaching app for women and men. The listing covers protein and fibre targets, your next dose, and coaching. For women, it includes a plan that follows your cycle. The download is free, with in-app purchases. It runs on iPhone, iPad, and Apple Watch.
+[Foodose](https://apps.apple.com/us/app/foodose-glp-1-diet-dose/id6766828479) was previously listed as Steady. It is a GLP-1 nutrition and coaching app for women and men. The listing covers protein and fibre targets, your next dose, and coaching. For women, it includes a plan that follows your cycle. The download is free, with in-app purchases. It runs on iPhone, iPad, and Apple Watch.
 
 **Good fit if** you want nutrition targets and coaching more than a detailed log.
 
@@ -160,9 +151,9 @@ Prices change often, so check each listing. Revé's current prices are on [how m
 
 **Good fit if** you're 40+ and want an app pitched at that stage of life.
 
-## PeptidePilot (and other peptide protocol trackers)
+## Peptide protocol trackers
 
-There are dozens of peptide tracker apps on the App Store. The US App Store listing for PeptidePilot (id 6765950284) is no longer available. In this group of apps, a cycle usually means a peptide on/off schedule, not a menstrual cycle.
+Peptide protocol trackers plan on/off schedules, which are not menstrual cycles.
 
 ## Protocol Her
 

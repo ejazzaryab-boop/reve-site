@@ -1,10 +1,10 @@
 +++
 slug = "can-clue-track-peptides"
-title = "Can Clue Track Peptides? A GLP-1 Option | Revé"
-h1 = "Can Clue track peptides? *A GLP-1 option, plus notes*"
+title = "Can Clue Track Peptides? Partly | Revé"
+h1 = "Can Clue track peptides? *Partly*"
 crumb = "Can Clue track peptides?"
 category = "App comparison"
-description = "Clue lists a GLP-1 tracking option under Medications. For anything else, use a custom tag, or a daily note on Clue Plus."
+description = "Clue added a GLP-1 option under Medications. For other peptides, use a custom tag or a Clue Plus daily note."
 lede = "Checked Nov 30, 2026. What you can log in Clue, and what a peptide tracker logs instead."
 published = 2026-11-25
 updated = 2026-11-30
@@ -13,7 +13,7 @@ related_guides = ["best-glp-1-and-peptide-tracker-apps-for-women", "peptide-and-
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
 faq_heading = "Questions about logging this in Clue"
 summary = """
-**Clue's what's new lists a GLP-1 tracking option under Medications.** For anything else, you write a custom tag, or a daily note when Clue Plus is on. A tag is a label you track on a day. A daily note is text for that day. Revé logs the dose, the time, the schedule, a reminder, and the cycle phase on each entry.
+Partly. Clue added a GLP-1 tracking option under Medications. For other peptides, use a custom tag, or a daily note on Clue Plus. A tag is a label you track on a day. A daily note is text for that day. Revé logs the dose, the time, the schedule, a reminder, and the cycle phase on each entry.
 """
 
 [[faq]]
@@ -26,7 +26,7 @@ a = "No. Tap the X next to the tag to delete it. If you have tracked that tag be
 
 [[faq]]
 q = "Does Clue Plus add a peptide log?"
-a = "No. Clue Plus adds Daily Notes, longer cycle predictions, extra analysis, and 10 premium tracking categories, including Supplements. If what you want is still not a tracking option, you use a custom tag or a daily note. You pick a monthly or yearly plan and confirm it in the App Store or on Google Play."
+a = "No. What's new lists a GLP-1 tracking option under Medications. Clue Plus adds Daily Notes, longer cycle predictions, extra analysis, and 10 premium tracking categories, including Supplements. For other peptides, use a custom tag, or a daily note on Clue Plus. You pick a monthly or yearly plan and confirm it in the App Store or on Google Play."
 
 [[faq]]
 q = "Where are the prices?"
