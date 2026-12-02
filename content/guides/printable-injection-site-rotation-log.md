@@ -69,7 +69,7 @@ note = "Page last updated Jan 13, 2025. Day 1 is the first day of a period. The 
 title = "Reve: Peptide & Cycle Tracker on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"
-note = "Cycle phase tags, mood, energy, sleep, appetite, changes noticed, measurements, progress photos, and phase by phase comparison. No injection site field or body map is described."
+note = "Cycle phase tags, mood, energy, sleep, appetite, changes noticed, measurements, progress photos, and phase by phase comparison."
 +++
 
 <style>
