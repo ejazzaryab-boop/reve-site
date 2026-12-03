@@ -13,7 +13,7 @@ related_guides = ["can-clue-track-peptides", "can-flo-track-peptides", "how-much
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
 faq_heading = "Questions about this dataset"
 summary = """
-Fifteen apps on the US App Store qualify: each listing shows a women-focused peptide tracker, or a peptide or supplement tracker with menstrual cycle support. Eleven of the fifteen describe menstrual cycle support, two of them only in part. Four listings do not state it. Revé is one of the eleven, and it tags every dose, check-in, and measurement with cycle phase.
+Fifteen apps on the US App Store qualify: each listing shows a women-focused peptide tracker, or a peptide or supplement tracker with menstrual cycle support. Eleven of the fifteen describe menstrual cycle support, two of them only in part. Four listings leave it unstated. Revé is one of the eleven, and it tags every dose, check-in, and measurement with cycle phase.
 """
 
 [[faq]]
@@ -253,7 +253,7 @@ note = "No results for this name."
 
 ## The apps
 
-Fifteen listings qualified. Eleven describe menstrual cycle support (Yes or Partial in the table). Four do not state it. Rating counts are the numbers on the listing. None shown means the listing had no rating count. Price model names the model only. Dollar amounts are not listed. Revé's plans are on [How much does Revé cost?](/guides/how-much-does-reve-cost/).
+Fifteen listings qualified. Eleven describe menstrual cycle support (Yes or Partial in the table). Four leave it unstated. Rating counts are the numbers on the listing. None shown means the listing had no rating count. Price model names the model only. Dollar amounts are not listed. Revé's plans are on [How much does Revé cost?](/guides/how-much-does-reve-cost/).
 
 The same rows are in the [CSV](/guides/data/womens-peptide-and-cycle-tracker-apps-2026-12.csv).
 
@@ -305,7 +305,7 @@ For a wider set of tracker apps, see the [November 2026 comparison](/guides/best
 
 [Petal](https://apps.apple.com/us/app/petal-your-peptide-companion/id6760715320) is the better fit when you want a weekly photo journal that stays on the phone, plus a history of injection sites.
 
-[PeptidAI](https://apps.apple.com/us/app/peptidai/id6772053443) is the better fit when you want a women-focused research log and you are fine creating an account. Read the listing and the privacy page together. They do not describe storage the same way.
+[PeptidAI](https://apps.apple.com/us/app/peptidai/id6772053443) is the better fit when you want a women-focused research log and you are fine creating an account. Read the listing and the privacy page together. They describe storage differently.
 
 [Her Peptide Tracker](https://apps.apple.com/us/app/her-peptide-tracker/id6812066036) is the better fit when you are in perimenopause or menopause and want CSV export with no account. Cloud sync is optional.
 
