@@ -182,7 +182,7 @@ Verify every drug fact against the current label before writing.
 - ☒ **Peptide reconstitution calculator: decide deliberately.** It's the highest-volume tool query in the niche, but it's dosing math, mostly for research-use-only compounds, on a women's health brand. My recommendation is to skip it.
 
 ### E. Own data (his most-cited format; start now, it compounds)
-- ☐ `womens-glp-1-and-peptide-app-dataset-2026`: compile 40+ tracker apps from the App Store (platform, price model, rating count, cycle support, export, on-device or cloud). Put the month in the title, re-check monthly, publish a CSV. Original data gets cited and linked.
+- ☑ `womens-peptide-and-cycle-tracker-apps-dataset` (published Dec 2, 2026 under this slug; the queued slug used a drug class name and was not used): US App Store table of women-focused peptide trackers and cycle-aware supplement trackers (platform, price model, rating count, cycle support, export, storage, account). Month in the title, re-checked monthly, CSV published. Original data is cited and linked.
 - ☐ **Survey**: 10 questions to women on GLP-1s/peptides via the creator outreach already running → "How women track GLP-1s and peptides (2026 survey, n=…)". This is how backlinks happen.
 - ☐ In-app aggregates (later, and only with privacy-policy coverage, minimum cohort sizes, and counsel's sign-off on state health-data laws): "most-logged check-ins by cycle phase".
 

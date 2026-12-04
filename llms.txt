@@ -33,6 +33,7 @@
 - [FAQ](https://usereve.com/faq/): Answers to common questions about Revé, including peptide and GLP-1 routines, supplements, menstrual-cycle context, and personal tracking.
 
 ## Guides
+- [Women's peptide and cycle tracker apps on the US App Store: December 2026](https://usereve.com/guides/womens-peptide-and-cycle-tracker-apps-dataset/): 15 US App Store apps qualify. 11 of 15 describe menstrual cycle support, 2 only in part. Re-checked monthly. (updated 2026-12-02)
 - [A printable cycle phase calendar you fill in yourself](https://usereve.com/guides/printable-cycle-phase-calendar/): Blank calendar for one cycle, 38 rows on one page. You write the cycle day, the phase, and what you logged. (updated 2026-11-30)
 - [Can Clue track peptides? Partly](https://usereve.com/guides/can-clue-track-peptides/): Clue added a GLP-1 option under Medications. For other peptides, use a custom tag or a Clue Plus daily note. (updated 2026-11-30)
 - [Best GLP-1 and peptide tracker apps for women: November 2026](https://usereve.com/guides/best-glp-1-and-peptide-tracker-apps-for-women/): Shotsy, MeAgain, Back2Me, Foodose, and Revé compared: what each tracks, platforms, price model, and which ones log a cycle. (updated 2026-11-30)
