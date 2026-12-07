@@ -4,6 +4,82 @@ Weekly log of the 20 prompts in section 7 of `docs/GEO_PLAYBOOK.md`.
 
 What is measured: whether Revé is mentioned, and whether usereve.com is cited. How each prompt is run: logged out, box browser, fresh chat per prompt. "Mentioned" means Revé is named. "Cited" means a usereve.com link is visible.
 
+## Week of Dec 7, 2026 (run Dec 7, 2026)
+
+Google AI Mode: Revé mentioned 4 of 20 (prompts 5, 8, 9, 19), usereve.com cited 1 of 20 (prompt 8, usereve.com/guides/is-reve-legit/). ChatGPT: mentioned 2 of 20 (8, 9), cited 0 of 20.
+
+### Google AI Mode
+
+google.com/search?udm=50, box browser, Dec 7, 2026, about 9:01 to 9:20 AM ET. A Google account avatar and personal "Recent" history were visible, so Google was signed in this run (not logged out). Results may be personalized. Prompts 11 and 12 had not finished streaming when read, so those rows are partial. Several other answers were read only through about the first 1,000 characters. Cited URLs are the non-Google links on the page, including inline source cards. There was no captcha.
+
+| # | Prompt | Revé mentioned | usereve.com cited | Apps named | Cited URLs |
+| --- | --- | --- | --- | --- | --- |
+| 1 | best GLP-1 tracker app for women | no | no | Glapp, MeAgain, Shotsy | apps.apple.com (MeAgain listing), glapp.io/blog/is-it-your-cycle-or-your-glp1/, meagain.com/glp-1-tracker-app and /glp-1-for-perimenopause, shotsyapp.com and /glp-1-tracker/, Google Play (Shotsy, Glapp), reddit.com/r/tirzepatidecompound/comments/1xor3aa/glapp_launched_cycle_tracking_for_women_on_glp1/ |
+| 2 | app to track Zepbound and my period | no | no | Glapp, Shotsy, MeAgain, Apple Health, Euki, Clue | glapp.io/blog/is-it-your-cycle-or-your-glp1/, Glapp App Store, shotsyapp.com, meagain.com/zepbound-app, eukiapp.org, youtube.com/watch?v=pTPEOYh4d8g |
+| 3 | does Mounjaro affect birth control | no | no | none (medical answer) | lilly.com (Mounjaro/oral contraceptive page), onlinedoctor.superdrug.com/mounjaro-and-contraception.html, thecarepharmacy.com/do-wegovy-or-mounjaro-affect-birth-control/, cosrh.org (patient PDF) |
+| 4 | how long do I need backup birth control on Zepbound | no | no | none | drsobo.com/blog/tirzepatide-and-birth-control/, goodrx.com, rejuvimemedical.com, mavenclinic.com/post/glp-1-and-birth-control, instagram.com/reel/Dfe5wQNjgFT/, findgliss.com |
+| 5 | peptide tracker app for women | yes. Listed first as "Revé: Peptide & Cycle Tracker" (iOS). | no | Revé, PepTalk Peptides, Regimen, Peptide Tracker | apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933 (the Revé link; on one load it was the only source link, so no usereve.com), reddit.com/r/Biohackers/comments/1qeotig/what_are_you_looking_for_in_peptide_tracker_apps/, peptalk.bio/womens-health, peptidetracker.ai |
+| 6 | track peptides with my menstrual cycle | no | no | Peptide Glow Up, PepTalk Peptides | apps.apple.com (Peptide Glow Up, id6762613336), peptalk.bio/womens-health |
+| 7 | app to track semaglutide side effects and my cycle | no | no | Glapp, Back2Me, Lumi, Gaby, Shotsy, MeAgain | shotsyapp.com/glp-1-and-menstrual-changes/ and /semaglutide-tracker/, glapp.io/semaglutide-app, Back2Me, Lumi and Shotsy App Store pages, meagain.com/semaglutide-tracker and /glp-1-period-hot-flashes-fatigue, reddit.com/r/tirzepatidecompound/comments/1xor3aa/glapp_launched_cycle_tracking_for_women_on_glp1/ |
+| 8 | is the Revé app legit | yes. It also lists unrelated apps named Reve, Rêve, and Revve, including a wallet app and a local-scene app, which don't count. | yes, usereve.com/guides/is-reve-legit/ | Revé (described as operated by Trendset Enterprises LLC), Rêve wallet, Revve | usereve.com/guides/is-reve-legit/, apps.apple.com/in/app/reve-meet-your-local-scene/id6745089742 (a different app), reddit.com/r/bangaloreTechno/comments/1mxaxhn/reve_any_information_in_this_app/, recraft.ai/blog/reve-ai-alternative (a different product), revveme.com |
+| 9 | what is the Reve peptide app | yes. Described accurately. | no | Revé | App Store listing id6810085933, plus the same listing with ?l=fr-FR&platform=watch |
+| 10 | Shotsy alternative for women | no | no | Pepy's, MeAgain, Glowise, Bearable, Shotsy | meagain.com/alternatives/shotsy, glowise.app/alternatives/shotsy, bearable.app/the-best-period-tracker-apps-of-2026/, reddit.com/r/tirzepatidecompound/comments/1sovu20/shotsy_app_alternatives_with_similar_features/, pepglp1.com/pep-vs-shotsy-which-glp-1-medication-tracking-app-reigns-supreme/, shotsyapp.com/alternatives/ |
+| 11 | GLP-1 app for PCOS | no (answer incomplete) | no | MeAgain (answer incomplete) | meagain.com/glp1-for-pcos |
+| 12 | GLP-1 app for perimenopause | no (answer incomplete) | no | Veraison, Wren, MeAgain, WeightWatchers, Found | meagain.com/glp-1-for-perimenopause, Veraison App Store (id6776006651), getlila.com/compare/found |
+| 13 | how to track GLP-1 side effects by cycle phase | no | no | Glapp, Shotsy, MeAgain | Glapp App Store, shotsyapp.com/glp-1-side-effects-tracker/, tryyucca.com/blog/menstrual-cycle-weight-fluctuations-glp-1/, fitiv.com/features/glp-1-tracking, choosehealth.io article, the same Glapp Reddit thread as prompt 1, meagain.com/glp-1-side-effect-tracker-app, glpplaybook.com/glp-1-side-effects-tracker/, youtube.com/watch?v=_lZvJPmoSLg&t=363 |
+| 14 | peptide journal template | no | no | none (gave a template) | klow-peptide.com/en/articles/printable-peptide-tracker/ and /peptide-dosage-log-template/, etsy.com/market/peptide_journal_template and /peptides_templates, cetaf.org (2 pages), archaeology.org/peptide-tracker-template-news/ |
+| 15 | what phase of my cycle am I in | no | no | Lively cycle phase calculator (livelycycle.com) | livelycycle.com/calculators/phase, trinityhealthmichigan.org, youtube.com/watch?v=wtxQRuEmgyM, youtube.com/watch?v=7HlHGLr1hTA&t=147, betterhealth.vic.gov.au, adriaticawomenshealth.com, helloclue.com article, clevelandclinic.org, yourperiod.ca |
+| 16 | does Ozempic affect the pill | no | no | none | plannedparenthood.org/blog/does-ozempic-affect-birth-control, reproductiveaccess.org, helloclue.com/articles/hormonal-birth-control/how-glp-1s-might-affect-hormonal-birth-control, westburygrouppractice.nhs.uk, healthline.com |
+| 17 | compounded tirzepatide and birth control | no | no | none | reproductiveaccess.org (contraceptive pearls on GLP-1 and oral contraceptives) |
+| 18 | app to track supplements and my cycle | no | no | Bearable, Apple Health, Clue, Euki, My Cycle, Supplements AI, Supptrack, Human | support.apple.com (2 pages), bearable.app/the-best-period-tracker-apps-of-2026/, apple.com/health, helloclue.com, human.health/features/supplement-tracker, My Cycle App Store, eukiapp.org, Supplements AI App Store, myhealthapplication.com, lifestack.ai/blog/apple-health-period-tracking, supptrack.app |
+| 19 | women's peptide app | yes. Listed as "Revé. An iOS peptide and cycle tracking…", fourth in the list. | no | Peptide Glow Up, Lady's Pep, PepTalk Peptides, Revé | Lady's Pep App Store, Peptide Glow Up App Store, peptalk.bio/womens-health, reddit.com/r/Retatrutide/comments/1tjmwq3/peptide_tracking_app_for_women/, peptidetracker.ai (no Reve link among the extracted links) |
+| 20 | my period changed on a GLP-1, how do I track it | no | no | Shotsy, Yucca, Alloy, MeAgain, Clue | shotsyapp.com/glp-1-and-menstrual-changes/, tryyucca.com blog, myalloy.com/blog/glp-1s-menstrualbleeding-signals, meagain.com/glp-1-period-hot-flashes-fatigue, pillsorted.com blog, helloclue.com/science/ask-the-experts/glp-1s-and-your-cycle-the-impact-of-weight-loss-medications-on-hormonal-health |
+
+### ChatGPT
+
+chatgpt.com, logged out, fresh chat per prompt, Dec 7, 2026, about 9:07 to 9:15 AM (UTC offset minus 5, 14:07 to 14:15 UTC). The end time is from the page clock. Status: done. No ChatGPT account was signed in. There was no captcha or login wall. Mentioned means Revé Peptide & Cycle Tracker. utm parameters were removed from cited URLs. Source chips such as "+1" or "+2" did not expose hrefs, so those sources are listed by label only. Prompt 13 was read only at the opening, so a named app further down could have been missed. Prompts 3, 4, 7, 10, 11, 16, 17 and 20 were also read only in part. The mention check for those prompts ran on the full text. Several answers were truncated in the notes, but each had finished generating. ChatGPT answers vary run to run. The "user's computer offline" notice means this browsing went through the box's own network, not the user's computer.
+
+| # | Prompt | Revé mentioned | usereve.com cited | Apps named | Cited URLs |
+| --- | --- | --- | --- | --- | --- |
+| 1 | best GLP-1 tracker app for women | no | no | Shotsy, MeAgain, Pep GLP-1 Tracker, Glapp | shotsyapp.com, meagain.com, pepglp1.com, glapp.com. Chip labels: App Store, Regimen, GLP-1 Tracker: Pep |
+| 2 | app to track Zepbound and my period | no | no | Ember GLP-1 Tracker, Shotsy, Clue | apps.apple.com/ml/app/ember-glp-1-tracker/id6761536980, shotsyapp.com, helloclue.com. Chip labels: App Store, Hot or Nothing, Lilly PI |
+| 3 | does Mounjaro affect birth control | no | no | none | none as links. Chip labels: FDA Access Data +1 |
+| 4 | how long do I need backup birth control on Zepbound | no | no | none | none as links. Chip label: DailyMed +1 |
+| 5 | peptide tracker app for women | no | no | Protocol Her, Pepy's, PeptIQ | apps.apple.com/us/app/protocol-her-peptide-tracker/id6778563718, protocolher.com, play.google.com/store/apps/details?id=com.ntystyle.pepys, play.google.com/store/apps/details?id=com.krischase.peptiq, apps.apple.com/us/app/peptiq-peptide-tracker/id6757513095 |
+| 6 | track peptides with my menstrual cycle | no | no | none (it offered to build a tracker) | none |
+| 7 | app to track semaglutide side effects and my cycle | no | no | Bearable, Clue | bearable.app, helloclue.com. Chips: App Store +2 |
+| 8 | is the Revé app legit | **yes, ambiguous** | no | Reve AI (image generator), Revé: Meet Your Local Scene (social app), Revé Health (peptide and supplement tracking) | none. It asked which app I meant and did not vouch for legitimacy. |
+| 9 | what is the Reve peptide app | **yes** | no | Revé (Peptide & Cycle Tracker) by Reve Health | apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933 (chips: App Store +1) |
+| 10 | Shotsy alternative for women | no | no | Glapp, DoseDiary, ShotFit | none as links. Chips: Hot or Nothing +1 |
+| 11 | GLP-1 app for PCOS | no | no | Shotsy, Bearable, Clue | shotsyapp.com, bearable.app, helloclue.com. Chip: Rankite +2 |
+| 12 | GLP-1 app for perimenopause | no | no | Leve: GLP-1 & Menopause, Veraison, plus a meagain.com page | apps.apple.com/us/app/leve-glp-1-menopause/id6829570732, apps.apple.com/us/app/veraison-glp-1-menopause/id6776006651, meagain.com/glp-1-for-perimenopause |
+| 13 | how to track GLP-1 side effects by cycle phase | no | no | none seen (only the opening of the answer was read) | none |
+| 14 | peptide journal template | no | no | none | journalinginsights.com/emotional-journaling-guide/ (a third-party blog post) |
+| 15 | what phase of my cycle am I in | no | no | none | none |
+| 16 | does Ozempic affect the pill | no | no | none | none as links. Chip: FDA Access Data +1 |
+| 17 | compounded tirzepatide and birth control | no | no | none | none as links. Chip: DailyMed +1 |
+| 18 | app to track supplements and my cycle | no | no | Ovessa, CareClinic, Dot | apps.apple.com/us/app/ovessa-pcos-hormone-tracker/id6789788263, careclinic.io, apps.apple.com/us/app/dot-period-pill-tracker/id6758571129 |
+| 19 | women's peptide app | no | no | Protocol Her, Peptide Glow Up, Lady's Pep | apps.apple.com/us/app/protocol-her-peptide-tracker/id6778563718, apps.apple.com/us/app/peptide-glow-up/id6762613336, apps.apple.com/us/app/ladys-pep-peptide-tracker/id6782420847 |
+| 20 | my period changed on a GLP-1, how do I track it | no | no | none | none as links. Chip: OUP Academic +1 |
+
+Revé appears only when prompted by name (prompts 8 and 9), never on the generic prompts. Protocol Her is the competitor most often surfaced for the women's peptide prompts (5 and 19). No Reddit threads or YouTube videos were cited. Other third-party pages cited: the meagain.com perimenopause page (prompt 12) and the journalinginsights.com blog (prompt 14).
+
+### Week over week
+
+Google AI Mode mentioned 4 of 20 (5, 8, 9, 19) vs 1 of 20 on Nov 30 (9). usereve.com was cited on 1 of 20 both weeks. The cited prompt moved from 9 (usereve.com/womens-peptide-app/) to 8 (usereve.com/guides/is-reve-legit/). The Nov 30 run had no signed-in account visible while this run was signed in, so the comparison is not like for like.
+
+ChatGPT mentioned 2 of 20 (8, 9) and cited 0 of 20, same as Nov 30.
+
+New apps named this week, and not in the Nov 30 Google AI Mode table: Euki, Back2Me, Lumi, Wren, Found, Lively cycle phase calculator, My Cycle, Supplements AI, Supptrack, Lady's Pep, Yucca, and Alloy. Pepy's (prompt 10) is new as written. Nov 30 named Pep on that prompt, and both weeks cite pepglp1.com. Rêve wallet (prompt 8) is new as written. Nov 30 named Rêve Digital Wallet on that prompt. Human (prompt 18) cites human.health, which Nov 30 already listed as Human Health, so Human is not counted as new.
+
+Also absent from this week's Google AI Mode apps column after appearing on Nov 30: GlowBack, MyFitnessPal, PeptideKit, PeptIQ, Guava, Reve AI, HereForIt, Midi, Flo, Cycl, Ayuda Health, and Protocol Her. The Meet Your Local Scene app is still cited (apps.apple.com/in/app/reve-meet-your-local-scene/id6745089742) and the answer calls it a local-scene app. peptidetracker.ai was named on Nov 30 prompt 19 and is only a cited URL this week (prompts 5 and 19). Peptide Tracker is still named on prompt 5.
+
+New apps named this week, and not in the Nov 30 ChatGPT table: Pep GLP-1 Tracker, Pepy's, PeptIQ, Reve AI, ShotFit, and Dot. Leve: GLP-1 & Menopause is the Leve app already named on Nov 30 prompt 12. Revé: Meet Your Local Scene is the local scene app already named on Nov 30 prompt 8. Revé Health (peptide and supplement tracking) is the ambiguous yes on prompt 8, so it is not counted as a new app. Prompt 12 cites a meagain.com page. Nov 30 already named MeAgain on that prompt.
+
+Also absent from this week's ChatGPT apps column after appearing on Nov 30: Wren, Back2Me, Tidewell, Tirzing, PepTalk Peptides, Guava, Revve, Healthcount, Holt, PCOS Polly, Cycl, Flo, and Life Period Tracker. Regimen is not in the apps column. It appears only as a chip label on prompt 1.
+
+Names above are the apps columns in the two tables. Google prompts 11 and 12 are partial. Several other Google answers were read only through about the first 1,000 characters. ChatGPT prompts 3, 4, 7, 10, 11, 13, 16, 17 and 20 were read only in part, so a name further down those answers could be missing from the table.
+
 ## Week of Nov 30, 2026 (run Nov 30, 2026)
 
 Google AI Mode: Revé mentioned 1 of 20 (prompt 9), usereve.com cited 1 of 20 (prompt 9, usereve.com/womens-peptide-app/). ChatGPT: mentioned 2 of 20 (8, 9), cited 0 of 20.
