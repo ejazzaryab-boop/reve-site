@@ -5,9 +5,9 @@ h1 = "Can Clue track peptides? *Partly*"
 crumb = "Can Clue track peptides?"
 category = "App comparison"
 description = "Clue added a GLP-1 option under Medications. For other peptides, use a custom tag or a Clue Plus daily note."
-lede = "Checked Nov 30, 2026. What you can log in Clue, and what a peptide tracker logs instead."
+lede = "Checked Dec 7, 2026. What you can log in Clue, and what a peptide tracker logs instead."
 published = 2026-11-25
-updated = 2026-11-30
+updated = 2026-12-07
 about = ["Clue", "Peptide tracker", "Menstrual cycle tracking"]
 related_guides = ["best-glp-1-and-peptide-tracker-apps-for-women", "peptide-and-cycle-tracking-glossary", "is-reve-legit"]
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
@@ -82,7 +82,7 @@ note = "Daily Notes, predictions, analysis, and 10 premium categories."
 title = "Clue Period & Cycle Tracker on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/clue-period-cycle-tracker/id657189652"
-note = "US listing. Developer BioWink GmbH. 4.8 stars from 409K ratings."
+note = "US listing. Developer BioWink GmbH. 4.8 stars from 410K ratings."
 
 [[sources]]
 title = "Reve: Peptide & Cycle Tracker on the App Store"
@@ -134,7 +134,7 @@ You [cannot create your own reminder](https://support.helloclue.com/hc/en-us/art
 
 ## Which app fits
 
-[Clue's US listing](https://apps.apple.com/us/app/clue-period-cycle-tracker/id657189652) shows 4.8 stars from 409K ratings. BioWink GmbH is the developer and the seller. Clue needs iOS 18.0 or later. The age rating is 13+. It predicts your period from cycle length, flow, and patterns. You can log a birth control method: the pill, an IUD, a ring, or a patch. The help center also documents an Android app.
+[Clue's US listing](https://apps.apple.com/us/app/clue-period-cycle-tracker/id657189652) shows 4.8 stars from 410K ratings. BioWink GmbH is the developer and the seller. Clue needs iOS 18.0 or later. The age rating is 13+. It predicts your period from cycle length, flow, and patterns. You can log a birth control method: the pill, an IUD, a ring, or a patch. The help center also documents an Android app.
 
 Clue is the closer fit for that period tracker, including on Android, when a tag or a note is enough. [Can Flo track peptides?](/guides/can-flo-track-peptides/) answers the same question for Flo.
 

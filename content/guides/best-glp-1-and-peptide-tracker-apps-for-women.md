@@ -1,13 +1,13 @@
 +++
 slug = "best-glp-1-and-peptide-tracker-apps-for-women"
-title = "Best GLP-1 & Peptide Tracker Apps for Women (November 2026) | Revé"
-h1 = "Best GLP-1 and peptide tracker apps for women: *November 2026*"
+title = "Best GLP-1 & Peptide Tracker Apps for Women (December 2026) | Revé"
+h1 = "Best GLP-1 and peptide tracker apps for women: *December 2026*"
 crumb = "Best tracker apps for women"
 category = "App comparison"
 description = "Shotsy, MeAgain, Back2Me, Foodose, and Revé compared: what each tracks, platforms, price model, and which ones log a cycle."
-lede = "Checked Nov 30, 2026. Compared on what women on GLP-1s or peptides ask about most: does it handle my medication, does it know where I am in my cycle, and what does it cost. Revé publishes this page and is one of the apps listed."
+lede = "Checked Dec 7, 2026. Compared on what women on GLP-1s or peptides ask about most: does it handle my medication, does it know where I am in my cycle, and what does it cost. Revé publishes this page and is one of the apps listed."
 published = 2026-11-18
-updated = 2026-11-30
+updated = 2026-12-07
 about = ["GLP-1 tracker app", "Peptide tracker app", "Menstrual cycle tracking"]
 related_guides = ["mounjaro-zepbound-birth-control", "is-reve-legit"]
 related_pages = ["/choosing-a-peptide-tracker-app/"]
@@ -15,7 +15,7 @@ faq_heading = "Questions about choosing a tracker"
 summary = """
 There is no single best app. It depends on what you take and whether your menstrual cycle matters to how you read your logs.
 
-- **GLP-1 shots only:** Shotsy is the most widely used dedicated GLP-1 tracker (about 2.5 million installs and a 4.82-star average from roughly 50,000 ratings, per AppGoblin estimates).
+- **GLP-1 shots only:** Shotsy is the most widely used dedicated GLP-1 tracker (about 2.5 million installs and a 4.82-star average from about 51,000 ratings, per AppGoblin estimates).
 - **All-in-one with food logging, or Android:** MeAgain.
 - **GLP-1 plus your menstrual cycle:** Back2Me is built for women on GLP-1s and includes cycle tracking. Foodose is for women and men, and for women it includes a plan that follows your cycle.
 - **Peptides, supplements and GLP-1s, with every entry tagged to cycle phase:** Revé (iPhone).
@@ -123,13 +123,13 @@ Prices change often, so check each listing. Revé's current prices are on [how m
 
 ## Shotsy
 
-[Shotsy](https://apps.apple.com/us/app/shotsy-glp-1-tracker/id6499510249) is the biggest dedicated GLP-1 tracker on iPhone. Its listing covers Ozempic, Wegovy, Mounjaro, Zepbound, Rybelsus, Saxenda, Victoza and Trulicity, including weekly injections and daily pills. AppGoblin estimates about 2.5 million installs and a 4.82-star average across roughly 50,000 ratings. A competitor's comparison page credits it with PDF export and multi-medication schedules.
+[Shotsy](https://apps.apple.com/us/app/shotsy-glp-1-tracker/id6499510249) is the biggest dedicated GLP-1 tracker on iPhone. Its listing covers Ozempic, Wegovy, Wegovy Pill, Mounjaro, Zepbound, Foundayo, Rybelsus, Saxenda, Victoza, and Trulicity, including weekly injections and daily pills. AppGoblin estimates about 2.5 million installs and a 4.82-star average across about 51,000 ratings. A competitor's comparison page credits it with PDF export and multi-medication schedules.
 
 **Good fit if** you want a proven shot log and side-effect tracker. **Less of a fit if** you want your cycle in the same view.
 
 ## MeAgain
 
-[MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) positions itself as an all-in-one GLP-1 app: shots, food (photo, barcode, voice), symptoms, weight and an estimated medication curve. Its site reports 1M+ downloads and 4.8 stars across 40K App Store ratings, and it's the one app here that lists Android. It publishes pages on period and perimenopause symptom changes on GLP-1s.
+[MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) positions itself as an all-in-one GLP-1 app: shots, food (photo, barcode, voice), symptoms, weight and an estimated medication curve. Its site reports 1M+ downloads and 4.8 stars across 42K App Store ratings, and it's the one app here that lists Android. It publishes pages on period and perimenopause symptom changes on GLP-1s.
 
 **Good fit if** you want food logging and medication tracking together, or you're on Android.
 

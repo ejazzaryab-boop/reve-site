@@ -5,9 +5,9 @@ h1 = "Mounjaro, Zepbound and the pill: *the 4-week rule*"
 crumb = "Tirzepatide & birth control"
 category = "GLP-1s & contraception"
 description = "Tirzepatide's label says pill users should add a barrier method or switch for 4 weeks after starting and after each dose increase. Why, and how Ozempic differs."
-lede = "Checked Nov 30, 2026. The tirzepatide label has a specific instruction for people on oral birth control. Here's what it says, why it's there, how the windows add up during titration, and why semaglutide's label is different."
+lede = "Checked Dec 7, 2026. The tirzepatide label has a specific instruction for people on oral birth control. Here's what it says, why it's there, how the windows add up during titration, and why semaglutide's label is different."
 published = 2026-11-18
-updated = 2026-11-30
+updated = 2026-12-07
 about = ["Tirzepatide", "Oral contraceptives", "Drug interaction", "GLP-1 receptor agonist"]
 related_guides = ["peptide-and-cycle-tracking-glossary", "best-glp-1-and-peptide-tracker-apps-for-women"]
 related_pages = ["/glp-1-tracker-for-women/"]
@@ -45,12 +45,12 @@ a = "The label instruction covers starting and dose increases. It does not spell
 [[sources]]
 title = "Zepbound (tirzepatide) prescribing information"
 publisher = "U.S. FDA"
-url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s042lbl.pdf"
+url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s041correctedlbl.pdf"
 
 [[sources]]
 title = "Mounjaro (tirzepatide) prescribing information"
 publisher = "U.S. FDA"
-url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215866s034lbl.pdf"
+url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215866s044s045lbl.pdf"
 
 [[sources]]
 title = "Can Zepbound (tirzepatide) be used with oral contraceptives or hormone replacement therapy?"
