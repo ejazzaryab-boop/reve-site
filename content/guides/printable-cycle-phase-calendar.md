@@ -7,7 +7,7 @@ category = "Cycle logging"
 description = "Blank calendar for one cycle, 38 rows on one page. You write the cycle day, the phase, and what you logged."
 lede = "Checked Nov 30, 2026. One blank page for one cycle. You write the day, the phase, and your own notes."
 published = 2026-11-30
-updated = 2026-11-30
+updated = 2026-12-07
 omit_sources_date = true
 about = ["Menstrual cycle", "Cycle phase"]
 related_guides = ["peptide-and-cycle-tracking-glossary", "can-clue-track-peptides", "is-reve-legit"]
@@ -215,7 +215,7 @@ Mood, energy, sleep, and appetite are there if you want a word for each. The Off
 
 Notes is for anything else on that row.
 
-The [peptide and cycle log template](/peptide-and-cycle-log-template/) is a different sheet. It puts a date on each row. This calendar is the whole cycle on one page, and you write the day number. [What to track in a peptide journal](/what-to-track-in-a-peptide-journal/) lists other fields you might keep. Words for the phases are also in the [glossary](/guides/peptide-and-cycle-tracking-glossary/).
+The [peptide and cycle log template](/peptide-and-cycle-log-template/) is a different sheet. It puts a date on each row. This calendar is the whole cycle on one page, and you write the day number. [What to track in a peptide journal](/what-to-track-in-a-peptide-journal/) lists other fields you might keep. Words for the phases are also in the [glossary](/guides/peptide-and-cycle-tracking-glossary/). The steps for what to log, how to name the phase, and how to read one cycle next to the next are in [How to log symptoms by cycle phase](/guides/how-to-log-symptoms-by-cycle-phase/).
 
 ## The same check-ins on iPhone
 
