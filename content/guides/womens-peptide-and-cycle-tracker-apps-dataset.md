@@ -5,9 +5,9 @@ h1 = "Women's peptide and cycle tracker apps on the US App Store: *December 2026
 crumb = "December 2026 dataset"
 category = "Own data"
 description = "15 US App Store apps qualify. 11 of 15 describe menstrual cycle support, 2 only in part. Re-checked monthly."
-lede = "Checked Dec 2, 2026. Women-focused peptide trackers, and peptide or supplement trackers with menstrual cycle support, from each app's own US listing. This page is re-checked monthly."
+lede = "Checked Dec 7, 2026. Women-focused peptide trackers, and peptide or supplement trackers with menstrual cycle support, from each app's own US listing. This page is re-checked monthly."
 published = 2026-12-02
-updated = 2026-12-02
+updated = 2026-12-07
 about = ["Peptide tracker", "Supplement tracker", "Menstrual cycle tracking"]
 related_guides = ["can-clue-track-peptides", "can-flo-track-peptides", "how-much-does-reve-cost"]
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
@@ -44,13 +44,13 @@ a = "Monthly. The date at the top is the last pass. If a listing has changed sin
 title = "Reve: Peptide & Cycle Tracker on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"
-note = "US listing. Reve Health. Only for iPhone. iOS 17.0 or later. Subtitle: Supplement Log for Women. 5 from 4 ratings. Version 1.0.6 (Nov 25, 2026). The 90-day goal is in the version 1.0.3 history (Oct 8, 2026)."
+note = "US listing. Reve Health. Only for iPhone. iOS 17.0 or later. Subtitle: Supplement Log for Women. 5 from 4 ratings. Version 1.0.7 (Dec 6, 2026). The 90-day goal is in the version 1.0.3 history (Oct 8, 2026)."
 
 [[sources]]
 title = "Revé Privacy Policy"
 publisher = "Revé"
 url = "https://legal.usereve.com/privacy/"
-note = "Last updated November 27, 2026. Hosting, account, and in-app export."
+note = "Last updated December 3, 2026. Hosting, account, and in-app export."
 
 [[sources]]
 title = "Protocol Her: Peptide Tracker on the App Store"
@@ -128,7 +128,7 @@ note = "Privacy link on the US listing. Account, and cloud storage that the list
 title = "PeptideLab Peptide Tracker on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/peptidelab-peptide-tracker/id6765477049"
-note = "US listing. Peptide Labs LLC. Only for iPhone. 4.7 from 31 ratings."
+note = "US listing. Peptide Labs LLC. Only for iPhone. 4.8 from 32 ratings."
 
 [[sources]]
 title = "Reko: Peptide & GLP-1 Tracker on the App Store"
@@ -266,7 +266,7 @@ The same rows are in the [CSV](/guides/data/womens-peptide-and-cycle-tracker-app
 | [Lady's Pep](https://apps.apple.com/us/app/ladys-pep-peptide-tracker/id6782420847) | Orga Inc. | iPhone, iOS 17.0 or later | Free to download. Subscription offered. | 5 from 1 rating | Not stated | Yes. Exportable history. The format is not stated. | On-device. The privacy page says local tracker data may stay on the device. | Not stated |
 | [Ovessa](https://apps.apple.com/us/app/ovessa-pcos-hormone-tracker/id6789788263) | Georgii Shilovskii | iPhone, iOS 26.0 or later | Free to download. Optional subscription. | None shown | Yes. Period and symptoms, plus cycle length history. | Yes. CSV. A PDF comes with the subscription. | On-device | No |
 | [Peptide Glow Up](https://apps.apple.com/us/app/peptide-glow-up/id6762613336) | Leverage Ventures Limited Liability Company | iPhone and iPad, iOS 15.1 or later | Free. The listing badge does not show in-app purchases. | None shown | Yes. Period start, period end, and confirmed ovulation, plus the current phase. Cycle sections can step aside. | Not stated | Not stated | Not stated |
-| [PeptideLab](https://apps.apple.com/us/app/peptidelab-peptide-tracker/id6765477049) | Peptide Labs LLC | iPhone, iOS 16.4 or later | Free to download. Optional subscription. | 4.7 from 31 ratings | Yes. Period, symptoms, and waking temperature, with a dial for where you are in the cycle. | Yes. CSV on the free tier. A PDF comes with the subscription. | On-device, with optional cloud backup | Not stated |
+| [PeptideLab](https://apps.apple.com/us/app/peptidelab-peptide-tracker/id6765477049) | Peptide Labs LLC | iPhone, iOS 16.4 or later | Free to download. Optional subscription. | 4.8 from 32 ratings | Yes. Period, symptoms, and waking temperature, with a dial for where you are in the cycle. | Yes. CSV on the free tier. A PDF comes with the subscription. | On-device, with optional cloud backup | Not stated |
 | [PeptidAI](https://apps.apple.com/us/app/peptidai/id6772053443) | Goodrunss AI | iPhone and iPad, iOS 15.0 or later | Free to download. A subscription is required for the research calendar and inventory. | None shown | Not stated | Not stated | Listing says on-device. The privacy page says on-device and a private cloud account (Google Firebase). | Yes. The privacy page says you create an account. |
 | [Petal](https://apps.apple.com/us/app/petal-your-peptide-companion/id6760715320) | Kris Diallo | iPhone, iOS 18.0 or later | Free to download. Some features require a subscription. | None shown | Not stated | Not stated | Photos on-device. Other data not stated. | Not stated |
 | [Protocol Her](https://apps.apple.com/us/app/protocol-her-peptide-tracker/id6778563718) | DZ LABS LLC | iPhone, iOS 17.0 or later | Free to download. Optional subscription. | 4.8 from 10 ratings | Yes. A cycle log kept next to the protocol. | Yes. A PDF of the logged history. | On-device | No |
@@ -275,9 +275,9 @@ The same rows are in the [CSV](/guides/data/womens-peptide-and-cycle-tracker-app
 | [Sundial by Tan Girl](https://apps.apple.com/us/app/sundial-by-tan-girl/id6762102865) | Crafted Digital LLC | iPhone, iOS 17.0 or later | Free to download. A subscription is offered. | None shown | Yes. The today screen shows where you are in your cycle, with phase-aware insights. | Yes. The privacy page says you can email the developer for a copy. | Cloud (hosted by Supabase) | Yes. The privacy page says you sign up for an account. |
 | [Veraison](https://apps.apple.com/us/app/veraison-menopause-tracker/id6776006651) | Okiwaii LLC | iPhone, iOS 16.4 or later | Free to download. Optional subscription. | None shown | Partial. You can mark perimenopause, menopause, or still cycling. The subscription places notes next to the cycle. | Yes. A PDF comes with the subscription. | On-device | No |
 
-Revé's subtitle on the listing is Supplement Log for Women, and the badge says only for iPhone. You log peptides and supplements with a dose, timing, a schedule, and reminders. You can record mood, energy, sleep, appetite, changes you notice, measurements, and progress photos. You can compare logs phase by phase and cycle to cycle. The listing also describes plain-language reference material. The version history, in version 1.0.3, says a 90-day goal comes back at day 30, 60, and 90. The current version on the listing is 1.0.6. Revé publishes this page and is one row in the table.
+Revé's subtitle on the listing is Supplement Log for Women, and the badge says only for iPhone. You log peptides and supplements with a dose, timing, a schedule, and reminders. You can record mood, energy, sleep, appetite, changes you notice, measurements, and progress photos. You can compare logs phase by phase and cycle to cycle. The listing also describes plain-language reference material. The version history, in version 1.0.3, says a 90-day goal comes back at day 30, 60, and 90. The current version on the listing is 1.0.7. Revé publishes this page and is one row in the table.
 
-For a wider set of tracker apps, see the [November 2026 comparison](/guides/best-glp-1-and-peptide-tracker-apps-for-women/). The product page is the [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/).
+For a wider set of tracker apps, see the [December 2026 comparison](/guides/best-glp-1-and-peptide-tracker-apps-for-women/). The product page is the [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/).
 
 ## Where another app is a better fit
 

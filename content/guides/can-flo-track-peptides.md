@@ -5,9 +5,9 @@ h1 = "Can Flo track peptides? *No medication dose log*"
 crumb = "Can Flo track peptides?"
 category = "App comparison"
 description = "Flo has no peptide or dose log. It logs birth control and more than 80 symptoms, and predicts your period."
-lede = "Checked Nov 28, 2026. What Flo logs for medication, and what a peptide tracker logs instead."
+lede = "Checked Dec 7, 2026. What Flo logs for medication, and what a peptide tracker logs instead."
 published = 2026-11-28
-updated = 2026-11-28
+updated = 2026-12-07
 about = ["Flo", "Peptide tracker", "Menstrual cycle tracking"]
 related_guides = ["can-clue-track-peptides", "peptide-and-cycle-tracking-glossary", "best-glp-1-and-peptide-tracker-apps-for-women"]
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
@@ -112,7 +112,7 @@ note = "Gestational age and week by week development."
 title = "Flo Cycle & Period Tracker on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/flo-cycle-period-tracker/id1038369065"
-note = "US listing. Developer FLO HEALTH UK LIMITED. 4.7 stars from 2,032,756 ratings. iOS 17.0, Apple Watch, age 13+."
+note = "US listing. Developer FLO HEALTH UK LIMITED. 4.7 stars from 2,041,270 ratings. iOS 17.0, Apple Watch, age 13+."
 
 [[sources]]
 title = "Reve: Peptide & Cycle Tracker on the App Store"
@@ -155,7 +155,7 @@ Some symptoms you enter can move a prediction. Flo says the more periods and sym
 
 ## Which app fits
 
-[Flo's US listing](https://apps.apple.com/us/app/flo-cycle-period-tracker/id1038369065) shows 4.7 stars from 2,032,756 ratings. FLO HEALTH UK LIMITED is the developer and the seller. Flo needs iOS 17.0 or later. It runs on Apple Watch (watchOS 10.0 or later). The age rating on the listing is 13+. The help center also documents an Android app.
+[Flo's US listing](https://apps.apple.com/us/app/flo-cycle-period-tracker/id1038369065) shows 4.7 stars from 2,041,270 ratings. FLO HEALTH UK LIMITED is the developer and the seller. Flo needs iOS 17.0 or later. It runs on Apple Watch (watchOS 10.0 or later). The age rating on the listing is 13+. The help center also documents an Android app.
 
 The listing describes a period, ovulation, pregnancy, and perimenopause tracker. [Pregnancy mode](https://help.flo.health/hc/en-us/articles/360054523711-What-is-Pregnancy-mode-and-how-do-I-activate-it) shows your gestational age and each pregnancy week. Period and ovulation predictions are in the free version. Flo Premium is an optional subscription, billed by Apple or Google.
 
