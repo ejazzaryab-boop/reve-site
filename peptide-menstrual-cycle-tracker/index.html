@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFD2QR3K"></script>
@@ -11,10 +10,10 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Peptide &amp; Menstrual Cycle Tracker | Revé</title>
-<meta content="Track a peptide cycle, a protocol or schedule, next to your menstrual cycle. Every dose, check-in, and measurement logged in Revé is tagged with cycle phase." name="description"/>
+<meta content="Revé, a peptide cycle tracker, tags every dose, every check-in, and every measurement with your menstrual cycle phase." name="description"/>
 <link href="https://usereve.com/peptide-menstrual-cycle-tracker/" rel="canonical"/>
 <meta content="Peptide &amp; Menstrual Cycle Tracker | Revé" property="og:title"/>
-<meta content="Track a peptide cycle, a protocol or schedule, next to your menstrual cycle. Every dose, check-in, and measurement logged in Revé is tagged with cycle phase." property="og:description"/>
+<meta content="Revé, a peptide cycle tracker, tags every dose, every check-in, and every measurement with your menstrual cycle phase." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="Revé" property="og:site_name"/>
 <meta content="https://usereve.com/peptide-menstrual-cycle-tracker/" property="og:url"/>
@@ -24,7 +23,7 @@
 <meta content="Revé wordmark on a cream background" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Peptide &amp; Menstrual Cycle Tracker | Revé" name="twitter:title"/>
-<meta content="Track a peptide cycle, a protocol or schedule, next to your menstrual cycle. Every dose, check-in, and measurement logged in Revé is tagged with cycle phase." name="twitter:description"/>
+<meta content="Revé, a peptide cycle tracker, tags every dose, every check-in, and every measurement with your menstrual cycle phase." name="twitter:description"/>
 <meta content="https://usereve.com/assets/og-image.png" name="twitter:image"/>
 <meta content="Revé wordmark on a cream background" name="twitter:image:alt"/>
 <link href="/assets/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
@@ -36,6 +35,20 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet"/>
 <link href="/assets/content.css?v=footer-groups-2" rel="stylesheet"/>
+<style>
+  .checked { margin: 0 0 16px; font: 12.5px/1.6 var(--mono); letter-spacing: 0.02em; color: var(--muted); }
+  .phase-table-wrap { overflow-x: auto; margin: 8px 0 0; border: 1px solid var(--border); border-radius: 14px; background: var(--card); }
+  .phase-table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.45; }
+  .phase-table caption { caption-side: bottom; text-align: left; padding: 12px 16px 14px; font: 12.5px/1.6 var(--mono); letter-spacing: 0.02em; color: var(--muted); }
+  .phase-table th, .phase-table td { text-align: left; vertical-align: top; padding: 12px 16px; border-bottom: 1px solid var(--divider); }
+  .phase-table thead th { font: 500 11px/1.4 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); background: var(--card-alt); }
+  .phase-table tbody th { color: var(--ink); font-weight: 600; }
+  .phase-table tbody tr:last-child th, .phase-table tbody tr:last-child td { border-bottom: 0; }
+  .sources-list { margin: 18px 0 0; padding-left: 22px; font-size: 15.5px; color: var(--ink-soft); }
+  .sources-list li { margin: 10px 0; }
+  .editorial-band .eyebrow { display: block; margin-bottom: 12px; }
+  .editorial-band .body-copy { margin: 0; max-width: 42em; }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -72,7 +85,7 @@
       "@id": "https://usereve.com/#app",
       "name": "Revé",
       "url": "https://usereve.com/",
-      "description": "Revé is a peptide tracker built for women. Track doses, symptoms, progress, supplements, and menstrual-cycle context together in one app.",
+      "description": "Revé tags every dose, every check-in, and every measurement with menstrual cycle phase, and lets you compare phase by phase and cycle to cycle.",
       "installUrl": "https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933",
       "publisher": {
         "@id": "https://usereve.com/#organization"
@@ -85,50 +98,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Can I track peptides and my menstrual cycle together?",
+          "name": "What can I write in a check-in?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Every dose, check-in, and measurement logged in Revé is tagged with cycle phase. Revé compares those logs phase by phase and cycle to cycle."
+            "text": "You can record mood, energy, sleep, appetite, and changes you notice. Those are notes you choose to log. They are not effects caused by a peptide. How to log symptoms by cycle phase walks through a daily note."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the difference between a peptide cycle and a menstrual cycle?",
+          "name": "How do I know what phase a day is?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A peptide cycle may refer to a protocol or schedule. A menstrual cycle refers to the biological menstrual cycle. Revé lets you keep routine records alongside menstrual-cycle context without treating the two as the same thing."
+            "text": "The cycle phase calculator estimates a label from your last period and your usual lengths. How to log symptoms by cycle phase shows how to name the phase on a log."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Revé recommend changing peptide doses based on cycle phase?",
+          "name": "What if my cycle is not 28 days?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Revé does not recommend changes to doses, medications, compounds, or protocols based on menstrual-cycle phase. It is a personal tracking tool, not medical advice."
+            "text": "The Office on Women's Health calls a typical cycle 28 days, and calls periods regular when they usually come every 24 to 38 days. Length can change from month to month."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I track symptoms alongside my peptide routine?",
+          "name": "Can I write this on paper?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. You can record symptoms and check-ins such as mood, energy, sleep, and appetite, then review those entries alongside your routine and menstrual-cycle context."
+            "text": "The printable cycle phase calendar is a blank page for one cycle. You write the cycle day, the phase, and what you logged."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I track supplements too?",
+          "name": "Where do I put measurements?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Revé lets you keep supplement records with your peptide routine and check-ins. These are personal tracking records, not recommendations about what to take."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Revé made specifically for women?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Revé is built around women’s tracking needs, bringing menstrual-cycle context together with peptide routines, supplements, symptoms, and progress."
+            "text": "Progress by cycle phase is the page for measurement notes."
           }
         }
       ]
@@ -157,12 +162,12 @@
 <nav aria-label="Breadcrumb" class="breadcrumbs">
 <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Peptide &amp; Menstrual Cycle Tracker</span>
 </nav>
-<!-- Visual 1: homepage cycle ring, used as an illustration rather than a product screenshot. -->
 <div class="hero-grid">
 <div>
-<span class="eyebrow"><span aria-hidden="true" class="dot"></span> Your routine, with cycle context</span>
+<span class="eyebrow"><span aria-hidden="true" class="dot"></span> Phase tag on every log</span>
 <h1 id="page-title">Peptide &amp; <em>Menstrual Cycle Tracker</em></h1>
-<p class="lede">Keep your peptide routine in view of your own menstrual cycle. Revé brings routine records, symptoms, check-ins, progress, and supplements together with cycle-phase context.</p>
+<p class="checked">Checked Dec 8, 2026.</p>
+<p class="lede">Revé, a peptide cycle tracker, tags every dose, every check-in, and every measurement with your menstrual cycle phase, and lets you compare phase by phase and cycle to cycle.</p>
 <div class="app-store-cta">
 <a href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"><img alt="Download Reve: Peptide &amp; Cycle Tracker on the App Store" height="40" src="/assets/app-store-badge.svg" width="120"/></a>
 <span class="search-note">Search Reve: Peptide &amp; Cycle Tracker on the App Store.</span>
@@ -170,89 +175,117 @@
 </div>
 <figure class="ring-card card">
 <div class="ring-viz">
-<svg aria-label="Illustrative cycle ring with four colored phases" class="ring" role="img" viewbox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<svg aria-label="Illustration of a cycle ring with four colored phases" class="ring" role="img" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
 <g transform="rotate(-90 120 120)">
-<circle class="ring-arc" cx="120" cy="120" pathlength="1" r="94" stroke="#A8503A" stroke-dasharray="0.18 1" stroke-dashoffset="0"></circle>
-<circle class="ring-arc" cx="120" cy="120" pathlength="1" r="94" stroke="#6E7B53" stroke-dasharray="0.24 1" stroke-dashoffset="-0.22"></circle>
-<circle class="ring-arc" cx="120" cy="120" pathlength="1" r="94" stroke="#A36A1E" stroke-dasharray="0.08 1" stroke-dashoffset="-0.50"></circle>
-<circle class="ring-arc" cx="120" cy="120" pathlength="1" r="94" stroke="#034F32" stroke-dasharray="0.34 1" stroke-dashoffset="-0.62"></circle>
+<circle class="ring-arc" cx="120" cy="120" pathLength="1" r="94" stroke="#A8503A" stroke-dasharray="0.18 1" stroke-dashoffset="0"></circle>
+<circle class="ring-arc" cx="120" cy="120" pathLength="1" r="94" stroke="#6E7B53" stroke-dasharray="0.24 1" stroke-dashoffset="-0.22"></circle>
+<circle class="ring-arc" cx="120" cy="120" pathLength="1" r="94" stroke="#A36A1E" stroke-dasharray="0.08 1" stroke-dashoffset="-0.50"></circle>
+<circle class="ring-arc" cx="120" cy="120" pathLength="1" r="94" stroke="#034F32" stroke-dasharray="0.34 1" stroke-dashoffset="-0.62"></circle>
 </g>
 </svg>
 <div aria-hidden="true" class="ring-center"><span class="ring-day">Day 9</span><span class="ring-phase">Follicular</span></div>
 </div>
 <figcaption class="legend"><span class="m">Menstrual</span><span class="f">Follicular</span><span class="o">Ovulatory</span><span class="l">Luteal</span></figcaption>
+<p class="visual-caption">Illustration.</p>
 </figure>
 </div>
 </div>
-<div class="wrap">
-<section aria-labelledby="overview-title" class="card answer-block">
-<div><h2 class="serif-head" id="overview-title">Can you track peptides and your menstrual cycle together?</h2></div>
-<p class="lede">Yes. Every dose, check-in, and measurement logged in Revé is tagged with cycle phase. Revé compares those logs phase by phase and cycle to cycle, without telling you to change a dose or protocol based on cycle phase.</p>
-</section>
-</div>
-<section aria-labelledby="section-one-title" class="content-section wrap" id="tracking-with-cycle-context">
-<div class="head-block">
-<span class="eyebrow">01 / Your records, together</span>
-<h2 class="serif-head" id="section-one-title">What can you track alongside your menstrual cycle?</h2>
-<p class="lede">Peptide routines, supplements, symptoms, and progress can sit alongside your menstrual-cycle context. Revé keeps these different records connected for personal review.</p>
-</div>
-<div class="feature-grid"><div class="card feature-card"><h3>Peptide routine</h3><p>Record your peptide routine so you have a history to look back on alongside your cycle context.</p></div><div class="card feature-card"><h3>Supplements</h3><p>Keep supplement entries with your peptide records, rather than in a separate set of notes.</p></div><div class="card feature-card"><h3>Symptoms &amp; check-ins</h3><p>Note how you feel, including mood, energy, sleep, and appetite, as part of your personal record.</p></div><div class="card feature-card"><h3>Progress</h3><p>Keep progress entries together with the routine and check-ins you have logged.</p></div><div class="card feature-card"><h3>Menstrual-cycle context</h3><p>View your entries alongside menstrual-cycle phase so the timing stays part of your history.</p></div></div>
-<div class="thesis">
-<h2 class="serif-head">Your peptide routine is only part of the picture.</h2>
-<p class="thesis-copy">Revé keeps your peptide tracking, check-ins, progress, supplements, and menstrual-cycle context together so you can review your own history in one place.</p>
-<div aria-hidden="true" class="phase-strip"><span></span><span></span><span></span><span></span></div>
-</div>
-</section>
-<!-- Three-step layout reused from the homepage visual language. -->
-<section aria-labelledby="section-three-title" class="wrap content-section cycle-section" id="two-meanings-of-cycle">
-<div class="head-block"><span class="eyebrow">02 / Two meanings of cycle</span><h2 class="serif-head" id="section-three-title">A peptide cycle and a menstrual cycle are not the same thing.</h2><p class="lede">A “peptide cycle” may mean a protocol or schedule. A menstrual cycle is the biological menstrual cycle. They describe different things, even when the same word is used.</p><p class="lede">Revé keeps your routine records alongside menstrual-cycle context without treating them as interchangeable. Seeing both in your history is not a reason to change a medication, compound, dose, or protocol.</p></div>
-<figure class="card cycle-panel">
-<div aria-hidden="true" class="cycles">
-<div class="cyc"><span class="lab">Cycle 1</span><div class="bars"><span></span><span></span><span></span><span></span></div></div>
-<div class="cyc"><span class="lab">Cycle 2</span><div class="bars"><span></span><span></span><span></span><span></span></div></div>
-<div class="cyc"><span class="lab">Cycle 3</span><div class="bars"><span></span><span></span><span></span><span></span></div></div>
-</div>
-<figcaption class="visual-caption">Your logged routine, viewed alongside menstrual-cycle context.</figcaption>
-<p class="visual-note">Illustrative cycle visual. Tracking cycle context does not predict drug response or provide treatment guidance.</p>
-</figure>
-</section><section aria-labelledby="section-two-title" class="band" id="how-reve-works">
-<div class="wrap content-section">
-<div class="head-block"><span class="eyebrow">03 / How Revé works</span><h2 class="serif-head" id="section-two-title">How Revé helps you track peptides with cycle context</h2><p class="lede">Record your routine and check-ins, then review them alongside your menstrual-cycle information. Revé brings your own entries into one tracking experience.</p></div>
-<div class="steps">
-<div class="card step"><span aria-hidden="true" class="num">01</span><h3>Record your routine</h3><p class="body-copy">Log the peptide and supplement routine you are tracking.</p></div>
-<div class="card step"><span aria-hidden="true" class="num">02</span><h3>Add your check-ins</h3><p class="body-copy">Add symptoms, mood, energy, sleep, appetite, or progress to your record.</p></div>
-<div class="card step"><span aria-hidden="true" class="num">03</span><h3>Review your history with menstrual-cycle context</h3><p class="body-copy">Look back at your entries with cycle-phase context in the same place.</p></div>
-</div>
-</div>
-</section>
-<!-- Visual 4: decorative cycle cards adapted from the homepage; no measurements or outcomes implied. -->
 
-<section aria-labelledby="choosing-title" class="band" id="choosing-a-tracker">
+<section aria-labelledby="tag-title" class="wrap content-section" id="how-reve-works">
+<div class="head-block">
+<span class="eyebrow">01 / The phase tag</span>
+<h2 class="serif-head" id="tag-title">What gets a phase tag</h2>
+</div>
+<div class="phase-table-wrap">
+<table class="phase-table">
+<caption>Source: the <a href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933" rel="noopener">US App Store listing</a>.</caption>
+<thead>
+<tr><th scope="col">What you log</th><th scope="col">Phase tag</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Peptide dose</th><td>Yes</td></tr>
+<tr><th scope="row">Check-in</th><td>Yes</td></tr>
+<tr><th scope="row">Measurement</th><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section aria-labelledby="two-cycles-title" class="band" id="two-meanings-of-cycle">
 <div class="wrap content-section">
-<div class="head-block"><span class="eyebrow">04 / Find your fit</span><h2 class="serif-head" id="choosing-title">What should women look for in a peptide tracker with cycle context?</h2><p class="lede">Look for routine records and menstrual-cycle context you can review together, with check-ins simple enough to use consistently. A tracker should help organize your history without making medical decisions.</p></div>
-<div class="steps">
-<div class="card step"><span aria-hidden="true" class="num">01</span><h3>Routine and cycle context together</h3><p class="body-copy">Choose one place to review peptide records, supplements, and menstrual-cycle information.</p></div>
-<div class="card step"><span aria-hidden="true" class="num">02</span><h3>Simple check-ins, useful history</h3><p class="body-copy">Look for a clear way to record how you feel and revisit your progress over time.</p></div>
-<div class="card step"><span aria-hidden="true" class="num">03</span><h3>Tracking with a clear boundary</h3><p class="body-copy">Keep personal observations separate from dosing advice, diagnoses, and predictions about response.</p></div>
+<div class="head-block">
+<span class="eyebrow">02 / Two meanings of cycle</span>
+<h2 class="serif-head" id="two-cycles-title">A peptide cycle and a menstrual cycle are not the same thing.</h2>
+<p class="lede">A peptide cycle is an on/off schedule, time on and then time off. A menstrual cycle is counted from the first day of your period up to the first day of your next period. That count is how the <a href="https://www.womenshealth.gov/menstrual-cycle/your-menstrual-cycle" rel="noopener">Office on Women's Health</a> describes it.</p>
+<p class="body-copy">For everything Revé logs, see <a href="/peptide-tracker-for-women/">peptide tracker for women</a>.</p>
 </div>
 </div>
 </section>
+
+<section aria-labelledby="what-else-title" class="wrap content-section" id="what-else">
+<div class="head-block">
+<span class="eyebrow">03 / In the same log</span>
+<h2 class="serif-head" id="what-else-title">What else you can keep</h2>
+<p class="lede">You can log a dose, the time you took it, and a schedule, and you can set a reminder. You can keep progress photos over time. The app includes plain language reference material on compounds. A 90 day goal comes back on day 30, day 60, and day 90.</p>
+</div>
+</section>
+
 <section aria-labelledby="faq-title" class="wrap content-section" id="faqs">
-<div class="head-block"><span class="eyebrow">05 / A few answers</span><h2 class="serif-head" id="faq-title">Questions about tracking peptides with your menstrual cycle</h2></div>
-<div class="feature-grid"><div class="card feature-card"><h3>Can I track peptides and my menstrual cycle together?</h3><p>Yes. Every dose, check-in, and measurement logged in Revé is tagged with cycle phase. Revé compares those logs phase by phase and cycle to cycle.</p></div><div class="card feature-card"><h3>What is the difference between a peptide cycle and a menstrual cycle?</h3><p>A peptide cycle may refer to a protocol or schedule. A menstrual cycle refers to the biological menstrual cycle. Revé lets you keep routine records alongside menstrual-cycle context without treating the two as the same thing.</p></div><div class="card feature-card"><h3>Does Revé recommend changing peptide doses based on cycle phase?</h3><p>No. Revé does not recommend changes to doses, medications, compounds, or protocols based on menstrual-cycle phase. It is a personal tracking tool, not medical advice.</p></div><div class="card feature-card"><h3>Can I track symptoms alongside my peptide routine?</h3><p>Yes. You can record symptoms and check-ins such as mood, energy, sleep, and appetite, then review those entries alongside your routine and menstrual-cycle context.</p></div><div class="card feature-card"><h3>Can I track supplements too?</h3><p>Yes. Revé lets you keep supplement records with your peptide routine and check-ins. These are personal tracking records, not recommendations about what to take.</p></div><div class="card feature-card"><h3>Is Revé made specifically for women?</h3><p>Yes. Revé is built around women’s tracking needs, bringing menstrual-cycle context together with peptide routines, supplements, symptoms, and progress.</p></div></div>
-<p class="body-copy">Explore <a href="/peptide-tracker-for-women/">peptide tracking for women</a> and <a href="/supplement-tracker-for-women/">supplement tracking for women</a>, see <a href="/glp-1-tracker-for-women/">GLP-1 tracking for women</a>, or find more answers in the <a href="/faq/">Revé FAQ</a>. For paper, the <a href="/peptide-and-cycle-log-template/">peptide and cycle log template</a> is a free printable sheet with cycle day and cycle phase.</p>
+<div class="head-block">
+<span class="eyebrow">04 / A few answers</span>
+<h2 class="serif-head" id="faq-title">Questions about the phase tag</h2>
+</div>
+<div class="feature-grid">
+<div class="card feature-card">
+<h3>What can I write in a check-in?</h3>
+<p>You can record mood, energy, sleep, appetite, and changes you notice. Those are notes you choose to log. They are not effects caused by a peptide. <a href="/guides/how-to-log-symptoms-by-cycle-phase/">How to log symptoms by cycle phase</a> walks through a daily note.</p>
+</div>
+<div class="card feature-card">
+<h3>How do I know what phase a day is?</h3>
+<p>The <a href="/cycle-phase-calculator/">cycle phase calculator</a> estimates a label from your last period and your usual lengths. <a href="/guides/how-to-log-symptoms-by-cycle-phase/">How to log symptoms by cycle phase</a> shows how to name the phase on a log.</p>
+</div>
+<div class="card feature-card">
+<h3>What if my cycle is not 28 days?</h3>
+<p>The <a href="https://www.womenshealth.gov/menstrual-cycle/your-menstrual-cycle" rel="noopener">Office on Women's Health</a> calls a typical cycle 28 days, and calls periods regular when they usually come every 24 to 38 days. Length can change from month to month.</p>
+</div>
+<div class="card feature-card">
+<h3>Can I write this on paper?</h3>
+<p>The <a href="/guides/printable-cycle-phase-calendar/">printable cycle phase calendar</a> is a blank page for one cycle. You write the cycle day, the phase, and what you logged.</p>
+</div>
+<div class="card feature-card">
+<h3>Where do I put measurements?</h3>
+<p><a href="/progress-tracking-by-cycle-phase/">Progress by cycle phase</a> is the page for measurement notes.</p>
+</div>
+</div>
 </section>
+
+<section aria-labelledby="sources-title" class="wrap content-section sources-section" id="sources">
+<div class="head-block">
+<span class="eyebrow">Sources</span>
+<h2 class="serif-head" id="sources-title">Where these facts come from</h2>
+<ol class="sources-list">
+<li><a href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933" rel="noopener">Reve: Peptide &amp; Cycle Tracker</a>, US App Store listing. Phase tag on every dose, every check-in, and every measurement. Compare phase by phase and cycle to cycle. Dose, time, schedule, reminders, progress photos, and plain language reference material on compounds. Version 1.0.3 notes on that listing: a 90 day goal comes back on day 30, day 60, and day 90.</li>
+<li><a href="https://www.womenshealth.gov/menstrual-cycle/your-menstrual-cycle" rel="noopener">Your menstrual cycle</a>, Office on Women's Health, U.S. HHS. Page last updated December 4, 2026. The cycle is counted from the first day of your period up to the first day of your next period. A typical cycle is 28 days. Periods are regular when they usually come every 24 to 38 days. Length can change from month to month.</li>
+</ol>
+</div>
+</section>
+
+<div class="editorial-band">
+<div class="wrap content-section">
+<span class="eyebrow">A clear boundary</span>
+<p class="body-copy">Revé is a personal log. It does not tell you what to take, when to take it, or to change anything by cycle phase. It is not medical advice. Talk with a qualified professional about your own health decisions.</p>
+</div>
+</div>
 
 <section aria-labelledby="download-title" class="cta">
 <div class="wrap narrow">
-<span class="eyebrow">Built for her tracking</span>
-<h2 class="serif-head" id="download-title">Keep your routine and your cycle context connected.</h2>
-<p class="lede">Bring your peptide records, supplements, check-ins, and progress into one place with Revé.</p>
+<span class="eyebrow">On the App Store</span>
+<h2 class="serif-head" id="download-title">The phase stays on the log.</h2>
+<p class="lede">For iPhone.</p>
 <div class="app-store-cta">
 <a href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"><img alt="Download Reve: Peptide &amp; Cycle Tracker on the App Store" height="40" src="/assets/app-store-badge.svg" width="120"/></a>
 <span class="search-note">Search Reve: Peptide &amp; Cycle Tracker on the App Store.</span>
 </div>
-<p class="disclaimer">Revé helps you see your own logged patterns. It doesn't tell you what to take, and it doesn't predict how you'll respond. It isn't medical advice. Talk to a qualified professional about your own health decisions.</p>
 </div>
 </section>
 </article>
