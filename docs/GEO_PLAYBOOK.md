@@ -192,8 +192,11 @@ Verify every drug fact against the current label before writing.
 - ☐ Spin out single-term pages only where a term has its own search demand and a cycle-specific angle (e.g. "peptide cycle vs menstrual cycle").
 
 ### G. Fix the existing pages
-- ☐ Merge or differentiate peptide-tracker-for-women / womens-peptide-app / peptide-menstrual-cycle-tracker. Pick one canonical page for "peptide tracker for women" and turn the others into answers to different questions.
-- ☐ Give each existing page an answer-first opening sentence with a specific fact, and cut repeated disclaimers down to one boundary block.
+- ☐ Merge or differentiate peptide-tracker-for-women / womens-peptide-app / peptide-menstrual-cycle-tracker. Pick one canonical page for "peptide tracker for women" and turn the others into answers to different questions. Owner approved this split on Dec 5, 2026 (issue #35). Keep all three URLs. No redirects.
+  - ☑ (a) `/peptide-menstrual-cycle-tracker/` is the cycle phase page and the single target for "peptide cycle tracker". Updated Dec 8, 2026.
+  - ☐ (b) `/peptide-tracker-for-women/` is the canonical page for "peptide tracker for women".
+  - ☐ (c) `/womens-peptide-app/` is the brand page for what Revé is.
+- ☐ Give each existing page an answer-first opening sentence with a specific fact, and cut repeated disclaimers down to one boundary block. `/peptide-menstrual-cycle-tracker/` has that opening and one boundary block as of Dec 8, 2026. The other product pages are still open.
 
 ---
 
