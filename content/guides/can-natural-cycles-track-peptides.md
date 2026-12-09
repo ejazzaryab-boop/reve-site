@@ -73,13 +73,7 @@ note = "US listing. NaturalCycles Nordic AB. 4.8 stars from 30,564 ratings. iOS 
 title = "Reve: Peptide & Cycle Tracker on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"
-note = "US listing. iPhone, iOS 17 or later. Free to download. A subscription is required to use the app. A peptide dose is tagged with the cycle phase."
-
-[[sources]]
-title = "Privacy Policy"
-publisher = "Revé"
-url = "https://legal.usereve.com/privacy"
-note = "Period start dates, calculated phases, dose logs and timing, journal notes, moods, symptoms, measurements, progress photos, and ages 18 and older."
+note = "US listing. iPhone, iOS 17 or later. Free to download. A subscription is required to use the app. A peptide dose is tagged with the cycle phase. Mood, energy, sleep, appetite, and other changes you notice."
 +++
 
 ## What you can log
@@ -87,12 +81,12 @@ note = "Period start dates, calculated phases, dose logs and timing, journal not
 |  | Natural Cycles | Peptide tracker |
 | --- | --- | --- |
 | What you log | A custom tracker for a medication or an injection day | A dose and its timing |
-| Daily check-in | Symptoms, mood, and lifestyle trackers you choose | Journal notes, moods, and symptoms |
+| Daily check-in | Symptoms, mood, and lifestyle trackers you choose | Mood, energy, sleep, and appetite |
 | Cycle | Fertility status from your temperature | A peptide dose tagged with your cycle phase |
 
 Natural Cycles' column is from its [help center](https://help.naturalcycles.com/hc/en-us/articles/12124550048925-How-to-log-data) and its [custom tracker article](https://www.naturalcycles.com/cyclematters/introducing-custom-trackers). The article says a custom tracker can record a medication or a treatment, including the day you administered an injection or took a medication. Personal trackers already in the app include cervical mucus, sex, skin, pain and symptoms, sleep and lifestyle, mood, and notes.
 
-The peptide tracker column is Revé on iPhone. You log a dose and its timing. A peptide dose is tagged with your cycle phase. You can also record journal notes, moods, symptoms, measurements, and progress photos. You enter period start dates, and Revé calculates cycle phases from them.
+The peptide tracker column is Revé on iPhone. You log a dose and its timing. A peptide dose is tagged with your cycle phase. You can also record mood, energy, sleep, appetite, and other changes you notice.
 
 ## Custom trackers and the daily check-in
 
@@ -150,4 +144,4 @@ The listing describes an FDA-cleared birth control app. It is 98% effective when
 
 Natural Cycles is the closer fit for a fertility or birth control app, including on Android, when a custom tracker is enough. [Can Flo track peptides?](/guides/can-flo-track-peptides/) and [Can Clue track peptides?](/guides/can-clue-track-peptides/) answer the same question for those apps.
 
-Revé is the closer fit on iPhone when you want a dose and its timing, with a peptide dose tagged with your cycle phase. It is free to download, a subscription is required to use it, and it needs iOS 17 or later. It is iPhone only, and it is for adults 18 and older. What the tirzepatide label says about the pill is in [Mounjaro, Zepbound and the pill](/guides/mounjaro-zepbound-birth-control/). Terms are in the [glossary](/guides/peptide-and-cycle-tracking-glossary/).
+Revé is the closer fit on iPhone when you want a dose and its timing, with a peptide dose tagged with your cycle phase. It is free to download, a subscription is required to use it, and it needs iOS 17 or later. It is iPhone only. What the tirzepatide label says about the pill is in [Mounjaro, Zepbound and the pill](/guides/mounjaro-zepbound-birth-control/). Terms are in the [glossary](/guides/peptide-and-cycle-tracking-glossary/).
