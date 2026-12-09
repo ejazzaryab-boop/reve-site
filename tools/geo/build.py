@@ -327,11 +327,13 @@ def head(title: str, description: str, url: str, og_type: str, schema: dict, ext
 COPYRIGHT_YEAR = 2026  # bumped automatically below to the newest guide's year
 
 
-def footer(current: str = "") -> str:
+def footer(current: str = "", skip: set[str] | None = None) -> str:
     def a(path, label):
         cur = ' aria-current="page"' if path == current else ""
         return f'          <a href="{path}"{cur}>{e(label)}</a>'
-    explore = "\n".join([a("/guides/", "Guides")] + [a(p, l) for p, l in PRODUCT_PAGES])
+    # Empty skip keeps the shared footer. A guide can omit product links it must not carry.
+    pages = PRODUCT_PAGES if not skip else [(p, l) for p, l in PRODUCT_PAGES if p not in skip]
+    explore = "\n".join([a("/guides/", "Guides")] + [a(p, l) for p, l in pages])
     return f"""  <footer>
     <div class="wrap footer-layout">
       <div class="footer-brand">
@@ -388,7 +390,9 @@ def related_guides_for(guide: dict, all_guides: list[dict]) -> list[dict]:
         return manual
     taken = {item["slug"] for item in manual}
     taken.add(guide["slug"])
-    pool = [item for item in all_guides if item["slug"] not in taken]
+    # skip_related_autofill keeps a new guide from replacing cards on pages that
+    # already filled their open slots. Named related_guides are unaffected.
+    pool = [item for item in all_guides if item["slug"] not in taken and not item.get("skip_related_autofill")]
     if not is_about_reve(guide):
         pool = [item for item in pool if not is_about_reve(item)]
     category = guide.get("category")
@@ -511,6 +515,7 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
 
     related = related_guides_for(g, all_guides)
     rel_links = [(x["path"], plain(x["h1"])) for x in related] + [(p, dict(PRODUCT_PAGES)[p]) for p in g.get("related_pages", [])]
+    skip_footer = set(g.get("omit_footer_pages") or [])
     rel_html = "\n".join(f'          <a class="card related-card" href="{p}"><span>{e(t)}</span></a>' for p, t in rel_links)
 
     boundary = e(g.get("boundary", "This page is general information, not medical advice. Revé is a personal logging tool. It does not prescribe, recommend doses, or tell you to change a treatment. Talk with a clinician or pharmacist about your own care."))
@@ -562,7 +567,7 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
         <div class="wrap narrow">
           <span class="eyebrow">On the App Store</span>
           <h2 id="download-title" class="serif-head">{e(g.get('cta_heading', 'Your log, tagged to your cycle.'))}</h2>
-          <p class="lede">Log peptides, supplements, GLP-1 routines, check-ins, and measurements. Revé tags each one with your cycle day and phase.</p>
+          <p class="lede">{e(g.get('cta_lede') or 'Log peptides, supplements, GLP-1 routines, check-ins, and measurements. Revé tags each one with your cycle day and phase.')}</p>
           {APP_CTA}
           <p class="disclaimer">Revé helps you see your own logged patterns. It doesn't tell you what to take, and it doesn't predict how you'll respond. It isn't medical advice.</p>
         </div>
@@ -570,7 +575,7 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
     </article>
   </main>
 
-""" + footer(g["path"])
+""" + footer(g["path"], skip_footer)
 
 
 # --------------------------------------------------------------------------- #
