@@ -11,7 +11,6 @@ updated = 2026-12-09
 about = ["Natural Cycles", "Peptide tracker", "Menstrual cycle tracking"]
 related_guides = ["mounjaro-zepbound-birth-control", "can-flo-track-peptides", "can-clue-track-peptides", "peptide-and-cycle-tracking-glossary"]
 related_pages = []
-omit_footer_pages = ["/peptide-menstrual-cycle-tracker/", "/womens-peptide-app/"]
 skip_related_autofill = true
 faq_heading = "Questions about logging this in Natural Cycles"
 cta_lede = "Log a dose and its timing on iPhone. A peptide dose is tagged with your cycle phase."
@@ -29,7 +28,7 @@ a = "In the morning, the Today page opens a Temperature Check-In so you can see 
 
 [[faq]]
 q = "What does Natural Cycles read and write in Apple Health?"
-a = "The help center says you can import or export period and period flow, spotting, cervical mucus, ovulation tests, and sex. Temperature is not synced to or from Apple Health, except that thermometer users can export temperature. The US listing says the connection reads and writes medications, body temperature, and cycle information. The sync is supported on iOS and is not supported on Android."
+a = "The help center says you can import or export period and period flow, spotting, cervical mucus, ovulation tests, and sex. Temperature is not synced to or from Apple Health. The US listing says the connection reads and writes medications, body temperature, and cycle information. The sync is supported on iOS and is not supported on Android."
 
 [[faq]]
 q = "Can I use Natural Cycles and Revé together?"
@@ -42,7 +41,7 @@ a = "The US listing says to consult a doctor before making any medical decisions
 [[sources]]
 title = "How to log data"
 publisher = "Natural Cycles Help Center"
-url = "https://help.naturalcycles.com/hc/en-us/articles/12124550048925-How-to-log-data"
+url = "https://help.naturalcycles.com/hc/en-us/articles/11834096469149-How-to-log-data"
 note = "Temperature Check-In, Evening Check-In, Daily Check-in, Create new, and Save."
 
 [[sources]]
@@ -54,8 +53,8 @@ note = "Create new under sex, skin, pain and symptoms, lifestyle, and mood. Seve
 [[sources]]
 title = "How to sync with Apple Health"
 publisher = "Natural Cycles Help Center"
-url = "https://help.naturalcycles.com/hc/en-us/articles/12126307961373-How-to-sync-with-Apple-Health"
-note = "Import and export list, temperature exception, iOS only, and import start dates."
+url = "https://help.naturalcycles.com/hc/en-us/articles/4405598610577-How-to-sync-with-Apple-Health"
+note = "Import and export list. Temperature is not synced. iOS only."
 
 [[sources]]
 title = "Get the Natural Cycles app"
@@ -84,13 +83,13 @@ note = "US listing. iPhone, iOS 17 or later. Free to download. A subscription is
 | Daily check-in | Symptoms, mood, and lifestyle trackers you choose | Mood, energy, sleep, and appetite |
 | Cycle | Fertility status from your temperature | A peptide dose tagged with your cycle phase |
 
-Natural Cycles' column is from its [help center](https://help.naturalcycles.com/hc/en-us/articles/12124550048925-How-to-log-data) and its [custom tracker article](https://www.naturalcycles.com/cyclematters/introducing-custom-trackers). The article says a custom tracker can record a medication or a treatment, including the day you administered an injection or took a medication. Personal trackers already in the app include cervical mucus, sex, skin, pain and symptoms, sleep and lifestyle, mood, and notes.
+Natural Cycles' column is from its [help center](https://help.naturalcycles.com/hc/en-us/articles/11834096469149-How-to-log-data) and its [custom tracker article](https://www.naturalcycles.com/cyclematters/introducing-custom-trackers). The article says a custom tracker can record a medication or a treatment, including the day you administered an injection or took a medication. Personal trackers already in the app include cervical mucus, sex drive and intimacy, skin, pain and symptoms, sleep and lifestyle, mood, and notes.
 
 The peptide tracker column is Revé on iPhone. You log a dose and its timing. A peptide dose is tagged with your cycle phase. You can also record mood, energy, sleep, appetite, and other changes you notice.
 
 ## Custom trackers and the daily check-in
 
-From the [custom tracker article](https://www.naturalcycles.com/cyclematters/introducing-custom-trackers). The [help center](https://help.naturalcycles.com/hc/en-us/articles/12124550048925-How-to-log-data) says to open the category and tap Create new to log a unique symptom.
+From the [custom tracker article](https://www.naturalcycles.com/cyclematters/introducing-custom-trackers). The [help center](https://help.naturalcycles.com/hc/en-us/articles/11834096469149-How-to-log-data) says to open the category and tap Create new to log a unique symptom.
 
 Add a tracker:
 
@@ -115,7 +114,7 @@ The plus button also opens the full list of lifestyle and symptom trackers.
 
 The [US listing](https://apps.apple.com/us/app/natural-cycles-fertility-app/id765535549) says Natural Cycles connects with Apple Health to read and write your health data, including medications, body temperature, and cycle information.
 
-The [help center](https://help.naturalcycles.com/hc/en-us/articles/12126307961373-How-to-sync-with-Apple-Health) says you can import or export these types:
+The [help center](https://help.naturalcycles.com/hc/en-us/articles/4405598610577-How-to-sync-with-Apple-Health) says you can import or export these types:
 
 - Period and period flow
 - Spotting
@@ -123,7 +122,7 @@ The [help center](https://help.naturalcycles.com/hc/en-us/articles/1212630796137
 - Ovulation tests
 - Sex
 
-Temperature is not synced to or from Apple Health. Thermometer users can export temperature to Apple Health. Other temperatures come from the measuring device, or from a log you enter in the app.
+Temperature is not synced to or from Apple Health. Temperatures come from your device, or from a log you enter in the app.
 
 Turn on the sync:
 
@@ -133,8 +132,6 @@ Turn on the sync:
 4. On the iPhone, open Settings, then Privacy, then Health, then Natural Cycles, and allow access.
 
 After that, data syncs when you open Natural Cycles. The help center says this sync is supported on iOS and is not supported on Android.
-
-If you previously used hormonal birth control, import starts at the withdrawal bleed end date, or on the day the account was created if you did not log a withdrawal bleed. The help center says those hormones inhibit ovulation and affect body temperature, so they cannot be combined with Natural Cycles. After a pregnancy, import starts on the date the pregnancy ended.
 
 ## Which app fits
 

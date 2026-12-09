@@ -327,13 +327,11 @@ def head(title: str, description: str, url: str, og_type: str, schema: dict, ext
 COPYRIGHT_YEAR = 2026  # bumped automatically below to the newest guide's year
 
 
-def footer(current: str = "", skip: set[str] | None = None) -> str:
+def footer(current: str = "") -> str:
     def a(path, label):
         cur = ' aria-current="page"' if path == current else ""
         return f'          <a href="{path}"{cur}>{e(label)}</a>'
-    # Empty skip keeps the shared footer. A guide can omit product links it must not carry.
-    pages = PRODUCT_PAGES if not skip else [(p, l) for p, l in PRODUCT_PAGES if p not in skip]
-    explore = "\n".join([a("/guides/", "Guides")] + [a(p, l) for p, l in pages])
+    explore = "\n".join([a("/guides/", "Guides")] + [a(p, l) for p, l in PRODUCT_PAGES])
     return f"""  <footer>
     <div class="wrap footer-layout">
       <div class="footer-brand">
@@ -515,7 +513,6 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
 
     related = related_guides_for(g, all_guides)
     rel_links = [(x["path"], plain(x["h1"])) for x in related] + [(p, dict(PRODUCT_PAGES)[p]) for p in g.get("related_pages", [])]
-    skip_footer = set(g.get("omit_footer_pages") or [])
     rel_html = "\n".join(f'          <a class="card related-card" href="{p}"><span>{e(t)}</span></a>' for p, t in rel_links)
 
     boundary = e(g.get("boundary", "This page is general information, not medical advice. Revé is a personal logging tool. It does not prescribe, recommend doses, or tell you to change a treatment. Talk with a clinician or pharmacist about your own care."))
@@ -575,7 +572,7 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
     </article>
   </main>
 
-""" + footer(g["path"], skip_footer)
+""" + footer(g["path"])
 
 
 # --------------------------------------------------------------------------- #
