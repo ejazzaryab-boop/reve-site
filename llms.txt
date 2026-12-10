@@ -33,6 +33,7 @@
 - [FAQ](https://usereve.com/faq/): Answers to common questions about Revé, including peptide and GLP-1 routines, supplements, menstrual-cycle context, and personal tracking.
 
 ## Guides
+- [Can Natural Cycles track peptides? Partly](https://usereve.com/guides/can-natural-cycles-track-peptides/): Partly. A custom tracker can record a medication or an injection day. You choose what appears in the daily check-in. (updated 2026-12-09)
 - [How to log symptoms by cycle phase](https://usereve.com/guides/how-to-log-symptoms-by-cycle-phase/): Write each symptom on the day you notice it, with the cycle day and the phase. Keep that daily record for at least 2 to 3 months. (updated 2026-12-07)
 - [Women's peptide and cycle tracker apps on the US App Store: December 2026](https://usereve.com/guides/womens-peptide-and-cycle-tracker-apps-dataset/): 15 US App Store apps qualify. 11 of 15 describe menstrual cycle support, 2 only in part. Re-checked monthly. (updated 2026-12-07)
 - [A printable cycle phase calendar you fill in yourself](https://usereve.com/guides/printable-cycle-phase-calendar/): Blank calendar for one cycle, 38 rows on one page. You write the cycle day, the phase, and what you logged. (updated 2026-12-07)

@@ -388,7 +388,9 @@ def related_guides_for(guide: dict, all_guides: list[dict]) -> list[dict]:
         return manual
     taken = {item["slug"] for item in manual}
     taken.add(guide["slug"])
-    pool = [item for item in all_guides if item["slug"] not in taken]
+    # skip_related_autofill keeps a new guide from replacing cards on pages that
+    # already filled their open slots. Named related_guides are unaffected.
+    pool = [item for item in all_guides if item["slug"] not in taken and not item.get("skip_related_autofill")]
     if not is_about_reve(guide):
         pool = [item for item in pool if not is_about_reve(item)]
     category = guide.get("category")
@@ -562,7 +564,7 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
         <div class="wrap narrow">
           <span class="eyebrow">On the App Store</span>
           <h2 id="download-title" class="serif-head">{e(g.get('cta_heading', 'Your log, tagged to your cycle.'))}</h2>
-          <p class="lede">Log peptides, supplements, GLP-1 routines, check-ins, and measurements. Revé tags each one with your cycle day and phase.</p>
+          <p class="lede">{e(g.get('cta_lede') or 'Log peptides, supplements, GLP-1 routines, check-ins, and measurements. Revé tags each one with your cycle day and phase.')}</p>
           {APP_CTA}
           <p class="disclaimer">Revé helps you see your own logged patterns. It doesn't tell you what to take, and it doesn't predict how you'll respond. It isn't medical advice.</p>
         </div>
