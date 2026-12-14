@@ -5,9 +5,9 @@ h1 = "Can Clue track peptides? *Partly*"
 crumb = "Can Clue track peptides?"
 category = "App comparison"
 description = "Clue added a GLP-1 option under Medications. For other peptides, use a custom tag or a Clue Plus daily note."
-lede = "Checked Dec 7, 2026. What you can log in Clue, and what a peptide tracker logs instead."
+lede = "Checked Dec 14, 2026. What you can log in Clue, and what a peptide tracker logs instead."
 published = 2026-11-25
-updated = 2026-12-07
+updated = 2026-12-14
 about = ["Clue", "Peptide tracker", "Menstrual cycle tracking"]
 related_guides = ["best-glp-1-and-peptide-tracker-apps-for-women", "peptide-and-cycle-tracking-glossary", "is-reve-legit", "can-natural-cycles-track-peptides"]
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
@@ -18,7 +18,7 @@ Partly. Clue added a GLP-1 tracking option under Medications. For other peptides
 
 [[faq]]
 q = "Is there a limit on custom tags in Clue?"
-a = "No. Clue's what's new article says iOS 304.0 and Android 280.0 include unlimited custom tags for everyone. You can search the tracking options instead of scrolling through all 250. The example is to type something like cramps, or to create a tag."
+a = "No. Clue's what's new article says iOS 306.0 and Android 282.0 include unlimited custom tags for everyone. You can search the tracking options instead of scrolling through all 250. The example is to type something like cramps, or to create a tag."
 
 [[faq]]
 q = "If I delete a custom tag, do I keep the old entries?"
@@ -52,7 +52,7 @@ note = "Daily Notes are included with Clue Plus."
 title = "What's new in the Clue app?"
 publisher = "Clue Support"
 url = "https://support.helloclue.com/hc/en-us/articles/18141097264413-What-s-new-in-the-Clue-app"
-note = "Unlimited custom tags and a GLP-1 tracking option in iOS 304.0 and Android 280.0."
+note = "Unlimited custom tags and a GLP-1 tracking option in iOS 306.0 and Android 282.0."
 
 [[sources]]
 title = "What reminders are available in the Clue app?"
@@ -116,7 +116,7 @@ Add a tag:
 
 The tag then appears in the list, and you can track it when you need it. To remove it, tap the X next to the tag. If you have used that tag before, Clue deletes every past use, and that data cannot be recovered.
 
-[What's new](https://support.helloclue.com/hc/en-us/articles/18141097264413-What-s-new-in-the-Clue-app) says iOS 304.0 and Android 280.0 include a GLP-1 tracking option under Medications, unlimited custom tags for everyone, and search instead of scrolling through 250 tracking options. Update Android through Google Play. iOS 304.0 needs iOS 18 or later.
+[What's new](https://support.helloclue.com/hc/en-us/articles/18141097264413-What-s-new-in-the-Clue-app) says iOS 306.0 and Android 282.0 include a GLP-1 tracking option under Medications, unlimited custom tags for everyone, and search instead of scrolling through 250 tracking options. Update Android through Google Play. iOS 306.0 needs iOS 18 or later.
 
 Add a daily note:
 

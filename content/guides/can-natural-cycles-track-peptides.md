@@ -5,9 +5,9 @@ h1 = "Can Natural Cycles track peptides? *Partly*"
 crumb = "Can Natural Cycles track peptides?"
 category = "App comparison"
 description = "Partly. A custom tracker can record a medication or an injection day. You choose what appears in the daily check-in."
-lede = "Checked Dec 9, 2026. What you can log in Natural Cycles, and what a peptide tracker logs instead."
+lede = "Checked Dec 14, 2026. What you can log in Natural Cycles, and what a peptide tracker logs instead."
 published = 2026-12-09
-updated = 2026-12-09
+updated = 2026-12-14
 about = ["Natural Cycles", "Peptide tracker", "Menstrual cycle tracking"]
 related_guides = ["mounjaro-zepbound-birth-control", "can-flo-track-peptides", "can-clue-track-peptides", "peptide-and-cycle-tracking-glossary"]
 related_pages = []
@@ -28,7 +28,7 @@ a = "In the morning, the Today page opens a Temperature Check-In so you can see 
 
 [[faq]]
 q = "What does Natural Cycles read and write in Apple Health?"
-a = "The help center says you can import or export period and period flow, spotting, cervical mucus, ovulation tests, and sex. Temperature is not synced to or from Apple Health. The US listing says the connection reads and writes medications, body temperature, and cycle information. The sync is supported on iOS and is not supported on Android."
+a = "The help center says you can import or export period and period flow, spotting, cervical mucus, ovulation tests, and sex. Temperature is not synced to or from Apple Health, except that thermometer users can export their temperature to Apple Health. The US listing says the connection reads and writes medications, body temperature, and cycle information. The sync is supported on iOS and is not supported on Android."
 
 [[faq]]
 q = "Can I use Natural Cycles and Revé together?"
@@ -54,7 +54,7 @@ note = "Create new under sex, skin, pain and symptoms, lifestyle, and mood. Seve
 title = "How to sync with Apple Health"
 publisher = "Natural Cycles Help Center"
 url = "https://help.naturalcycles.com/hc/en-us/articles/4405598610577-How-to-sync-with-Apple-Health"
-note = "Import and export list. Temperature is not synced. iOS only."
+note = "Import and export list. Temperature is not synced, except thermometer users can export theirs. iOS only."
 
 [[sources]]
 title = "Get the Natural Cycles app"
@@ -66,7 +66,7 @@ note = "The app is available on iOS or Android."
 title = "Natural Cycles: Fertility App on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/natural-cycles-fertility-app/id765535549"
-note = "US listing. NaturalCycles Nordic AB. 4.8 stars from 30,564 ratings. iOS 16.7, Apple Watch, age 18 and older in the description. Apple Health reads and writes medications, body temperature, and cycle information."
+note = "US listing. NaturalCycles Nordic AB. 4.8 stars from 30,610 ratings. iOS 16.7, Apple Watch, age 18 and older in the description. Apple Health reads and writes medications, body temperature, and cycle information."
 
 [[sources]]
 title = "Reve: Peptide & Cycle Tracker on the App Store"
@@ -122,7 +122,7 @@ The [help center](https://help.naturalcycles.com/hc/en-us/articles/4405598610577
 - Ovulation tests
 - Sex
 
-Temperature is not synced to or from Apple Health. Temperatures come from your device, or from a log you enter in the app.
+Temperature is not synced to or from Apple Health, except that thermometer users can export their temperature to Apple Health. Other temperatures come from your device, or from a log you enter in the app.
 
 Turn on the sync:
 
@@ -135,7 +135,7 @@ After that, data syncs when you open Natural Cycles. The help center says this s
 
 ## Which app fits
 
-[Natural Cycles' US listing](https://apps.apple.com/us/app/natural-cycles-fertility-app/id765535549) shows 4.8 stars from 30,564 ratings. NaturalCycles Nordic AB is the developer and the seller. Natural Cycles needs iOS 16.7 or later. It runs on iPhone, iPad, and Apple Watch (watchOS 9.0 or later). The description says it is for women 18 and older. The [download page](https://app.naturalcycles.com/) offers the app on iOS or Android.
+[Natural Cycles' US listing](https://apps.apple.com/us/app/natural-cycles-fertility-app/id765535549) shows 4.8 stars from 30,610 ratings. NaturalCycles Nordic AB is the developer and the seller. Natural Cycles needs iOS 16.7 or later. It runs on iPhone, iPad, and Apple Watch (watchOS 9.0 or later). The description says it is for women 18 and older. The [download page](https://app.naturalcycles.com/) offers the app on iOS or Android.
 
 The listing describes an FDA-cleared birth control app. It is 98% effective when used as intended, and 93% effective with typical use. A monthly or annual subscription unlocks the core features. The listing says to consult a doctor before making any medical decisions.
 
