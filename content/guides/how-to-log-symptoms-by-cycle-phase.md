@@ -5,9 +5,9 @@ h1 = "How to log symptoms *by cycle phase*"
 crumb = "Log symptoms by phase"
 category = "Cycle logging"
 description = "Write each symptom on the day you notice it, with the cycle day and the phase. Keep that daily record for at least 2 to 3 months."
-lede = "Checked Dec 7, 2026. A daily note of what you felt, next to the cycle day and the phase, so one cycle can sit beside the next."
+lede = "Checked Dec 14, 2026. A daily note of what you felt, next to the cycle day and the phase, so one cycle can sit beside the next."
 published = 2026-12-07
-updated = 2026-12-07
+updated = 2026-12-14
 about = ["Menstrual cycle", "Symptom diary"]
 related_guides = ["printable-cycle-phase-calendar", "peptide-and-cycle-tracking-glossary"]
 related_pages = ["/cycle-phase-calculator/", "/peptide-menstrual-cycle-tracker/", "/progress-tracking-by-cycle-phase/"]
@@ -48,7 +48,7 @@ note = "Page last updated Dec 4, 2026. Day 1, a typical 28 days, regular cycles 
 title = "Premenstrual syndrome (PMS)"
 publisher = "Office on Women's Health, U.S. HHS"
 url = "https://www.womenshealth.gov/menstrual-cycle/premenstrual-syndrome"
-note = "Page last updated Sep 26, 2025. Write symptoms each day on a calendar or in a phone app. Sleep problems and appetite changes are on the symptom list."
+note = "Page last updated Dec 7, 2026. Write symptoms each day on a calendar or in a phone app. Sleep problems and appetite changes are on the symptom list."
 
 [[sources]]
 title = "Premenstrual Syndrome (PMS), FAQ057"

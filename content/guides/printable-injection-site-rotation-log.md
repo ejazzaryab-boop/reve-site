@@ -5,9 +5,9 @@ h1 = "A printable *injection site log* with a body map"
 crumb = "Injection site log"
 category = "Printable logs"
 description = "Print a front and back body map with 12 site codes, then fill 42 blank rows: date, time, site code, cycle day, cycle phase, and notes."
-lede = "Checked Nov 29, 2026. Print the map, write a site code on a blank row, and keep the paper for yourself and your clinician."
+lede = "Checked Dec 14, 2026. Print the map, write a site code on a blank row, and keep the paper for yourself and your clinician."
 published = 2026-11-29
-updated = 2026-11-29
+updated = 2026-12-14
 about = ["Subcutaneous injection", "Menstrual cycle", "Personal health record"]
 related_guides = ["is-reve-legit", "can-clue-track-peptides", "peptide-and-cycle-tracking-glossary"]
 related_pages = ["/peptide-and-cycle-log-template/", "/cycle-phase-calculator/", "/what-to-track-in-a-peptide-journal/", "/notes-for-your-clinician/"]
@@ -63,7 +63,7 @@ note = "Last update Mar 20, 2024. Follicular phase, ovulation between the phases
 title = "Your menstrual cycle"
 publisher = "Office on Women's Health"
 url = "https://www.womenshealth.gov/menstrual-cycle/your-menstrual-cycle"
-note = "Page last updated Jan 13, 2025. Day 1 is the first day of a period. The cycle runs to the next period."
+note = "Page last updated Dec 4, 2026. Day 1 is the first day of a period. The cycle runs to the next period."
 
 [[sources]]
 title = "Reve: Peptide & Cycle Tracker on the App Store"

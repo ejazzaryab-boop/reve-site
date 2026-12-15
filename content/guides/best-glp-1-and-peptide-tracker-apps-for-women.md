@@ -5,9 +5,9 @@ h1 = "Best GLP-1 and peptide tracker apps for women: *December 2026*"
 crumb = "Best tracker apps for women"
 category = "App comparison"
 description = "Shotsy, MeAgain, Back2Me, Foodose, and Revé compared: what each tracks, platforms, price model, and which ones log a cycle."
-lede = "Checked Dec 7, 2026. Compared on what women on GLP-1s or peptides ask about most: does it handle my medication, does it know where I am in my cycle, and what does it cost. Revé publishes this page and is one of the apps listed."
+lede = "Checked Dec 14, 2026. Compared on what women on GLP-1s or peptides ask about most: does it handle my medication, does it know where I am in my cycle, and what does it cost. Revé publishes this page and is one of the apps listed."
 published = 2026-11-18
-updated = 2026-12-07
+updated = 2026-12-14
 about = ["GLP-1 tracker app", "Peptide tracker app", "Menstrual cycle tracking"]
 related_guides = ["mounjaro-zepbound-birth-control", "is-reve-legit"]
 related_pages = ["/choosing-a-peptide-tracker-app/"]
@@ -129,7 +129,7 @@ Prices change often, so check each listing. Revé's current prices are on [how m
 
 ## MeAgain
 
-[MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) positions itself as an all-in-one GLP-1 app: shots, food (photo, barcode, voice), symptoms, weight and an estimated medication curve. Its site reports 1M+ downloads and 4.8 stars across 42K App Store ratings, and it's the one app here that lists Android. It publishes pages on period and perimenopause symptom changes on GLP-1s.
+[MeAgain](https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534) positions itself as an all-in-one GLP-1 app: shots, food (photo, barcode, voice), symptoms, weight and an estimated medication curve. Its site reports 1M+ downloads and 4.8 stars across 43K App Store ratings, and it's the one app here that lists Android. It publishes pages on period and perimenopause symptom changes on GLP-1s.
 
 **Good fit if** you want food logging and medication tracking together, or you're on Android.
 
