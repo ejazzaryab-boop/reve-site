@@ -333,6 +333,8 @@ Named apps that did not qualify:
 
 Many other peptide trackers are on the US App Store. They stay off this table for the same reason: the listing does not show a women focus or menstrual cycle support. [Clue](/guides/can-clue-track-peptides/) and [Flo](/guides/can-flo-track-peptides/) are cycle apps, and those guides cover what their own help pages say about logging a peptide.
 
+Not stated means the listing doesn't say it, not that the app can't do it. Scheduling a supplement by cycle phase, as the HerHabits and Cycl listings describe, is not counted as tagging each logged dose.
+
 ## Download the table
 
 The [CSV](/guides/data/womens-peptide-and-cycle-tracker-apps-2026-12.csv) matches the table on this page, including the listing link for each app. This dataset is re-checked monthly. When a listing changes, the page and the file change together, and the date at the top moves with them.
