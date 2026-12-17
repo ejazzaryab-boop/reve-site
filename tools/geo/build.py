@@ -312,7 +312,7 @@ def head(title: str, description: str, url: str, og_type: str, schema: dict, ext
   <a class="skip-link" href="#main">Skip to content</a>
   <header>
     <div class="wrap nav">
-      <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="640" height="191"></a>
+      <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="87" height="26"></a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="/guides/">Guides</a>
         <a href="/faq/">FAQ</a>
@@ -335,7 +335,7 @@ def footer(current: str = "") -> str:
     return f"""  <footer>
     <div class="wrap footer-layout">
       <div class="footer-brand">
-        <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="640" height="191"></a>
+        <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="74" height="22"></a>
         <p class="foot-legal">© {COPYRIGHT_YEAR} Trendset Enterprises LLC · New York, USA</p>
       </div>
       <nav class="footer-groups" aria-label="Footer navigation">
