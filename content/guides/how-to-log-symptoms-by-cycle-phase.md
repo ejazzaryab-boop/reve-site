@@ -99,6 +99,10 @@ url = "https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"
 note = "US listing, checked Dec 7, 2026. iPhone. Mood, energy, sleep, appetite, changes you notice, cycle phase on each check-in, and comparison phase by phase and cycle to cycle."
 +++
 
+Example log row (fictional): Day 9 · Follicular · Sleep 7 hours · Energy 3/5 · Mild headache.
+
+[Print the free cycle phase calendar](/guides/printable-cycle-phase-calendar/)
+
 ## What to write down
 
 Each day, write the date, the cycle day, and what you noticed. The American College of Obstetricians and Gynecologists (ACOG) says to write down and rate any symptoms you feel, and to record the dates of your periods.
