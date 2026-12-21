@@ -9,7 +9,7 @@ lede = "Checked Dec 14, 2026. Women-focused peptide trackers, and peptide or sup
 published = 2026-12-02
 updated = 2026-12-17
 about = ["Peptide tracker", "Supplement tracker", "Menstrual cycle tracking"]
-related_guides = ["can-clue-track-peptides", "can-flo-track-peptides", "how-much-does-reve-cost"]
+related_guides = ["can-flo-track-peptides", "can-clue-track-peptides", "how-much-does-reve-cost"]
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
 faq_heading = "Questions about this dataset"
 summary = """
@@ -44,7 +44,7 @@ a = "Monthly. The date at the top is the last pass. If a listing has changed sin
 title = "Reve: Peptide & Cycle Tracker on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"
-note = "US listing. Reve Health. Only for iPhone. iOS 17.0 or later. Subtitle: Supplement Log for Women. 5 from 4 ratings. Version 1.0.8 (Dec 8, 2026). The 90-day goal is in the version 1.0.3 history (Oct 8, 2026)."
+note = "US listing. Reve Health. Only for iPhone. iOS 17.0 or later. Subtitle: Supplement Log for Women. 5 from 4 ratings. Version 1.0.11 (Dec 19, 2026). The 90-day goal is in the version 1.0.3 history (Oct 8, 2026)."
 
 [[sources]]
 title = "Revé Privacy Policy"
@@ -275,7 +275,7 @@ The same rows are in the [CSV](/guides/data/womens-peptide-and-cycle-tracker-app
 | [Sundial by Tan Girl](https://apps.apple.com/us/app/sundial-by-tan-girl/id6762102865) | Crafted Digital LLC | iPhone, iOS 17.0 or later | Free to download. A subscription is offered. | None shown | Yes. The today screen shows where you are in your cycle, with phase-aware insights. | Yes. The privacy page says you can email the developer for a copy. | Cloud (hosted by Supabase) | Yes. The privacy page says you sign up for an account. | Not stated | Not stated |
 | [Veraison](https://apps.apple.com/us/app/veraison-menopause-tracker/id6776006651) | Okiwaii LLC | iPhone, iOS 16.4 or later | Free to download. Optional subscription. | None shown | Partial. You can mark perimenopause, menopause, or still cycling. The subscription places notes next to the cycle. | Yes. A PDF comes with the subscription. | On-device | No | Not stated | Not stated |
 
-Revé's subtitle on the listing is Supplement Log for Women, and the badge says only for iPhone. You log peptides and supplements with a dose, timing, a schedule, and reminders. You can record mood, energy, sleep, appetite, changes you notice, measurements, and progress photos. You can compare logs phase by phase and cycle to cycle. The listing also describes plain-language reference material. The version history, in version 1.0.3, says a 90-day goal comes back at day 30, 60, and 90. The current version on the listing is 1.0.8. Revé publishes this page and is one row in the table.
+Revé's subtitle on the listing is Supplement Log for Women, and the badge says only for iPhone. You log peptides and supplements with a dose, timing, a schedule, and reminders. You can record mood, energy, sleep, appetite, changes you notice, measurements, and progress photos. You can compare logs phase by phase and cycle to cycle. The listing also describes plain-language reference material. The version history, in version 1.0.3, says a 90-day goal comes back at day 30, 60, and 90. The current version on the listing is 1.0.11. Revé publishes this page and is one row in the table.
 
 For a wider set of tracker apps, see the [December 2026 comparison](/guides/best-glp-1-and-peptide-tracker-apps-for-women/). The product page is the [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/).
 

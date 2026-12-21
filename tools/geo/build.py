@@ -379,11 +379,19 @@ def is_about_reve(guide: dict) -> bool:
 def related_guides_for(guide: dict, all_guides: list[dict]) -> list[dict]:
     """Manual related_guides, then same category, then other guides, up to 3.
 
-    About Revé pages are not added automatically to guides outside that set.
-    A slug named in related_guides is kept either way.
+    Named related_guides keep the order written in front matter, so a later
+    updated date does not reshuffle Related cards. About Revé pages are not
+    added automatically to guides outside that set. A slug named in
+    related_guides is kept either way.
     """
-    named = set(guide.get("related_guides") or [])
-    manual = [item for item in all_guides if item["slug"] in named and item["slug"] != guide["slug"]]
+    by_slug = {item["slug"]: item for item in all_guides}
+    manual = []
+    seen = set()
+    for slug in guide.get("related_guides") or []:
+        if slug == guide["slug"] or slug in seen or slug not in by_slug:
+            continue
+        seen.add(slug)
+        manual.append(by_slug[slug])
     if len(manual) >= RELATED_GUIDE_SLOTS:
         return manual
     taken = {item["slug"] for item in manual}
