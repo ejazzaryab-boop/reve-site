@@ -5,9 +5,9 @@ h1 = "Can Natural Cycles track peptides? *Partly*"
 crumb = "Can Natural Cycles track peptides?"
 category = "App comparison"
 description = "Partly. A custom tracker can record a medication or an injection day. You choose what appears in the daily check-in."
-lede = "Checked Dec 14, 2026. What you can log in Natural Cycles, and what a peptide tracker logs instead."
+lede = "Checked Dec 21, 2026. What you can log in Natural Cycles, and what a peptide tracker logs instead."
 published = 2026-12-09
-updated = 2026-12-14
+updated = 2026-12-21
 about = ["Natural Cycles", "Peptide tracker", "Menstrual cycle tracking"]
 related_guides = ["mounjaro-zepbound-birth-control", "can-flo-track-peptides", "can-clue-track-peptides", "peptide-and-cycle-tracking-glossary"]
 related_pages = []
@@ -66,7 +66,7 @@ note = "The app is available on iOS or Android."
 title = "Natural Cycles: Fertility App on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/natural-cycles-fertility-app/id765535549"
-note = "US listing. NaturalCycles Nordic AB. 4.8 stars from 30,610 ratings. iOS 16.7, Apple Watch, age 18 and older in the description. Apple Health reads and writes medications, body temperature, and cycle information."
+note = "US listing. NaturalCycles Nordic AB. 4.8 stars from 30,663 ratings. iOS 16.7, Apple Watch, age 18 and older in the description. Apple Health reads and writes medications, body temperature, and cycle information."
 
 [[sources]]
 title = "Reve: Peptide & Cycle Tracker on the App Store"
@@ -135,7 +135,7 @@ After that, data syncs when you open Natural Cycles. The help center says this s
 
 ## Which app fits
 
-[Natural Cycles' US listing](https://apps.apple.com/us/app/natural-cycles-fertility-app/id765535549) shows 4.8 stars from 30,610 ratings. NaturalCycles Nordic AB is the developer and the seller. Natural Cycles needs iOS 16.7 or later. It runs on iPhone, iPad, and Apple Watch (watchOS 9.0 or later). The description says it is for women 18 and older. The [download page](https://app.naturalcycles.com/) offers the app on iOS or Android.
+[Natural Cycles' US listing](https://apps.apple.com/us/app/natural-cycles-fertility-app/id765535549) shows 4.8 stars from 30,663 ratings. NaturalCycles Nordic AB is the developer and the seller. Natural Cycles needs iOS 16.7 or later. It runs on iPhone, iPad, and Apple Watch (watchOS 9.0 or later). The description says it is for women 18 and older. The [download page](https://app.naturalcycles.com/) offers the app on iOS or Android.
 
 The listing describes an FDA-cleared birth control app. It is 98% effective when used as intended, and 93% effective with typical use. A monthly or annual subscription unlocks the core features. The listing says to consult a doctor before making any medical decisions.
 
