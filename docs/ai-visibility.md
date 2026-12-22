@@ -4,6 +4,43 @@ Weekly log of the 20 prompts in section 7 of `docs/GEO_PLAYBOOK.md`.
 
 What is measured: whether Revé is mentioned, and whether usereve.com is cited. How each prompt is run: logged out, box browser, fresh chat per prompt. "Mentioned" means Revé is named. "Cited" means a usereve.com link is visible.
 
+## Week of Dec 21, 2026 (run Dec 21, 2026)
+
+Google AI Mode: Revé mentioned 2 of 20 (prompts 8 and 9), usereve.com cited 0 of 20. Only Google AI Mode was run. The second engine was dropped by the owner on Dec 21 because ChatGPT, Perplexity and Copilot all need sign in.
+
+### Google AI Mode
+
+Google AI Mode, logged out, Dec 21, 2026, 3:42 to 3:46 PM ET. Chrome incognito, Sign in link visible, no avatar. One reCAPTCHA on prompt 1, solved. Owner laptop online. Second engine dropped (owner Dec 21). Exact cited URLs were not recorded for most prompts. Where a source was named in the notes, the Cited URLs column lists that source. Where the notes give no cited URL, the cell is left blank.
+
+| # | Prompt | Revé mentioned | usereve.com cited | Apps named | Cited URLs |
+| --- | --- | --- | --- | --- | --- |
+| 1 | best GLP-1 tracker app for women | no | no | MeAgain, Shotsy, MyNetDiary, Lose It!, Apple Health | |
+| 2 | app to track Zepbound and my period | no | no | Shotsy, MeAgain, Apple Health, Clue, Flo, Euki, Mounjoy, DoseLog | |
+| 3 | does Mounjaro affect birth control | no | no | none | |
+| 4 | how long do I need backup birth control on Zepbound | no | no | none | |
+| 5 | peptide tracker app for women | no | no | PepTalk Peptides, Peptide Tracker & Calculator, Peptide Tracker Log & Reminder, Smart Peptide Tracker: GLP-1, PeptIQ | |
+| 6 | track peptides with my menstrual cycle | no | no | PepTalk Peptides, Pepture, Peptide Tracker: Cycle | |
+| 7 | app to track semaglutide side effects and my cycle | no | no | Glapp, Bearable, Shotsy, Clue | |
+| 8 | is the Revé app legit | yes. Also named Reve AI and Reve Meet Your Local Scene. | no. usereve.com named in text only, no source card. | Revé, Reve AI, Reve Meet Your Local Scene | App Store (Reve events app), YouTube Reve 2.0 Review, AlloyPress Reve AI Review |
+| 9 | what is the Reve peptide app | yes. Answer quoted $24.99 a month and $69.99 for 3 months (matches real pricing). | no | Revé, Regimen, PepTide, Pepture | Apple App Store (Revé listing), helloregimen.com |
+| 10 | Shotsy alternative for women | no | no | MeAgain, Glowise, Glapp, Pep AI, Drop, Flo | |
+| 11 | GLP-1 app for PCOS | no | no | MeAgain, Cysterhood, Shotsy, GlucoPal, MyNetDiary | |
+| 12 | GLP-1 app for perimenopause | no | no | Persephone Health, MenoPal, Attune, MeAgain, WeightWatchers (Lila card) | |
+| 13 | how to track GLP-1 side effects by cycle phase | no | no | Glapp, Shotsy, Clue, Flo, Apple Health | |
+| 14 | peptide journal template | no | no | none (Klow Peptide, PepEdHub, Etsy) | |
+| 15 | what phase of my cycle am I in | no | no | Lively, Flo calculators | |
+| 16 | does Ozempic affect the pill | no | no | none | |
+| 17 | compounded tirzepatide and birth control | no | no | none | |
+| 18 | app to track supplements and my cycle | no | no | Guava Health, Bearable, Clue, Euki, SuppTrack, Supplements AI | |
+| 19 | women's peptide app | no | no | Protocol Her, Lady's Pep, PepTalk Peptides, Regimen, PeptIQ | |
+| 20 | my period changed on a GLP-1, how do I track it | no | no | Shotsy, Glapp, Clue, Natural Cycles | |
+
+Revé was named in 2 of 20, and only on the branded prompts (8 and 9). It was not named on the generic prompts (1 to 7 and 10 to 20). usereve.com was cited in 0 of 20.
+
+### Week over week
+
+Google AI Mode, compared with the Dec 14 logged out run. Dec 14: mentioned 2 of 20 (prompts 8 and 9), cited 1 of 20 (prompt 8, the is-reve-legit card). Dec 21: mentioned 2 of 20 (prompts 8 and 9), cited 0 of 20. Prompt 8 now names usereve.com in text only, with no source card. Prompt 8 sources this week were App Store (Reve events app), YouTube Reve 2.0 Review, and AlloyPress Reve AI Review. Prompt 9 still cites the Revé App Store listing. This week that answer also quoted $24.99 a month and $69.99 for 3 months, and helloregimen.com was a source card.
+
 ## Week of Dec 14, 2026 (run Dec 14, 2026)
 
 Google AI Mode: Revé mentioned 2 of 20 (prompts 8 and 9), usereve.com cited 1 of 20 (prompt 8, the "Is Revé Legit?" guide card). ChatGPT: not run, blocked by login wall on all 20.
