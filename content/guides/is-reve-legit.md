@@ -7,7 +7,7 @@ category = "About Revé"
 description = "Revé is an iPhone peptide and cycle tracker from Trendset Enterprises LLC, New York. What it does, what it costs, and how it differs from Reve AI."
 lede = "The facts about Revé in one place: the company behind it, what the app does and doesn't do, what it costs, and how to tell it apart from the other products called Reve."
 published = 2026-11-18
-updated = 2026-11-18
+updated = 2026-12-24
 about = ["Revé", "Trendset Enterprises LLC", "Peptide tracker app"]
 related_guides = ["best-glp-1-and-peptide-tracker-apps-for-women", "peptide-and-cycle-tracking-glossary", "how-much-does-reve-cost"]
 related_pages = ["/faq/", "/peptide-tracker-for-women/"]
@@ -15,7 +15,7 @@ faq_heading = "Questions about Revé"
 summary = """
 **Yes, Revé is a real app from a registered company.** It's an iPhone app listed on the App Store as "Reve: Peptide & Cycle Tracker", designed and operated by **Trendset Enterprises LLC**, a limited liability company in New York. It logs peptides, supplements, GLP-1 routines, check-ins and measurements, and tags each entry with your cycle day and phase. It's a free download with a subscription for full access.
 
-Revé does not sell peptides, does not recommend doses, and is not medical advice. It is **not** related to Reve AI, the image generator at reve.com, or to REVE Chat.
+Revé does not sell peptides, does not recommend doses, and is not medical advice. It is **not** related to Reve AI, the image generator at reve.com, REVE Chat, Reve- Meet Your Local Scene, or Rêve Digital Wallet.
 """
 
 [[faq]]
@@ -66,6 +66,21 @@ title = "Say hello to Reve Image 1.0"
 publisher = "VentureBeat"
 url = "https://venturebeat.com/ai/the-new-best-ai-image-generation-model-is-here-say-hello-to-reve-image-1-0/"
 note = "background on the unrelated Reve AI"
+
+[[sources]]
+title = "Reve- Meet Your Local Scene on the App Store"
+publisher = "Apple"
+url = "https://apps.apple.com/us/app/reve-meet-your-local-scene/id6745089742"
+
+[[sources]]
+title = "Rêve Digital Wallet"
+publisher = "NCS ePayment Services (TCI) Ltd."
+url = "https://www.onrevegrand.com/"
+
+[[sources]]
+title = "Rêve Digital Wallet on Google Play"
+publisher = "Google"
+url = "https://play.google.com/store/apps/details?id=com.ncsmobile.prod"
 +++
 
 ## What Revé is
@@ -105,6 +120,10 @@ Revé is a free download. Full access requires a subscription, which is billed a
 | REVE Chat | Customer-support live chat and chatbot software | No |
 | REVE App (DureTechnology) | A health service provider app on the App Store | No |
 | REVER | Motorcycle ride tracking and GPS app | No |
+| Reve- Meet Your Local Scene | iPhone app for meeting locals and a city's scenes, made by Perpetuum Innovation Pvt. Ltd | No |
+| Rêve Digital Wallet | Digital wallet for consumers, merchants and employers, from NCS ePayment Services (TCI) Ltd. | No |
+
+Reve- Meet Your Local Scene is an iPhone app. Its App Store listing says Reve is where your city's culture, people, and communities come together. Rêve Digital Wallet is a digital wallet. Its site says you can make purchases, receive money, transfer funds, pay bills, and set up payroll.
 
 On the App Store our listing is spelled without the accent, "Reve: Peptide & Cycle Tracker". The website is usereve.com.
 
