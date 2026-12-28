@@ -34,7 +34,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/content.css?v=footer-groups-2">
+  <link rel="stylesheet" href="/assets/site.css?v=cycle-1">
+  <link rel="stylesheet" href="/assets/content.css?v=cycle-1">
   <style>
     .check-card { max-width: 760px; padding: 26px 26px 12px; }
     .check-card h3 { margin-bottom: 8px; }
@@ -172,19 +173,21 @@
   ]
 }
   </script>
+  <script defer src="/assets/site.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header>
-    <div class="wrap nav">
+    <div class="nav">
       <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="87" height="26"></a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#daily-checklist">Daily checklist</a>
+      <button type="button" class="nav-toggle" aria-controls="navigation" aria-label="Menu" aria-expanded="false" hidden></button>
+      <nav class="nav-links" id="navigation" aria-label="Main navigation">
+        <a href="/#how">How it works</a>
+        <a href="/#features">Features</a>
         <a href="/guides/">Guides</a>
         <a href="/faq/">FAQ</a>
-        <a href="/#company">Company</a>
-        <a href="mailto:zareef@usereve.com">Contact</a>
       </nav>
+      <a class="nav-store" href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933">App Store</a>
     </div>
   </header>
 
@@ -611,7 +614,7 @@
           <h2 id="download-title" class="serif-head">Keep the journal on your phone, with the phase on the entry.</h2>
           <p class="lede">On iPhone, every dose, check-in, and measurement you log is tagged with your cycle phase. Compare your logs phase by phase and cycle to cycle. Progress photos are tracked over time.</p>
           <div class="app-store-cta">
-            <a href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"><img src="/assets/app-store-badge.svg" alt="Download Reve: Peptide &amp; Cycle Tracker on the App Store" width="120" height="40"></a>
+            <a href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"><img loading="lazy" src="/assets/app-store-badge.svg" alt="Download Reve: Peptide &amp; Cycle Tracker on the App Store" width="120" height="40"></a>
             <span class="search-note">Search Reve: Peptide &amp; Cycle Tracker on the App Store.</span>
           </div>
           <p class="disclaimer">Revé helps you see your own logged patterns. It doesn't tell you what to take, and it doesn't predict how you'll respond. It isn't medical advice. Talk to a qualified professional about your own health decisions.</p>
@@ -623,23 +626,45 @@
   <footer>
     <div class="wrap footer-layout">
       <div class="footer-brand">
-        <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="74" height="22"></a>
+        <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="87" height="26" loading="lazy"></a>
         <p class="foot-legal">© 2026 Trendset Enterprises LLC · New York, USA</p>
       </div>
       <nav class="footer-groups" aria-label="Footer navigation">
         <div class="footer-group" role="group" aria-labelledby="footer-explore">
           <span id="footer-explore" class="eyebrow">Explore</span>
-          <a href="/guides/">Guides</a>
           <a href="/peptide-tracker-for-women/">Peptide Tracker for Women</a>
           <a href="/supplement-tracker-for-women/">Supplement Tracker for Women</a>
           <a href="/glp-1-tracker-for-women/">GLP-1 Tracker for Women</a>
           <a href="/peptide-menstrual-cycle-tracker/">Peptide &amp; Menstrual Cycle Tracker</a>
-          <a href="/womens-peptide-app/">Women's Peptide App</a>
-          <a href="/peptide-and-cycle-log-template/">Peptide &amp; Cycle Log Template</a>
-          <a href="/progress-tracking-by-cycle-phase/">Progress by Cycle Phase</a>
-          <a href="/what-to-track-in-a-peptide-journal/" aria-current="page">Peptide Journal</a>
+          <a href="/womens-peptide-app/">Women&#x27;s Peptide App</a>
+          <a href="/guides/">Guides</a>
           <a href="/faq/">FAQ</a>
         </div>
+        <div class="footer-group" role="group" aria-labelledby="footer-tools">
+          <span id="footer-tools" class="eyebrow">Tools &amp; resources</span>
+          <a href="/peptide-and-cycle-log-template/">Peptide &amp; Cycle Log Template</a>
+          <a href="/notes-for-your-clinician/">Notes for Your Clinician</a>
+          <a href="/progress-tracking-by-cycle-phase/">Progress by Cycle Phase</a>
+          <a href="/what-to-track-in-a-peptide-journal/" aria-current="page">Peptide Journal</a>
+          <a href="/choosing-a-peptide-tracker-app/">Choosing a Peptide Tracker App</a>
+          <a href="/cycle-phase-calculator/">Cycle Phase Calculator</a>
+        </div>
+        <div class="footer-group" role="group" aria-labelledby="footer-guides">
+          <span id="footer-guides" class="eyebrow">Guides</span>
+          <a href="/guides/best-glp-1-and-peptide-tracker-apps-for-women/">Best tracker apps for women</a>
+          <a href="/guides/can-clue-track-peptides/">Can Clue track peptides?</a>
+          <a href="/guides/can-flo-track-peptides/">Can Flo track peptides?</a>
+          <a href="/guides/can-natural-cycles-track-peptides/">Can Natural Cycles track peptides?</a>
+          <a href="/guides/how-much-does-reve-cost/">Revé cost</a>
+          <a href="/guides/how-to-log-symptoms-by-cycle-phase/">Log symptoms by phase</a>
+          <a href="/guides/is-reve-legit/">Is Revé legit?</a>
+          <a href="/guides/mounjaro-zepbound-birth-control/">Tirzepatide &amp; birth control</a>
+          <a href="/guides/peptide-and-cycle-tracking-glossary/">Glossary</a>
+          <a href="/guides/printable-cycle-phase-calendar/">Cycle phase calendar</a>
+          <a href="/guides/printable-injection-site-rotation-log/">Injection site log</a>
+          <a href="/guides/womens-peptide-and-cycle-tracker-apps-dataset/">December 2026 dataset</a>
+        </div>
+        <div id="company">
         <div class="footer-group" role="group" aria-labelledby="footer-company">
           <span id="footer-company" class="eyebrow">Company</span>
           <a href="/guides/is-reve-legit/">About Revé</a>
@@ -649,6 +674,7 @@
           <span id="footer-legal" class="eyebrow">Legal</span>
           <a href="https://legal.usereve.com/privacy">Privacy Policy</a>
           <a href="https://legal.usereve.com/terms">Terms of Service</a>
+        </div>
         </div>
       </nav>
     </div>

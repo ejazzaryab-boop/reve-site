@@ -32,7 +32,7 @@ SITE = "https://usereve.com"
 APP_URL = "https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"
 APP_NAME = "Reve: Peptide & Cycle Tracker"
 OG_IMAGE = f"{SITE}/assets/og-image.png"
-CSS_VERSION = "guides-1"
+CSS_VERSION = "cycle-1"
 # Google tag (GA4). Same snippet as the hand-written pages; must sit right after <head>.
 GOOGLE_TAG = """<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFD2QR3K"></script>
 <script>
@@ -302,8 +302,10 @@ def head(title: str, description: str, url: str, og_type: str, schema: dict, ext
   <meta name="apple-itunes-app" content="app-id=6810085933">
   <meta name="theme-color" content="#FBF9F4">
   {FONTS}
-  <link rel="stylesheet" href="/assets/content.css?v=footer-groups-2">
+  <link rel="stylesheet" href="/assets/site.css?v={CSS_VERSION}">
+  <link rel="stylesheet" href="/assets/content.css?v={CSS_VERSION}">
   <link rel="stylesheet" href="/assets/guide.css?v={CSS_VERSION}">
+  <script defer src="/assets/site.js"></script>
   <script type="application/ld+json">
 {data}
   </script>
@@ -311,14 +313,16 @@ def head(title: str, description: str, url: str, og_type: str, schema: dict, ext
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header>
-    <div class="wrap nav">
+    <div class="nav">
       <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="87" height="26"></a>
-      <nav class="nav-links" aria-label="Main navigation">
+      <button type="button" class="nav-toggle" aria-controls="navigation" aria-label="Menu" aria-expanded="false" hidden></button>
+      <nav class="nav-links" id="navigation" aria-label="Main navigation">
+        <a href="/#how">How it works</a>
+        <a href="/#features">Features</a>
         <a href="/guides/">Guides</a>
         <a href="/faq/">FAQ</a>
-        <a href="/#company">Company</a>
-        <a href="mailto:zareef@usereve.com">Contact</a>
       </nav>
+      <a class="nav-store" href="{APP_URL}">App Store</a>
     </div>
   </header>
 """
@@ -327,31 +331,32 @@ def head(title: str, description: str, url: str, og_type: str, schema: dict, ext
 COPYRIGHT_YEAR = 2026  # bumped automatically below to the newest guide's year
 
 
-def footer(current: str = "") -> str:
-    def a(path, label):
-        cur = ' aria-current="page"' if path == current else ""
-        return f'          <a href="{path}"{cur}>{e(label)}</a>'
-    explore = "\n".join([a("/guides/", "Guides")] + [a(p, l) for p, l in PRODUCT_PAGES])
+def footer(guides: list[dict], current: str = "") -> str:
+    def group(key, heading, links):
+        items = []
+        for path, label in links:
+            cur = ' aria-current="page"' if path == current else ""
+            items.append(f'          <a href="{path}"{cur}>{e(label)}</a>')
+        return "\n".join([
+            f'        <div class="footer-group" role="group" aria-labelledby="footer-{key}">',
+            f'          <span id="footer-{key}" class="eyebrow">{heading}</span>',
+            *items, '        </div>',
+        ])
+
+    articles = [(g["path"], g.get("crumb", plain(g["h1"]))) for g in sorted(guides, key=lambda g: g["slug"])]
     return f"""  <footer>
     <div class="wrap footer-layout">
       <div class="footer-brand">
-        <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="74" height="22"></a>
+        <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="87" height="26" loading="lazy"></a>
         <p class="foot-legal">© {COPYRIGHT_YEAR} Trendset Enterprises LLC · New York, USA</p>
       </div>
       <nav class="footer-groups" aria-label="Footer navigation">
-        <div class="footer-group" role="group" aria-labelledby="footer-explore">
-          <span id="footer-explore" class="eyebrow">Explore</span>
-{explore}
-        </div>
-        <div class="footer-group" role="group" aria-labelledby="footer-company">
-          <span id="footer-company" class="eyebrow">Company</span>
-          <a href="/guides/is-reve-legit/">About Revé</a>
-          <a href="mailto:zareef@usereve.com">Contact</a>
-        </div>
-        <div class="footer-group" role="group" aria-labelledby="footer-legal">
-          <span id="footer-legal" class="eyebrow">Legal</span>
-          <a href="https://legal.usereve.com/privacy">Privacy Policy</a>
-          <a href="https://legal.usereve.com/terms">Terms of Service</a>
+{group("explore", "Explore", PRODUCT_PAGES[:5] + [("/guides/", "Guides"), ("/faq/", "FAQ")])}
+{group("tools", "Tools &amp; resources", PRODUCT_PAGES[5:-1])}
+{group("guides", "Guides", articles)}
+        <div id="company">
+{group("company", "Company", [("/guides/is-reve-legit/", "About Revé"), ("mailto:zareef@usereve.com", "Contact")])}
+{group("legal", "Legal", [("https://legal.usereve.com/privacy", "Privacy Policy"), ("https://legal.usereve.com/terms", "Terms of Service")])}
         </div>
       </nav>
     </div>
@@ -362,7 +367,7 @@ def footer(current: str = "") -> str:
 
 
 APP_CTA = f"""<div class="app-store-cta">
-            <a href="{APP_URL}"><img src="/assets/app-store-badge.svg" alt="Download {e(APP_NAME)} on the App Store" width="120" height="40"></a>
+            <a href="{APP_URL}"><img src="/assets/app-store-badge.svg" alt="Download {e(APP_NAME)} on the App Store" width="120" height="40" loading="lazy"></a>
             <span class="search-note">Search {e(APP_NAME)} on the App Store.</span>
           </div>"""
 
@@ -580,7 +585,7 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
     </article>
   </main>
 
-""" + footer(g["path"])
+""" + footer(all_guides, g["path"])
 
 
 # --------------------------------------------------------------------------- #
@@ -641,7 +646,7 @@ def render_hub(guides: list[dict]) -> str:
     </section>
   </main>
 
-""" + footer("/guides/")
+""" + footer(guides, "/guides/")
 
 
 def render_sitemap(guides: list[dict]) -> str:

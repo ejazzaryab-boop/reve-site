@@ -1,18 +1,30 @@
 /* Guide pages built by tools/geo/build.py. Loaded after content.css. */
-.content-hero h1 { max-width: 18em; }
+.content-hero { padding-bottom: clamp(36px, 5vw, 62px); }
+.content-hero h1 { max-width: 13em; }
+.content-hero .lede { max-width: 36em; margin: 0; }
+article .content-hero, article .content-hero + .wrap { max-width: 940px; }
+article .contents ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 22px; }
+article .contents a { display: flex; align-items: baseline; font-size: 16px; line-height: 1.4; }
+article .contents a span { color: var(--accent); font-size: 12px; }
+article .contents { padding: 12px 0 36px; }
+article .feature-grid { gap: 18px; }
+article .related-card, .guide-card { display: flex; flex-direction: column; align-items: start; }
+article .related-card::after, .guide-card::after { content: "↗"; margin-top: auto; padding-top: 20px; color: var(--accent); font: 22px/1 var(--sans); }
+article .related-card:hover, .guide-card:hover { background: var(--accent-soft); }
+
 .byline { margin: 18px 0 0; font: 12.5px/1.6 var(--mono); letter-spacing: 0.02em; color: var(--muted); }
 
-.short-answer { padding: 28px 32px; margin-top: 4px; border-left: 4px solid var(--accent); }
+.short-answer { padding: clamp(24px, 4vw, 40px); background: #fcecef; border: 1px solid #f3d5dd; box-shadow: none; }
 .short-answer > .eyebrow { margin: 0 0 12px; }
 .short-answer-body p { margin: 0 0 12px; font-size: 19px; line-height: 1.55; color: var(--ink); }
 .short-answer-body p:last-child { margin-bottom: 0; }
 .short-answer-body ul { margin: 0; padding-left: 20px; }
 .short-answer-body li { margin: 6px 0; }
 
-.prose { padding-top: 40px; padding-bottom: 20px; color: var(--ink-soft); }
+.prose { padding-block: 48px 20px; color: #453b3b; font-size: clamp(17px, 1.55vw, 19px); line-height: 1.72; overflow-wrap: anywhere; }
 .prose h2 {
   font-family: var(--serif); font-weight: 400; color: var(--ink);
-  font-size: clamp(27px, 3vw, 34px); line-height: 1.18; letter-spacing: -0.01em;
+  font-size: clamp(30px, 3vw, 40px); line-height: 1.13; letter-spacing: -.03em; text-wrap: balance;
   margin: 54px 0 16px;
 }
 .prose h2:first-child { margin-top: 10px; }
@@ -22,7 +34,7 @@
 .prose li { margin: 7px 0; }
 .prose strong { color: var(--ink); font-weight: 600; }
 .prose code { font: 0.88em var(--mono); background: var(--card-alt); padding: 1px 5px; border-radius: 4px; }
-.prose a { text-decoration: underline; text-decoration-color: rgba(3,79,50,0.35); text-underline-offset: 3px; }
+.prose a { text-decoration: underline; text-decoration-color: #d999ac; text-underline-offset: 3px; }
 
 .table-wrap { overflow-x: auto; margin: 6px 0 24px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); }
 .prose table { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.45; min-width: 560px; }
@@ -31,7 +43,7 @@
 .prose tbody th { color: var(--ink); font-weight: 600; }
 .prose tbody tr:last-child th, .prose tbody tr:last-child td { border-bottom: 0; }
 
-.callout { margin: 8px 0 22px; padding: 18px 22px; border-radius: 14px; background: var(--accent-soft); border: 1px solid #CFE0D6; }
+.callout { margin: 8px 0 22px; padding: 18px 22px; border-radius: 14px; background: var(--accent-soft); border: 1px solid #f2ced7; }
 .callout p { margin: 0; color: var(--ink); }
 
 .sources .serif-head { margin-top: 12px; font-size: clamp(24px, 2.6vw, 30px); }
@@ -44,9 +56,9 @@
 .related-card:hover { text-decoration: none; border-color: var(--accent); }
 
 .guide-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 18px; }
-.guide-card { display: block; padding: 24px; color: var(--ink); }
+.guide-card { display: block; padding: 32px; color: var(--ink); }
 .guide-card:hover { text-decoration: none; border-color: var(--accent); }
-.guide-card h3 { font-family: var(--serif); font-weight: 400; font-size: 24px; line-height: 1.22; margin: 12px 0 8px; }
+.guide-card h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(26px, 2.6vw, 32px); line-height: 1.14; letter-spacing: -.022em; margin: 18px 0 10px; }
 .guide-card p { margin: 0; font-size: 16px; line-height: 1.5; color: var(--ink-soft); }
 .hub-first { padding-top: 0; }
 .page-list { list-style: none; margin: 18px 0 0; padding: 0; }
@@ -54,7 +66,9 @@
 .page-list span { color: var(--ink-soft); font-size: 15.5px; line-height: 1.5; }
 
 @media (max-width: 760px) {
-  .related-grid, .guide-grid { grid-template-columns: 1fr; }
+  article .contents ul, .related-grid, .guide-grid { grid-template-columns: 1fr; }
+  .guide-card { padding: 22px; }
+  .prose { padding-top: 32px; }
   .page-list li { grid-template-columns: 1fr; gap: 4px; }
   .short-answer { padding: 22px; }
 }
