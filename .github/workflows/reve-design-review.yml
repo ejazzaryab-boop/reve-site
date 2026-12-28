@@ -34,9 +34,14 @@ jobs:
                   await page.evaluate(y=>window.scrollTo({top:y,behavior:'instant'}),y);
                   await page.waitForTimeout(70);
                 }
+                if(name==='home' && layout==='desktop'){
+                  await page.locator('#journal').evaluate(el=>el.scrollIntoView({behavior:'instant'}));
+                  await expect(page.locator('.dots [aria-current]')).toHaveAttribute('href','#journal');
+                  await page.waitForTimeout(750);
+                }
                 await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
                 await page.waitForTimeout(650);
-                const capture = (file,fullPage=true)=>page.screenshot({path:'review/'+file+'.jpg',type:'jpeg',quality:84,fullPage});
+                const capture = (file,fullPage=true)=>page.screenshot({path:'review/'+file+'.jpg',type:'jpeg',quality:86,animations:'disabled',fullPage});
                 await capture(name+'-'+layout);
                 if(name==='home' && layout==='desktop'){
                   for (const id of ['journal','phase','ratings','signals','logged']){
@@ -58,6 +63,25 @@ jobs:
               });
             }
           }
+          test('page widths, links and scripts', async ({page})=>{
+            test.setTimeout(90000);
+            const pages = require('node:fs').readdirSync('.', {recursive:true}).filter(p=>p.endsWith('index.html')&&!p.startsWith('node_modules/')&&!p.startsWith('.'));
+            const issues=[];
+            await page.route('**/*', r=>['127.0.0.1','fonts.googleapis.com','fonts.gstatic.com'].includes(new URL(r.request().url()).hostname)?r.continue():r.abort());
+            page.on('pageerror',err=>issues.push([page.url(),err.message]));
+            for(const path of pages){
+              await page.goto('http://127.0.0.1:8000/'+path.replace(/index.html$/,''));
+              await page.evaluate(()=>document.fonts.ready);
+              await expect(page.locator('header .nav-store')).toHaveAttribute('href',/^https:\/\/apps\.apple\.com\//);
+              for(const width of [320,390,768,1024,1366]){
+                await page.setViewportSize({width,height:800});
+                let overflow=await page.evaluate(()=>[document.documentElement.scrollWidth,document.body.scrollWidth]);
+                if(Math.max(...overflow)>width+1)issues.push([path,width,overflow]);
+              }
+            }
+            console.log('Pages checked',pages.length,'layout or script issues',issues);
+            expect(issues).toEqual([]);
+          });
           JS
           ./node_modules/.bin/playwright test review.spec.js --workers=2 --reporter=list
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -67,8 +91,9 @@ jobs:
           path: review/*.jpg
           retention-days: 14
       - name: Return public page captures to the review client
+        if: always()
         run: |
-          for image in review/{home-desktop,home-mobile,guide-desktop,guide-mobile,ratings}.jpg; do
+          for image in review/{home-desktop,home-mobile,guide-desktop,guide-mobile,ratings,phase,signals,journal,logged}.jpg; do
             echo "PREVIEW-$image"
             base64 -w 4096 "$image"
             echo "END-$image"

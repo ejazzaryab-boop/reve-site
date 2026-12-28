@@ -174,11 +174,11 @@
   .pinned .screen img, .pinned .mask { position: absolute; inset: 0; opacity: 0; transition: opacity .4s ease; }
   .pinned .screen img.active, .pinned .mask.spotlight { opacity: 1; }
   .pinned .mask::after { transition: top .4s ease, bottom .4s ease; }
-  .pinned .captions { padding-block: calc(21svh - 48px); }
+  .pinned .captions { padding-block: calc(16svh - 48px); }
   .pinned .captions li {
     padding: 0;
-    height: 58svh;
-    scroll-margin-top: calc(21svh + 48px);
+    height: 68svh;
+    scroll-margin-top: calc(16svh + 48px);
     text-align: left;
     justify-items: start;
     opacity: .48;
