@@ -5,9 +5,9 @@ h1 = "Peptide, GLP-1 and cycle tracking glossary: *34 terms explained*"
 crumb = "Glossary"
 category = "Glossary"
 description = "Plain definitions of 34 terms women see when tracking peptides, GLP-1s and their cycle: follicular and luteal phase, titration, half-life, reconstitution, and more."
-lede = "Checked Dec 7, 2026. Cycle language and peptide language collide in apps and search results. Here are 34 terms in plain English, grouped by topic, including the one that causes the most confusion: the word cycle itself."
+lede = "Checked Dec 28, 2026. Cycle language and peptide language collide in apps and search results. Here are 34 terms in plain English, grouped by topic, including the one that causes the most confusion: the word cycle itself."
 published = 2026-11-18
-updated = 2026-12-07
+updated = 2026-12-28
 glossary = true
 about = ["Menstrual cycle", "GLP-1 receptor agonist", "Peptide"]
 related_guides = ["best-glp-1-and-peptide-tracker-apps-for-women", "mounjaro-zepbound-birth-control", "womens-peptide-and-cycle-tracker-apps-dataset"]
@@ -56,7 +56,7 @@ url = "https://medical.lilly.com/us/products/answers/what-is-mounjaro-tirzepatid
 [[sources]]
 title = "Zepbound (tirzepatide) prescribing information"
 publisher = "U.S. FDA"
-url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s041correctedlbl.pdf"
+url = "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048,s066lbl.pdf"
 
 [[sources]]
 title = "FDA's concerns with unapproved GLP-1 drugs used for weight loss"
