@@ -1,0 +1,68 @@
+name: Revé design review
+on:
+  push:
+    branches: [codex/reve-conversion]
+
+permissions:
+  contents: read
+
+jobs:
+  previews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 tools/geo/build.py --check
+      - name: Review desktop and mobile layouts
+        run: |
+          npm install --no-audit --no-fund --ignore-scripts --no-save @playwright/test@1.55.1
+          python3 -m http.server --bind 127.0.0.1 8000 > /dev/null 2>&1 &
+          cat > review.spec.js <<'JS'
+          const { test, expect } = require('@playwright/test');
+          test.use({channel:'chrome', launchOptions:{args:['--disable-dev-shm-usage']}});
+          for (const [layout,width,height] of [['desktop',1440,900],['mobile',390,844]]) {
+            for (const [name,url] of [['home','/'],['guide','/guides/how-to-log-symptoms-by-cycle-phase/']]) {
+              test(name+' '+layout, async ({page}) => {
+                await page.setViewportSize({width,height});
+                await page.route('**/*', r=>['127.0.0.1','fonts.googleapis.com','fonts.gstatic.com'].includes(new URL(r.request().url()).hostname)?r.continue():r.abort());
+                await page.goto('http://127.0.0.1:8000'+url);
+                await page.evaluate(()=>document.fonts.ready);
+                console.log(name,layout,await page.evaluate(()=>[document.body.scrollWidth,...[...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family)]));
+                for(let y=0;y<await page.evaluate(()=>document.body.scrollHeight);y+=height*0.8){
+                  await page.evaluate(y=>window.scrollTo({top:y,behavior:'instant'}),y);
+                  await page.waitForTimeout(70);
+                }
+                await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+                await page.waitForTimeout(650);
+                const capture = (file,fullPage=true)=>page.screenshot({path:'review/'+file+'.jpg',type:'jpeg',quality:88,fullPage});
+                await capture(name+'-'+layout);
+                if(name==='home' && layout==='desktop'){
+                  for (const id of ['journal','phase','ratings','signals','logged']){
+                    await page.locator('#'+id).evaluate(el=>el.scrollIntoView({behavior:'instant'}));
+                    await page.waitForTimeout(600);
+                    await capture(id,false);
+                    expect.soft(await page.locator('.dots [aria-current]').getAttribute('href')).toBe('#'+id);
+                  }
+                  await page.emulateMedia({reducedMotion:'reduce'});
+                  await expect(page.locator('.stage')).toHaveCount(0);
+                }
+                if(name==='home' && layout==='mobile'){
+                  await expect(page.locator('.stage')).toHaveCount(0);
+                  await expect(page.locator('.captions .mask')).toHaveCount(3);
+                  await page.locator('.nav-toggle').click();
+                  await expect(page.locator('.nav-links')).toBeVisible();
+                }
+                expect(await page.evaluate(()=>document.body.scrollWidth)).toBeLessThanOrEqual(width);
+              });
+            }
+          }
+          JS
+          ./node_modules/.bin/playwright test review.spec.js --workers=2 --reporter=list
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: reve-screenshots
+          path: review/*.jpg
+          retention-days: 14
