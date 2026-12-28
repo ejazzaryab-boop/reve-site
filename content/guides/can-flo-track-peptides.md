@@ -1,6 +1,6 @@
 +++
 slug = "can-flo-track-peptides"
-title = "Can Flo Track Peptides? No Dose Log | Revé"
+title = "Can Flo Track Peptides? No Dose Log | Reve"
 h1 = "Can Flo track peptides? *No medication dose log*"
 crumb = "Can Flo track peptides?"
 category = "App comparison"
@@ -13,7 +13,7 @@ related_guides = ["can-natural-cycles-track-peptides", "can-clue-track-peptides"
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
 faq_heading = "Questions about logging this in Flo"
 summary = """
-**No. Flo has no peptide or dose log. Its medication logging is built around birth control, and its reminders cover birth control, medication, or a habit, with no field for a dose.** The types are a pill, a ring, a patch, an injection, an IUD, or an implant. You turn on a reminder, and for the pill you mark it taken on time. Flo logs more than 80 symptoms and events, and predicts your period, ovulation, and fertile days. Revé logs the dose, the time, the schedule, a reminder, and the cycle phase on each entry.
+**No. Flo has no peptide or dose log. Its medication logging is built around birth control, and its reminders cover birth control, medication, or a habit, with no field for a dose.** The types are a pill, a ring, a patch, an injection, an IUD, or an implant. You turn on a reminder, and for the pill you mark it taken on time. Flo logs more than 80 symptoms and events, and predicts your period, ovulation, and fertile days. Reve logs the dose, the time, the schedule, a reminder, and the cycle phase on each entry.
 """
 
 [[faq]]
@@ -25,16 +25,16 @@ q = "Can Flo remind me to take something that isn't birth control?"
 a = "Yes. Flo's free version can also remind you if you take medication, or if you are building a new habit, such as drinking more water. Medication and lifestyle notifications can be turned on or off under Menu, then Reminders."
 
 [[faq]]
-q = "Can I use Flo and Revé together?"
-a = "Yes. They are separate apps. Use Flo for period, ovulation, and fertile day predictions. Use Revé to log the dose, the time, and the schedule, with a dose reminder and the cycle phase on each entry."
+q = "Can I use Flo and Reve together?"
+a = "Yes. They are separate apps. Use Flo for period, ovulation, and fertile day predictions. Use Reve to log the dose, the time, and the schedule, with a dose reminder and the cycle phase on each entry."
 
 [[faq]]
 q = "Where are the prices?"
-a = "Revé's US subscription prices are on [How much does Revé cost?](/guides/how-much-does-reve-cost/). Flo's prices are on its [US App Store listing](https://apps.apple.com/us/app/flo-cycle-period-tracker/id1038369065)."
+a = "Reve's US subscription prices are on [How much does Reve cost?](/guides/how-much-does-reve-cost/). Flo's prices are on its [US App Store listing](https://apps.apple.com/us/app/flo-cycle-period-tracker/id1038369065)."
 
 [[faq]]
-q = "Will Flo or Revé tell me what to take?"
-a = "No. Flo's US listing says Flo does not provide medical advice, diagnosis, or treatment, and is not a method of birth control or conception aid. Flo's help center says the app is not intended to serve as a method of birth control or conception. Revé's US listing says Revé is a personal logging tool. It does not provide medical advice, diagnosis, or treatment, and it does not sell or supply any compound."
+q = "Will Flo or Reve tell me what to take?"
+a = "No. Flo's US listing says Flo does not provide medical advice, diagnosis, or treatment, and is not a method of birth control or conception aid. Flo's help center says the app is not intended to serve as a method of birth control or conception. Reve's US listing says Reve is a personal logging tool. It does not provide medical advice, diagnosis, or treatment, and it does not sell or supply any compound."
 
 [[sources]]
 title = "How do I log my birth control method?"
@@ -131,7 +131,7 @@ note = "US listing. Dose, time, schedule, reminders, and cycle phase on each ent
 
 Flo's column is from its help center. The medication log it describes is a birth control method. The [free version](https://help.flo.health/hc/en-us/articles/4411293934740-What-s-included-in-the-free-version) also reminds you about your period, ovulation, birth control or medication, and a habit such as drinking water.
 
-The peptide tracker column is [Revé's US listing](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933). You log peptides and supplements with a dose, a time, and a schedule, plus dose reminders. Every dose, every check-in, and every measurement is tagged with your cycle phase. A supplement dose is tagged like any other dose. You can also record mood, energy, sleep, appetite, other changes you notice, and progress photos, and compare logs phase by phase and cycle to cycle.
+The peptide tracker column is [Reve's US listing](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933). You log peptides and supplements with a dose, a time, and a schedule, plus dose reminders. Every dose, every check-in, and every measurement is tagged with your cycle phase. A supplement dose is tagged like any other dose. You can also record mood, energy, sleep, appetite, other changes you notice, and progress photos, and compare logs phase by phase and cycle to cycle.
 
 ## Birth control reminders
 
@@ -161,4 +161,4 @@ The listing describes a period, ovulation, pregnancy, and perimenopause tracker.
 
 Flo is the closer fit for a period, fertility, or pregnancy app, including on Android and Apple Watch.
 
-Revé is the closer fit on iPhone when you want the dose, the time, the schedule, a dose reminder, and the cycle phase on each entry. It needs iOS 17.0 or later, and full access needs a subscription. The product overview is the [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/). The same question for Clue is [Can Clue track peptides?](/guides/can-clue-track-peptides/). The [comparison of tracker apps](/guides/best-glp-1-and-peptide-tracker-apps-for-women/) sets Revé next to other apps. Terms are in the [glossary](/guides/peptide-and-cycle-tracking-glossary/).
+Reve is the closer fit on iPhone when you want the dose, the time, the schedule, a dose reminder, and the cycle phase on each entry. It needs iOS 17.0 or later, and full access needs a subscription. The product overview is the [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/). The same question for Clue is [Can Clue track peptides?](/guides/can-clue-track-peptides/). The [comparison of tracker apps](/guides/best-glp-1-and-peptide-tracker-apps-for-women/) sets Reve next to other apps. Terms are in the [glossary](/guides/peptide-and-cycle-tracking-glossary/).

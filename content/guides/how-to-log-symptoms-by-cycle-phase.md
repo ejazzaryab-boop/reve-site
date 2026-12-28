@@ -1,6 +1,6 @@
 +++
 slug = "how-to-log-symptoms-by-cycle-phase"
-title = "How to Log Symptoms by Cycle Phase | Revé"
+title = "How to Log Symptoms by Cycle Phase | Reve"
 h1 = "How to log symptoms *by cycle phase*"
 crumb = "Log symptoms by phase"
 category = "Cycle logging"
@@ -148,7 +148,7 @@ For a premenstrual syndrome pattern, ACOG looks for symptoms in the 5 days befor
 
 [Progress by cycle phase](/progress-tracking-by-cycle-phase/) lines up measurements the same way: the same phase next to the same phase.
 
-On iPhone, Revé's US App Store listing says each check-in is tagged with your cycle phase, and that you can compare logs phase by phase and cycle to cycle. The [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/) page is where that log is described.
+On iPhone, Reve's US App Store listing says each check-in is tagged with your cycle phase, and that you can compare logs phase by phase and cycle to cycle. The [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/) page is where that log is described.
 
 ## On paper or in an app
 
@@ -156,4 +156,4 @@ The [printable cycle phase calendar](/guides/printable-cycle-phase-calendar/) is
 
 The Office on Women's Health says you can mark a calendar or use a phone app.
 
-Revé's US listing says you can record mood, energy, sleep, appetite, and changes you notice. The App Store button at the end of this page opens that listing.
+Reve's US listing says you can record mood, energy, sleep, appetite, and changes you notice. The App Store button at the end of this page opens that listing.

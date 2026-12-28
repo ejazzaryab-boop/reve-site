@@ -1,6 +1,6 @@
 +++
 slug = "printable-cycle-phase-calendar"
-title = "Printable Cycle Phase Calendar | Revé"
+title = "Printable Cycle Phase Calendar | Reve"
 h1 = "A printable cycle phase calendar *you fill in yourself*"
 crumb = "Cycle phase calendar"
 category = "Cycle logging"
@@ -219,7 +219,7 @@ The [peptide and cycle log template](/peptide-and-cycle-log-template/) is a diff
 
 ## The same check-ins on iPhone
 
-Revé's US App Store listing says you can record mood, energy, sleep, appetite, and changes you notice. Every dose you log is tagged with your cycle phase, and the listing includes supplements among the doses you log. Each check-in and each measurement is tagged the same way. You can compare those logs phase by phase and cycle to cycle. Copy a line onto a row if you want it on paper. The [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/) page describes that log.
+Reve's US App Store listing says you can record mood, energy, sleep, appetite, and changes you notice. Every dose you log is tagged with your cycle phase, and the listing includes supplements among the doses you log. Each check-in and each measurement is tagged the same way. You can compare those logs phase by phase and cycle to cycle. Copy a line onto a row if you want it on paper. The [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/) page describes that log.
 
 ## How the page prints
 

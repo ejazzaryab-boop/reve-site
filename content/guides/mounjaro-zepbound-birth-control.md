@@ -1,6 +1,6 @@
 +++
 slug = "mounjaro-zepbound-birth-control"
-title = "Mounjaro, Zepbound & Birth Control Pills: The 4-Week Rule | Revé"
+title = "Mounjaro, Zepbound & Birth Control Pills: The 4-Week Rule | Reve"
 h1 = "Mounjaro, Zepbound and the pill: *the 4-week rule*"
 crumb = "Tirzepatide & birth control"
 category = "GLP-1s & contraception"
@@ -140,4 +140,4 @@ The FDA does not review compounded GLP-1 medications for safety, effectiveness o
 
 ## Keeping track of your windows
 
-The windows are easy to lose track of because they hang on dates: the first injection and every increase. Write those dates down, then count 4 weeks forward from each one. A paper log works. In Revé, each dose you log keeps its date and your cycle day, so the date of every change is already in your history when you need to count forward or show your prescriber.
+The windows are easy to lose track of because they hang on dates: the first injection and every increase. Write those dates down, then count 4 weeks forward from each one. A paper log works. In Reve, each dose you log keeps its date and your cycle day, so the date of every change is already in your history when you need to count forward or show your prescriber.

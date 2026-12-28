@@ -1,6 +1,6 @@
 +++
 slug = "can-natural-cycles-track-peptides"
-title = "Can Natural Cycles Track Peptides? Partly | Revé"
+title = "Can Natural Cycles Track Peptides? Partly | Reve"
 h1 = "Can Natural Cycles track peptides? *Partly*"
 crumb = "Can Natural Cycles track peptides?"
 category = "App comparison"
@@ -15,7 +15,7 @@ skip_related_autofill = true
 faq_heading = "Questions about logging this in Natural Cycles"
 cta_lede = "Log a dose and its timing on iPhone. A peptide dose is tagged with your cycle phase."
 summary = """
-**Partly. A custom tracker can record a medication, including the day you took it or administered an injection.** You choose which trackers appear in the daily check-in. Apple Health import and export cover period and period flow, spotting, cervical mucus, ovulation tests, and sex. The US listing says that connection reads and writes medications, body temperature, and cycle information. On iPhone, Revé keeps dose logs and timing, and a peptide dose is tagged with your cycle phase.
+**Partly. A custom tracker can record a medication, including the day you took it or administered an injection.** You choose which trackers appear in the daily check-in. Apple Health import and export cover period and period flow, spotting, cervical mucus, ovulation tests, and sex. The US listing says that connection reads and writes medications, body temperature, and cycle information. On iPhone, Reve keeps dose logs and timing, and a peptide dose is tagged with your cycle phase.
 """
 
 [[faq]]
@@ -31,8 +31,8 @@ q = "What does Natural Cycles read and write in Apple Health?"
 a = "The help center says you can import or export period and period flow, spotting, cervical mucus, ovulation tests, and sex. Temperature is not synced to or from Apple Health, except that thermometer users can export their temperature to Apple Health. The US listing says the connection reads and writes medications, body temperature, and cycle information. The sync is supported on iOS and is not supported on Android."
 
 [[faq]]
-q = "Can I use Natural Cycles and Revé together?"
-a = "Yes. They are separate apps. Use Natural Cycles for fertility status and a custom tracker. Use Revé on iPhone to log a dose and its timing, with a peptide dose tagged with your cycle phase. Revé is free to download, a subscription is required to use it, and it needs iOS 17 or later."
+q = "Can I use Natural Cycles and Reve together?"
+a = "Yes. They are separate apps. Use Natural Cycles for fertility status and a custom tracker. Use Reve on iPhone to log a dose and its timing, with a peptide dose tagged with your cycle phase. Reve is free to download, a subscription is required to use it, and it needs iOS 17 or later."
 
 [[faq]]
 q = "Will Natural Cycles tell me what to take?"
@@ -85,7 +85,7 @@ note = "US listing. iPhone, iOS 17 or later. Free to download. A subscription is
 
 Natural Cycles' column is from its [help center](https://help.naturalcycles.com/hc/en-us/articles/11834096469149-How-to-log-data) and its [custom tracker article](https://www.naturalcycles.com/cyclematters/introducing-custom-trackers). The article says a custom tracker can record a medication or a treatment, including the day you administered an injection or took a medication. Personal trackers already in the app include cervical mucus, sex drive and intimacy, skin, pain and symptoms, sleep and lifestyle, mood, and notes.
 
-The peptide tracker column is Revé on iPhone. You log a dose and its timing. A peptide dose is tagged with your cycle phase. You can also record mood, energy, sleep, appetite, and other changes you notice.
+The peptide tracker column is Reve on iPhone. You log a dose and its timing. A peptide dose is tagged with your cycle phase. You can also record mood, energy, sleep, appetite, and other changes you notice.
 
 ## Custom trackers and the daily check-in
 
@@ -141,4 +141,4 @@ The listing describes an FDA-cleared birth control app. It is 98% effective when
 
 Natural Cycles is the closer fit for a fertility or birth control app, including on Android, when a custom tracker is enough. [Can Flo track peptides?](/guides/can-flo-track-peptides/) and [Can Clue track peptides?](/guides/can-clue-track-peptides/) answer the same question for those apps.
 
-Revé is the closer fit on iPhone when you want a dose and its timing, with a peptide dose tagged with your cycle phase. It is free to download, a subscription is required to use it, and it needs iOS 17 or later. It is iPhone only. What the tirzepatide label says about the pill is in [Mounjaro, Zepbound and the pill](/guides/mounjaro-zepbound-birth-control/). Terms are in the [glossary](/guides/peptide-and-cycle-tracking-glossary/).
+Reve is the closer fit on iPhone when you want a dose and its timing, with a peptide dose tagged with your cycle phase. It is free to download, a subscription is required to use it, and it needs iOS 17 or later. It is iPhone only. What the tirzepatide label says about the pill is in [Mounjaro, Zepbound and the pill](/guides/mounjaro-zepbound-birth-control/). Terms are in the [glossary](/guides/peptide-and-cycle-tracking-glossary/).

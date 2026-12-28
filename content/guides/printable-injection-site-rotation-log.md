@@ -1,6 +1,6 @@
 +++
 slug = "printable-injection-site-rotation-log"
-title = "Injection Site Rotation Log | Revé"
+title = "Injection Site Rotation Log | Reve"
 h1 = "A printable *injection site log* with a body map"
 crumb = "Injection site log"
 category = "Printable logs"
@@ -34,8 +34,8 @@ q = "How do I know which cycle phase to write?"
 a = "Use the [cycle phase calculator](/cycle-phase-calculator/) to estimate the phase for a date, or the phase your own tracking shows."
 
 [[faq]]
-q = "Does the Revé app include this body map?"
-a = "No. Revé logs the dose, time and schedule with the cycle phase on each entry. Use this sheet alongside it to track sites."
+q = "Does the Reve app include this body map?"
+a = "No. Reve logs the dose, time and schedule with the cycle phase on each entry. Use this sheet alongside it to track sites."
 
 [[faq]]
 q = "What paper size should I choose?"
@@ -139,7 +139,7 @@ A [National Library of Medicine review](https://www.ncbi.nlm.nih.gov/books/NBK56
 That passage is quoted from MedlinePlus. Follow your clinician's instructions. This sheet records the code you write.
 
 <div class="site-sheet">
-<p class="sheet-kicker">Revé. Personal record.</p>
+<p class="sheet-kicker">Reve. Personal record.</p>
 <h2 class="sheet-title">Front and back site map</h2>
 <p class="sheet-lead">Left and right mean your own left and right. On the front drawing, your left is on the right side of the page, as if you're facing someone. On the back drawing, your left is on the left side of the page, as if you're standing behind them. The dot on the front is the navel. It is not a code. U1 and U2 are the same codes on both drawings.</p>
 <div class="site-maps">
@@ -236,7 +236,7 @@ Phase words are also in the [cycle tracking glossary](/guides/peptide-and-cycle-
 42 blank rows are on the sheet. If you use one row a day, that is 6 weeks. If you write on fewer days, the same sheet lasts longer. Print another copy when you want more lines. Leave a row blank when you have nothing to write.
 
 <div class="log-sheet">
-<p class="sheet-kicker">Revé. Personal record. usereve.com/guides/printable-injection-site-rotation-log/</p>
+<p class="sheet-kicker">Reve. Personal record. usereve.com/guides/printable-injection-site-rotation-log/</p>
 <h2 class="sheet-title">Injection site log</h2>
 <p class="sheet-note">Cycle phase: menstrual, follicular, ovulatory, or luteal. Notes: mood, energy, sleep, appetite, or anything else you choose to write. Follow your clinician's instructions.</p>
 <div class="log-scroll">
@@ -302,6 +302,6 @@ Phase words are also in the [cycle tracking glossary](/guides/peptide-and-cycle-
 
 ## On your phone
 
-[Revé's US App Store listing](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) says each check-in and each measurement is tagged with your cycle phase. You can record mood, energy, sleep, appetite, and changes you notice, and you can compare logs phase by phase and cycle to cycle. This page is the paper record.
+[Reve's US App Store listing](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) says each check-in and each measurement is tagged with your cycle phase. You can record mood, energy, sleep, appetite, and changes you notice, and you can compare logs phase by phase and cycle to cycle. This page is the paper record.
 
 For other notes on paper, use the [cycle log template](/peptide-and-cycle-log-template/). Lines you may want at a visit are on [notes for your clinician](/notes-for-your-clinician/). How a log sits next to the menstrual cycle is on the [menstrual cycle tracker](/peptide-menstrual-cycle-tracker/) page.

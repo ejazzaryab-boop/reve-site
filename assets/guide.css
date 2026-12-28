@@ -14,14 +14,14 @@ article .related-card:hover, .guide-card:hover { background: var(--accent-soft);
 
 .byline { margin: 18px 0 0; font: 12.5px/1.6 var(--mono); letter-spacing: 0.02em; color: var(--muted); }
 
-.short-answer { padding: clamp(24px, 4vw, 40px); background: #fcecef; border: 1px solid #f3d5dd; box-shadow: none; }
+.short-answer { padding: clamp(24px, 4vw, 40px); background: #edf3ee; border: 1px solid #d9e8de; box-shadow: none; }
 .short-answer > .eyebrow { margin: 0 0 12px; }
 .short-answer-body p { margin: 0 0 12px; font-size: 19px; line-height: 1.55; color: var(--ink); }
 .short-answer-body p:last-child { margin-bottom: 0; }
 .short-answer-body ul { margin: 0; padding-left: 20px; }
 .short-answer-body li { margin: 6px 0; }
 
-.prose { padding-block: 48px 20px; color: #453b3b; font-size: clamp(17px, 1.55vw, 19px); line-height: 1.72; overflow-wrap: anywhere; }
+.prose { padding-block: 48px 20px; color: #3a352d; font-size: clamp(17px, 1.55vw, 19px); line-height: 1.72; overflow-wrap: anywhere; }
 .prose h2 {
   font-family: var(--serif); font-weight: 400; color: var(--ink);
   font-size: clamp(30px, 3vw, 40px); line-height: 1.13; letter-spacing: -.03em; text-wrap: balance;
@@ -34,7 +34,7 @@ article .related-card:hover, .guide-card:hover { background: var(--accent-soft);
 .prose li { margin: 7px 0; }
 .prose strong { color: var(--ink); font-weight: 600; }
 .prose code { font: 0.88em var(--mono); background: var(--card-alt); padding: 1px 5px; border-radius: 4px; }
-.prose a { text-decoration: underline; text-decoration-color: #d999ac; text-underline-offset: 3px; }
+.prose a { text-decoration: underline; text-decoration-color: #8fb5a0; text-underline-offset: 3px; }
 
 .table-wrap { overflow-x: auto; margin: 6px 0 24px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); }
 .prose table { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.45; min-width: 560px; }
@@ -43,7 +43,7 @@ article .related-card:hover, .guide-card:hover { background: var(--accent-soft);
 .prose tbody th { color: var(--ink); font-weight: 600; }
 .prose tbody tr:last-child th, .prose tbody tr:last-child td { border-bottom: 0; }
 
-.callout { margin: 8px 0 22px; padding: 18px 22px; border-radius: 14px; background: var(--accent-soft); border: 1px solid #f2ced7; }
+.callout { margin: 8px 0 22px; padding: 18px 22px; border-radius: 14px; background: var(--accent-soft); border: 1px solid #d6e6db; }
 .callout p { margin: 0; color: var(--ink); }
 
 .sources .serif-head { margin-top: 12px; font-size: clamp(24px, 2.6vw, 30px); }

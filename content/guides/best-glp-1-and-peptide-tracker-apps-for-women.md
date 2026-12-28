@@ -1,11 +1,11 @@
 +++
 slug = "best-glp-1-and-peptide-tracker-apps-for-women"
-title = "Best GLP-1 & Peptide Tracker Apps for Women (December 2026) | Revé"
+title = "Best GLP-1 & Peptide Tracker Apps for Women (December 2026) | Reve"
 h1 = "Best GLP-1 and peptide tracker apps for women: *December 2026*"
 crumb = "Best tracker apps for women"
 category = "App comparison"
-description = "Shotsy, MeAgain, Back2Me, Foodose, and Revé compared: what each tracks, platforms, price model, and which ones log a cycle."
-lede = "Checked Dec 28, 2026. Compared on what women on GLP-1s or peptides ask about most: does it handle my medication, does it know where I am in my cycle, and what does it cost. Revé publishes this page and is one of the apps listed."
+description = "Shotsy, MeAgain, Back2Me, Foodose, and Reve compared: what each tracks, platforms, price model, and which ones log a cycle."
+lede = "Checked Dec 28, 2026. Compared on what women on GLP-1s or peptides ask about most: does it handle my medication, does it know where I am in my cycle, and what does it cost. Reve publishes this page and is one of the apps listed."
 published = 2026-11-18
 updated = 2026-12-28
 about = ["GLP-1 tracker app", "Peptide tracker app", "Menstrual cycle tracking"]
@@ -18,18 +18,18 @@ There is no single best app. It depends on what you take and whether your menstr
 - **GLP-1 shots only:** Shotsy is the most widely used dedicated GLP-1 tracker (about 2.5 million installs and a 4.82-star average from about 51,000 ratings, per AppGoblin estimates).
 - **All-in-one with food logging, or Android:** MeAgain.
 - **GLP-1 plus your menstrual cycle:** Back2Me is built for women on GLP-1s and includes cycle tracking. Foodose is for women and men, and for women it includes a plan that follows your cycle.
-- **Peptides, supplements and GLP-1s, with every entry tagged to cycle phase:** Revé (iPhone).
+- **Peptides, supplements and GLP-1s, with every entry tagged to cycle phase:** Reve (iPhone).
 - **Peptides and GLP-1 medications on iPhone, stored on the device with no account:** Protocol Her.
 - **Peptides with cycle-phase context, listed as free on iPhone and iPad:** Peptide Glow Up. Its listing does not mention GLP-1 medications.
 """
 
 [[faq]]
 q = "What is the best GLP-1 tracker app for women?"
-a = "If you only need injection and side-effect logs, Shotsy is the most widely used. If you want your menstrual cycle in the same timeline as your doses, look at Back2Me, or at Revé if you also track peptides or supplements. Foodose is for women and men and includes a plan that follows your cycle for women."
+a = "If you only need injection and side-effect logs, Shotsy is the most widely used. If you want your menstrual cycle in the same timeline as your doses, look at Back2Me, or at Reve if you also track peptides or supplements. Foodose is for women and men and includes a plan that follows your cycle for women."
 
 [[faq]]
 q = "Which tracker apps log both GLP-1 doses and the menstrual cycle?"
-a = "Among the apps on this page, Back2Me, Protocol Her, and Revé say they track the menstrual cycle alongside GLP-1 doses. Foodose includes a plan that follows your cycle for women. Revé tags every dose, check-in and measurement with cycle day and phase automatically."
+a = "Among the apps on this page, Back2Me, Protocol Her, and Reve say they track the menstrual cycle alongside GLP-1 doses. Foodose includes a plan that follows your cycle for women. Reve tags every dose, check-in and measurement with cycle day and phase automatically."
 
 [[faq]]
 q = "Is a peptide 'cycle' the same as a menstrual cycle?"
@@ -41,7 +41,7 @@ a = "Of the apps on this page, MeAgain lists both iPhone and Android. The others
 
 [[faq]]
 q = "Do tracker apps give dosing advice?"
-a = "Some peptide apps include dosing protocols or reconstitution calculators. Revé does not: it logs what you and your clinician decide and does not recommend doses."
+a = "Some peptide apps include dosing protocols or reconstitution calculators. Reve does not: it logs what you and your clinician decide and does not recommend doses."
 
 [[sources]]
 title = "Shotsy GLP-1 Tracker on the App Store"
@@ -101,11 +101,11 @@ url = "https://apps.apple.com/us/app/peptide-glow-up/id6762613336"
 
 ## How we compared
 
-This comparison uses each app's App Store listing and public website. We did not run hands-on tests of every app, and we don't rank Revé first by default. Ratings and install counts move every week, so the numbers here are a snapshot with a date on it.
+This comparison uses each app's App Store listing and public website. We did not run hands-on tests of every app, and we don't rank Reve first by default. Ratings and install counts move every week, so the numbers here are a snapshot with a date on it.
 
-Revé makes one of the apps below. We tried to describe the others the way their own listings do, including where they're a better fit than Revé.
+Reve makes one of the apps below. We tried to describe the others the way their own listings do, including where they're a better fit than Reve.
 
-Prices change often, so check each listing. Revé's current prices are on [how much Revé costs](/guides/how-much-does-reve-cost/).
+Prices change often, so check each listing. Reve's current prices are on [how much Reve costs](/guides/how-much-does-reve-cost/).
 
 ## The apps at a glance
 
@@ -118,7 +118,7 @@ Prices change often, so check each listing. Revé's current prices are on [how m
 | [GLP-1 Companion](https://apps.apple.com/us/app/id6761421051) | iPhone | Women 40+ on GLP-1s: doses, side effects, progress | Not a focus of the listing | Free, in-app purchases |
 | [Protocol Her](https://apps.apple.com/us/app/protocol-her-peptide-tracker/id6778563718) | iPhone (iOS 17+) | Women: peptides and GLP-1 medications, on the device, no account | Yes, a cycle log | Free download, optional subscription |
 | [Peptide Glow Up](https://apps.apple.com/us/app/peptide-glow-up/id6762613336) | iPhone, iPad (iOS 15.1+) | Women: peptides and cycle phase | Yes; the listing says cycle sections can step aside | Free; no in-app purchases listed |
-| [Revé](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) | iPhone (iOS 17+) | Peptides, supplements, GLP-1 routines, check-ins, measurements | Yes, every dose, check-in and measurement tagged with cycle day and phase | Free download, subscription for full access |
+| [Reve](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) | iPhone (iOS 17+) | Peptides, supplements, GLP-1 routines, check-ins, measurements | Yes, every dose, check-in and measurement tagged with cycle day and phase | Free download, subscription for full access |
 | Cycle-first apps | Varies | Periods, fertility, symptoms | Yes | Varies |
 
 ## Shotsy
@@ -159,19 +159,19 @@ Peptide protocol trackers plan on/off schedules, which are not menstrual cycles.
 
 [Protocol Her](https://apps.apple.com/us/app/protocol-her-peptide-tracker/id6778563718) is an iPhone app the App Store lists for women. The subtitle is "Women's GLP-1 Shot & Dose Log." The listing says it tracks peptides and GLP-1 medications, a menstrual cycle, and notes in one private journal, with no account and no sign-up, and that doses, photos, and notes stay on the iPhone. It also describes optional reminders, daily check-ins for weight, water, protein, energy, and appetite, a cycle log, read-only Apple Health for daily steps and nightly sleep if you connect it, measurements and photos, a place to record lab values for your own reference, vial and pen records with optional discard reminders, and a PDF of the logged history. The listing shows 4.8 out of 5 from 10 ratings. The download is free, with an optional subscription. It requires iOS 17.0 or later. The listing says it does not recommend doses.
 
-**Good fit if** you want logs stored on the iPhone with no account, Apple Health steps and sleep in the same view, or a lower-cost plan than Revé. Revé's listing, checked the same day, does not mention on-device storage, an account-free setup, or Apple Health. It requires a subscription for full access. **Less of a fit if** you need Android. The listing is headed "Only for iPhone" and does not offer Android.
+**Good fit if** you want logs stored on the iPhone with no account, Apple Health steps and sleep in the same view, or a lower-cost plan than Reve. Reve's listing, checked the same day, does not mention on-device storage, an account-free setup, or Apple Health. It requires a subscription for full access. **Less of a fit if** you need Android. The listing is headed "Only for iPhone" and does not offer Android.
 
 ## Peptide Glow Up
 
 [Peptide Glow Up](https://apps.apple.com/us/app/peptide-glow-up/id6762613336) is a peptide tracker the App Store describes as built for women. The subtitle is "Cycle-aware peptide tracker." The listing says you log the peptides you take and a menstrual cycle in one place, including period start, period end, and confirmed ovulation, and that the app shows the current cycle phase. If you are not tracking a cycle, including if you are on hormonal birth control, the listing says those sections step aside. It also describes today's scheduled doses, weekly entries for weight, energy, sleep, skin, and libido on a 1 to 10 scale, up to three progress photos, a 30-second daily mood and symptom check-in, and side-effect notes. The listing says the app does not sell data, does not share it for advertising, and does not run third-party trackers in v1, and that you can delete your account in the app. It does not show a rating overview. The price is Free, and the listing does not show in-app purchases. It is offered for iPhone and iPad and requires iOS 15.1 or later. The listing does not mention GLP-1 medications, Android, or Apple Health, and it says the app does not recommend doses.
 
-**Good fit if** you want a peptide log listed as free, or you use an iPad. Revé's listing requires a subscription for full access and is iPhone only on iOS 17.0 or later. **Less of a fit if** you want GLP-1 medication tracking, Android, Apple Health, or no account. The listing does not say those things. Because it says you can delete an account in the app, it is not presented as account-free.
+**Good fit if** you want a peptide log listed as free, or you use an iPad. Reve's listing requires a subscription for full access and is iPhone only on iOS 17.0 or later. **Less of a fit if** you want GLP-1 medication tracking, Android, Apple Health, or no account. The listing does not say those things. Because it says you can delete an account in the app, it is not presented as account-free.
 
-## Revé
+## Reve
 
-[Revé](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) is an iPhone app for women that logs peptides, supplements and GLP-1 routines with doses, timing, schedules and reminders, plus check-ins (mood, energy, sleep, appetite), measurements and progress photos. Every dose, check-in and measurement is tagged with cycle day and phase, so you can compare the same routine phase by phase and cycle to cycle. It's a free download, and full access needs a subscription.
+[Reve](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) is an iPhone app for women that logs peptides, supplements and GLP-1 routines with doses, timing, schedules and reminders, plus check-ins (mood, energy, sleep, appetite), measurements and progress photos. Every dose, check-in and measurement is tagged with cycle day and phase, so you can compare the same routine phase by phase and cycle to cycle. It's a free download, and full access needs a subscription.
 
-**Good fit if** you take more than one thing and want to see whether it feels different in different weeks of your cycle. **Less of a fit if** you need food logging, Android, vial inventory, or a dosing calculator. Revé doesn't recommend doses.
+**Good fit if** you take more than one thing and want to see whether it feels different in different weeks of your cycle. **Less of a fit if** you need food logging, Android, vial inventory, or a dosing calculator. Reve doesn't recommend doses.
 
 ## What to check before you pick
 

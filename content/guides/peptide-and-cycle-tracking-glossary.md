@@ -1,6 +1,6 @@
 +++
 slug = "peptide-and-cycle-tracking-glossary"
-title = "Peptide, GLP-1 & Cycle Tracking Glossary: 34 Terms | Revé"
+title = "Peptide, GLP-1 & Cycle Tracking Glossary: 34 Terms | Reve"
 h1 = "Peptide, GLP-1 and cycle tracking glossary: *34 terms explained*"
 crumb = "Glossary"
 category = "Glossary"
@@ -24,7 +24,7 @@ The terms that cause the most confusion:
 
 [[faq]]
 q = "What's the difference between a peptide cycle and a menstrual cycle?"
-a = "A menstrual cycle is your body's roughly monthly hormonal cycle, counted from the first day of one period to the first day of the next. A peptide cycle is a schedule someone sets for a compound, such as several weeks on followed by weeks off. Revé uses cycle to mean the menstrual cycle only."
+a = "A menstrual cycle is your body's roughly monthly hormonal cycle, counted from the first day of one period to the first day of the next. A peptide cycle is a schedule someone sets for a compound, such as several weeks on followed by weeks off. Reve uses cycle to mean the menstrual cycle only."
 
 [[faq]]
 q = "Which menstrual cycle phase is the longest?"
@@ -76,11 +76,11 @@ The number of the day within the current cycle. The first day of period bleeding
 
 ### Menstrual phase
 
-The days of period bleeding at the start of the cycle, when estrogen and progesterone are low. Revé labels these days Menstrual.
+The days of period bleeding at the start of the cycle, when estrogen and progesterone are low. Reve labels these days Menstrual.
 
 ### Follicular phase
 
-The part of the cycle from the start of the period until ovulation, when follicles in the ovary develop and estrogen rises. It is the most variable part of the cycle and the main reason cycle lengths differ. Many apps, Revé included, label the bleeding days separately as the menstrual phase.
+The part of the cycle from the start of the period until ovulation, when follicles in the ovary develop and estrogen rises. It is the most variable part of the cycle and the main reason cycle lengths differ. Many apps, Reve included, label the bleeding days separately as the menstrual phase.
 
 ### Ovulation
 
@@ -200,7 +200,7 @@ A quick log of how you feel, such as mood, energy, sleep or appetite, without a 
 
 ### Phase tagging
 
-Stamping each log entry with the cycle day and phase it happened on, so entries can later be grouped by phase. Revé does this automatically for every dose, check-in and measurement.
+Stamping each log entry with the cycle day and phase it happened on, so entries can later be grouped by phase. Reve does this automatically for every dose, check-in and measurement.
 
 ### Phase-to-phase comparison
 

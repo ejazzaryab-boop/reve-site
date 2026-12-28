@@ -1,21 +1,21 @@
 /* Shared site foundation */
 :root {
-  --paper: #fffbf6;
-  --card: #fffefd;
-  --card-alt: #fbf0ee;
-  --border: #eadcda;
-  --divider: #f0e5e2;
-  --ink: #291f21;
-  --ink-soft: #574c4b;
-  --muted: #736563;
-  --faint: #ab9695;
-  --accent: #9d425f;
-  --rose: #c45b80;
-  --accent-soft: #fce8ec;
+  --paper: #FBF9F4;
+  --card: #FCFBF7;
+  --card-alt: #F0ECE2;
+  --border: #E7E1D5;
+  --divider: #EFEADF;
+  --ink: #211D17;
+  --ink-soft: #5A5247;
+  --muted: #857C6E;
+  --faint: #ABA292;
+  --accent: #034F32;
+  --rose: #2F6B4F;
+  --accent-soft: #E4EEE8;
   --menstrual: #a8503a;
   --follicular: #6e7b53;
   --ovulatory: #a36a1e;
-  --luteal: #b54d73;
+  --luteal: #034F32;
   --serif: "Newsreader", Georgia, serif;
   --sans: "Hanken Grotesk", system-ui, -apple-system, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -62,9 +62,9 @@ header {
   justify-content: space-between;
   gap: 22px;
   background: rgba(255,254,252,.94);
-  border: 1px solid rgba(109,63,59,.12);
+  border: 1px solid rgba(33,29,23,.1);
   border-radius: 48px;
-  box-shadow: 0 6px 24px #5a24200b, 0 2px 4px #5a242006;
+  box-shadow: 0 6px 24px #1d2a220b, 0 2px 4px #1d2a2206;
   backdrop-filter: blur(16px);
   pointer-events: auto;
 }
@@ -87,7 +87,7 @@ header {
   color: white;
 }
 .nav-store::before { content: ""; width: 17px; height: 21px; background: url(apple.svg) center/contain no-repeat; }
-.nav-store:hover { background: #583044; text-decoration: none; }
+.nav-store:hover { background: #034F32; text-decoration: none; }
 .nav-toggle { display: none; }
 .skip-link {
   position: absolute; left: 20px; top: -100px; z-index: 40;
@@ -97,11 +97,11 @@ header {
 
 .cta {
   padding: clamp(64px, 7vw, 102px) 0;
-  background: radial-gradient(ellipse at 50% 0, #fff6f1, transparent 85%), var(--accent-soft);
+  background: radial-gradient(ellipse at 50% 0, #fdfcf8, transparent 85%), var(--accent-soft);
   text-align: center;
 }
 .disclaimer { max-width: 42em; margin: 24px auto 0; font-size: 14.5px; line-height: 1.55; color: var(--ink-soft); }
-footer { padding: 60px 0 76px; border-top: 1px solid var(--border); background: #faf3ee; }
+footer { padding: 60px 0 76px; border-top: 1px solid var(--border); background: #F5F1E8; }
 .footer-layout { max-width: 1190px; }
 .footer-brand {
   display: flex;

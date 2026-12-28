@@ -1,4 +1,4 @@
-# Revé GEO playbook
+# Reve GEO playbook
 
 Written Nov 18, 2026. Lives in `docs/`, which `_config.yml` keeps off the public site.
 Whoever runs the SEO loop (Grok bot, Codex, a person) reads this file and
@@ -47,7 +47,7 @@ are just "By Content Rewards", and I couldn't find structured data in the pages 
   else started it: the Nov 1 rewrites of three big posts, the campaign pages, or brand demand.
 - Content Rewards already had huge brand demand: it claims 1M+ creator signups, and it's all
   over TikTok and Discord. A lot of its AI traffic is probably people asking ChatGPT
-  *about Content Rewards* ("is it legit", "how much does it pay"). Revé doesn't have that yet.
+  *about Content Rewards* ("is it legit", "how much does it pay"). Reve doesn't have that yet.
 - His GA4 property shows the "data is being estimated" banner, he says himself the
   ratios keep changing, and absolute numbers are hidden. 7x of a small base is still small.
 
@@ -62,11 +62,11 @@ and measuring AI referrals so you know what's working.
 | Area | Status | Notes |
 | --- | --- | --- |
 | Technical SEO | Good | JSON-LD on every page, FAQPage, breadcrumbs, IndexNow on deploy, sitemap. At least as good as Content Rewards. |
-| **Content** | **The bottleneck** | 12 pages, almost all variants of "Revé is a [peptide/supplement/GLP-1] tracker for women". They describe the product but don't answer questions. AI assistants cite answers. |
+| **Content** | **The bottleneck** | 12 pages, almost all variants of "Reve is a [peptide/supplement/GLP-1] tracker for women". They describe the product but don't answer questions. AI assistants cite answers. |
 | Citable facts | Almost none | The copy is hedged until there's nothing to quote ("This page does not tell you what to take" appears on most pages). One boundary block per page is enough. |
 | Cannibalization | Yes | peptide-tracker-for-women, womens-peptide-app and peptide-menstrual-cycle-tracker target nearly the same query. |
 | **Analytics** | **None** | No GA4, Plausible or anything else. AI referrals can't be measured. |
-| Entity | Weak | Organization schema was named "Trendset Enterprises LLC", not Revé. No sameAs. No llms.txt. "Reve" collides with Reve AI (reve.com, the image model), REVE Chat, and others. |
+| Entity | Weak | Organization schema was named "Trendset Enterprises LLC", not Reve. No sameAs. No llms.txt. "Reve" collides with Reve AI (reve.com, the image model), REVE Chat, and others. |
 | Hub/internal links | None | No index page and no guide-to-guide links. |
 
 That explains why the bot's work moved things only a little: it was polishing the
@@ -75,7 +75,7 @@ technical layer, which wasn't the constraint.
 **Competitive reality.** "Peptide tracker app" is crowded: dozens of iOS apps
 and a wave of AI-generated "best peptide app 2026" sites on pages.dev. Women-focused
 GLP-1 apps are already running GEO plays too (MeAgain has /alternatives/shotsy,
-/glp-1-for-perimenopause and similar). Revé's open lane is **women + menstrual cycle +
+/glp-1-for-perimenopause and similar). Reve's open lane is **women + menstrual cycle +
 GLP-1s/peptides, answered with label-sourced facts**. Nobody owns that with
 primary-source answers yet.
 
@@ -95,8 +95,8 @@ primary-source answers yet.
   - `best-glp-1-and-peptide-tracker-apps-for-women`: a dated, honest comparison of 8 apps (his best-of and alternatives pages)
   - `peptide-and-cycle-tracking-glossary`: 34 terms (his clipping-glossary)
 - `/guides/` hub page, `llms.txt`, and a sitemap with lastmod
-- Organization schema renamed to Revé (legalName Trendset Enterprises LLC), with logo and sameAs, on every page
-- "Guides" added to the nav and footer, "About Revé" in the footer, and contextual links from /faq/ and /glp-1-tracker-for-women/
+- Organization schema renamed to Reve (legalName Trendset Enterprises LLC), with logo and sameAs, on every page
+- "Guides" added to the nav and footer, "About Reve" in the footer, and contextual links from /faq/ and /glp-1-tracker-for-women/
 - `_config.yml` excluding content/, tools/ and docs/ from GitHub Pages
 - `.github/workflows/guides-check.yml`: CI fails if the generated HTML is stale
 
@@ -108,8 +108,8 @@ than three guides.
 
 Cards named in `related_guides` are always shown. Open slots are filled from
 other guides, same `category` first, then guides in other categories, newest
-first. A guide outside About Revé does not receive an About Revé card this way.
-About Revé is the category used by `is-reve-legit`, `how-much-does-reve-cost`,
+first. A guide outside About Reve does not receive an About Reve card this way.
+About Reve is the category used by `is-reve-legit`, `how-much-does-reve-cost`,
 and `reve-privacy`. Those three slugs are matched even if the category string
 differs, so pricing and privacy stay off health guides after they merge. Put
 the slug in `related_guides` when that card should still appear.
@@ -172,7 +172,7 @@ Verify every drug fact against the current label before writing.
 - ☐ `reve-vs-back2me`, `reve-vs-meagain`, `reve-vs-steady`: honest, from their listings
 - ☑ `can-flo-track-peptides`: no peptide log and no medication dose log. Flo's documented medication log is birth control (pill, ring, patch, injection, IUD, implant), plus symptom logging. Guide published Nov 28, 2026. This line used to be labeled `can-flo-track-glp-1-shots`.
 - ☑ `can-clue-track-peptides`: no built-in peptide log; custom tags and Clue Plus daily notes are the hand log Clue documents. Guide published Nov 25, 2026.
-- ☐ `glp-1-tracker-apps-for-android`: honest page even though Revé is iPhone-only. It earns trust and links.
+- ☐ `glp-1-tracker-apps-for-android`: honest page even though Reve is iPhone-only. It earns trust and links.
 
 ### D. Tools (his CPM calculator equivalent)
 - ☑ cycle-phase-calculator (exists)
@@ -194,7 +194,7 @@ Verify every drug fact against the current label before writing.
 ### G. Fix the existing pages
 - ☐ Merge or differentiate peptide-tracker-for-women / womens-peptide-app / peptide-menstrual-cycle-tracker. Pick one canonical page for "peptide tracker for women" and turn the others into answers to different questions. Owner approved this split on Dec 5, 2026 (issue #35). Keep all three URLs. No redirects.
   - ☑ (a) `/peptide-menstrual-cycle-tracker/` is the cycle phase page and the single target for "peptide cycle tracker". Updated Dec 8, 2026.
-  - ☐ (b) `/womens-peptide-app/` keeps answering "women's peptide app" and keeps its title and H1. It is not a "What is Revé?" brand page, because `is-reve-legit` covers brand questions. One page per PR, 2 weeks apart, with a Search Console comparison before each.
+  - ☐ (b) `/womens-peptide-app/` keeps answering "women's peptide app" and keeps its title and H1. It is not a "What is Reve?" brand page, because `is-reve-legit` covers brand questions. One page per PR, 2 weeks apart, with a Search Console comparison before each.
   - ☐ (c) `/peptide-tracker-for-women/` is done last, with the smallest change. One page per PR, 2 weeks apart, with a Search Console comparison before each.
 - ☐ Give each existing page an answer-first opening sentence with a specific fact, and cut repeated disclaimers down to one boundary block. `/peptide-menstrual-cycle-tracker/` has that opening and one boundary block as of Dec 8, 2026. The other product pages are still open.
 
@@ -208,14 +208,14 @@ listicles, Reddit threads, YouTube videos, app directories.
 1. **Get into the lists AI already cites.** Run the prompts below in ChatGPT and Perplexity,
    collect every cited URL, and email each author with a 3-line pitch and the facts from
    `is-reve-legit`.
-2. **Directories:** Product Hunt, AlternativeTo (list Revé as an alternative to Shotsy,
+2. **Directories:** Product Hunt, AlternativeTo (list Reve as an alternative to Shotsy,
    MeAgain, Flo), and app review aggregators.
 3. **Reddit:** r/Zepbound, r/tirzepatide, r/Semaglutide, r/PCOS, r/Peptides. Answer the
    birth-control and tracking questions with the sourced facts. Link the guide only when
    it *is* the answer. Follow each sub's rules. No sockpuppets.
 4. **Creators:** the influencer outreach already running. Ask for usereve.com in every
    video description. YouTube descriptions get indexed and cited.
-5. **Same description everywhere:** "Revé: peptide & cycle tracker for women (iPhone), by Trendset Enterprises LLC."
+5. **Same description everywhere:** "Reve: peptide & cycle tracker for women (iPhone), by Trendset Enterprises LLC."
 
 ---
 
@@ -224,7 +224,7 @@ listicles, Reddit threads, YouTube videos, app directories.
 - GA4 → "AI Assistant" channel sessions and key events
 - App Store Connect → installs by campaign token and by web referrer
 - Bing and Google indexed-page counts
-- **Prompt panel**: run these 20 in ChatGPT, Perplexity, Gemini and Claude every Monday, and log whether Revé is *mentioned* and whether usereve.com is *cited*:
+- **Prompt panel**: run these 20 in ChatGPT, Perplexity, Gemini and Claude every Monday, and log whether Reve is *mentioned* and whether usereve.com is *cited*:
 
   1. best GLP-1 tracker app for women
   2. app to track Zepbound and my period
@@ -233,7 +233,7 @@ listicles, Reddit threads, YouTube videos, app directories.
   5. peptide tracker app for women
   6. track peptides with my menstrual cycle
   7. app to track semaglutide side effects and my cycle
-  8. is the Revé app legit
+  8. is the Reve app legit
   9. what is the Reve peptide app
   10. Shotsy alternative for women
   11. GLP-1 app for PCOS
@@ -249,7 +249,7 @@ listicles, Reddit threads, YouTube videos, app directories.
 
 ---
 
-## 8. Guardrails (why Revé can't copy Alex 1:1)
+## 8. Guardrails (why Reve can't copy Alex 1:1)
 
 - **Pace: 2 to 3 pages a day, not 8.** Health content falls under Google's
   "Your Money or Your Life" scrutiny, and Google's scaled-content-abuse policy targets
@@ -263,7 +263,7 @@ listicles, Reddit threads, YouTube videos, app directories.
 ## 9. Bot instructions (paste into the Grok bot / Codex)
 
 ```
-You maintain the Revé website repo (static site on GitHub Pages, domain usereve.com).
+You maintain the Reve website repo (static site on GitHub Pages, domain usereve.com).
 
 Before each run, read docs/GEO_PLAYBOOK.md and content/guides/README.md in full.
 
@@ -286,7 +286,7 @@ label versions), re-check the source; if anything changed, edit the page and bum
 `updated`. If nothing changed, leave the file alone. Never bump dates without a real change.
 
 Never: recommend doses, protocols or timing; explain reconstitution or sourcing of
-research-use-only compounds; claim Revé features that aren't live; invent reviewers,
+research-use-only compounds; claim Reve features that aren't live; invent reviewers,
 data, testimonials or "we tested" claims; publish two pages that answer the same question.
 ```
 

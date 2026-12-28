@@ -1,6 +1,6 @@
 +++
 slug = "can-clue-track-peptides"
-title = "Can Clue Track Peptides? Partly | Revé"
+title = "Can Clue Track Peptides? Partly | Reve"
 h1 = "Can Clue track peptides? *Partly*"
 crumb = "Can Clue track peptides?"
 category = "App comparison"
@@ -13,7 +13,7 @@ related_guides = ["can-natural-cycles-track-peptides", "best-glp-1-and-peptide-t
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
 faq_heading = "Questions about logging this in Clue"
 summary = """
-Partly. Clue added a GLP-1 tracking option under Medications. For other peptides, use a custom tag, or a daily note. A tag is a label you track on a day. A daily note is text for that day. Revé logs the dose, the time, the schedule, a reminder, and the cycle phase on each entry.
+Partly. Clue added a GLP-1 tracking option under Medications. For other peptides, use a custom tag, or a daily note. A tag is a label you track on a day. A daily note is text for that day. Reve logs the dose, the time, the schedule, a reminder, and the cycle phase on each entry.
 """
 
 [[faq]]
@@ -30,11 +30,11 @@ a = "No. What's new lists a GLP-1 tracking option under Medications. Clue Plus a
 
 [[faq]]
 q = "Where are the prices?"
-a = "Revé's US subscription prices are on [How much does Revé cost?](/guides/how-much-does-reve-cost/). Clue's prices are on its [US App Store listing](https://apps.apple.com/us/app/clue-period-cycle-tracker/id657189652)."
+a = "Reve's US subscription prices are on [How much does Reve cost?](/guides/how-much-does-reve-cost/). Clue's prices are on its [US App Store listing](https://apps.apple.com/us/app/clue-period-cycle-tracker/id657189652)."
 
 [[faq]]
-q = "Will Clue or Revé tell me what to take?"
-a = "No. Clue's US listing says Clue is not a contraceptive and is not a substitute for professional medical advice, diagnosis, or treatment. Revé's US listing says Revé is a personal logging tool. It does not provide medical advice, diagnosis, or treatment, and it does not sell or supply any compound."
+q = "Will Clue or Reve tell me what to take?"
+a = "No. Clue's US listing says Clue is not a contraceptive and is not a substitute for professional medical advice, diagnosis, or treatment. Reve's US listing says Reve is a personal logging tool. It does not provide medical advice, diagnosis, or treatment, and it does not sell or supply any compound."
 
 [[sources]]
 title = "How to personalize tracking with custom tags and notes"
@@ -101,7 +101,7 @@ note = "US listing. Dose, time, schedule, reminders, and cycle phase on each ent
 
 Clue's column is from its help center. What's new lists a GLP-1 tracking option under Medications. You use a tag or a daily note for a tracking option the app does not already include. What's new lists Unlimited Notes (free) for everyone. The customize article describes Daily Notes below Tags.
 
-The peptide tracker column is [Revé's US listing](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933). You log peptides and supplements with a dose, a time, and a schedule, plus dose reminders. Every dose, every check-in, and every measurement is tagged with your cycle phase. A supplement dose is tagged like any other dose. You can also record mood, energy, sleep, appetite, other changes you notice, and progress photos, and compare logs phase by phase and cycle to cycle.
+The peptide tracker column is [Reve's US listing](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933). You log peptides and supplements with a dose, a time, and a schedule, plus dose reminders. Every dose, every check-in, and every measurement is tagged with your cycle phase. A supplement dose is tagged like any other dose. You can also record mood, energy, sleep, appetite, other changes you notice, and progress photos, and compare logs phase by phase and cycle to cycle.
 
 ## How to log it in Clue
 
@@ -137,4 +137,4 @@ You [cannot create your own reminder](https://support.helloclue.com/hc/en-us/art
 
 Clue is the closer fit for that period tracker, including on Android, when a tag or a note is enough. [Can Flo track peptides?](/guides/can-flo-track-peptides/) answers the same question for Flo.
 
-Revé is the closer fit on iPhone when you want the dose, the time, the schedule, a dose reminder, and the cycle phase on each entry. It needs iOS 17.0 or later, and full access needs a subscription. Prices are on [How much does Revé cost?](/guides/how-much-does-reve-cost/). The product overview is the [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/). The [comparison of tracker apps](/guides/best-glp-1-and-peptide-tracker-apps-for-women/) sets Revé next to other apps. A dated table of women-focused peptide trackers and cycle-aware supplement trackers is the [December 2026 dataset](/guides/womens-peptide-and-cycle-tracker-apps-dataset/). Terms are in the [glossary](/guides/peptide-and-cycle-tracking-glossary/). Who makes the app is in [Is Revé legit?](/guides/is-reve-legit/).
+Reve is the closer fit on iPhone when you want the dose, the time, the schedule, a dose reminder, and the cycle phase on each entry. It needs iOS 17.0 or later, and full access needs a subscription. Prices are on [How much does Reve cost?](/guides/how-much-does-reve-cost/). The product overview is the [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/). The [comparison of tracker apps](/guides/best-glp-1-and-peptide-tracker-apps-for-women/) sets Reve next to other apps. A dated table of women-focused peptide trackers and cycle-aware supplement trackers is the [December 2026 dataset](/guides/womens-peptide-and-cycle-tracker-apps-dataset/). Terms are in the [glossary](/guides/peptide-and-cycle-tracking-glossary/). Who makes the app is in [Is Reve legit?](/guides/is-reve-legit/).

@@ -1,6 +1,6 @@
 +++
 slug = "womens-peptide-and-cycle-tracker-apps-dataset"
-title = "Women's Peptide and Cycle Tracker Apps on the US App Store: December 2026 Dataset | Revé"
+title = "Women's Peptide and Cycle Tracker Apps on the US App Store: December 2026 Dataset | Reve"
 h1 = "Women's peptide and cycle tracker apps on the US App Store: *December 2026*"
 crumb = "December 2026 dataset"
 category = "Own data"
@@ -13,7 +13,7 @@ related_guides = ["can-flo-track-peptides", "can-clue-track-peptides", "how-much
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
 faq_heading = "Questions about this dataset"
 summary = """
-Fifteen apps on the US App Store qualify: each listing shows a women-focused peptide tracker, or a peptide or supplement tracker with menstrual cycle support. Eleven of the fifteen describe menstrual cycle support, two of them only in part. Four listings leave it unstated. Revé is one of the eleven, and it tags every dose, check-in, and measurement with cycle phase.
+Fifteen apps on the US App Store qualify: each listing shows a women-focused peptide tracker, or a peptide or supplement tracker with menstrual cycle support. Eleven of the fifteen describe menstrual cycle support, two of them only in part. Four listings leave it unstated. Reve is one of the eleven, and it tags every dose, check-in, and measurement with cycle phase.
 """
 
 [[faq]]
@@ -26,15 +26,15 @@ a = "This table keeps an app only when its own US listing shows a women focus or
 
 [[faq]]
 q = "Where are the prices?"
-a = "This page names the model only: free, a subscription, or a one-time purchase. It does not list dollar amounts. Revé's US plans are on [How much does Revé cost?](/guides/how-much-does-reve-cost/)."
+a = "This page names the model only: free, a subscription, or a one-time purchase. It does not list dollar amounts. Reve's US plans are on [How much does Reve cost?](/guides/how-much-does-reve-cost/)."
 
 [[faq]]
 q = "Which row tags each entry with my cycle phase?"
-a = "Revé's listing says every dose, check-in, and measurement is tagged with cycle phase, and supplements are logged with a dose. Other rows that say Yes describe a period log, a phase, or a cycle kept next to the record. Read that cell before you assume the tag sits on every entry."
+a = "Reve's listing says every dose, check-in, and measurement is tagged with cycle phase, and supplements are logged with a dose. Other rows that say Yes describe a period log, a phase, or a cycle kept next to the record. Read that cell before you assume the tag sits on every entry."
 
 [[faq]]
 q = "Will any of these apps tell me what to take?"
-a = "This page does not. Revé's listing says Revé is a personal logging tool. It does not provide medical advice, diagnosis, or treatment, and it does not sell or supply any compound. The other listings used here say the same kind of limit in their own words."
+a = "This page does not. Reve's listing says Reve is a personal logging tool. It does not provide medical advice, diagnosis, or treatment, and it does not sell or supply any compound. The other listings used here say the same kind of limit in their own words."
 
 [[faq]]
 q = "How often does this get checked?"
@@ -47,8 +47,8 @@ url = "https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"
 note = "US listing. Reve Health. Only for iPhone. iOS 17.0 or later. Subtitle: Supplement Log for Women. 5 from 4 ratings. Version 1.0.11 (Dec 19, 2026). The 90-day goal is in the version 1.0.3 history (Oct 8, 2026)."
 
 [[sources]]
-title = "Revé Privacy Policy"
-publisher = "Revé"
+title = "Reve Privacy Policy"
+publisher = "Reve"
 url = "https://legal.usereve.com/privacy/"
 note = "Last updated December 7, 2026. Hosting, account, and in-app export."
 
@@ -253,7 +253,7 @@ note = "No results for this name."
 
 ## The apps
 
-Fifteen listings qualified. Eleven describe menstrual cycle support (Yes or Partial in the table). Four leave it unstated. Rating counts are the numbers on the listing. None shown means the listing had no rating count. Price model names the model only. Dollar amounts are not listed. Revé's plans are on [How much does Revé cost?](/guides/how-much-does-reve-cost/).
+Fifteen listings qualified. Eleven describe menstrual cycle support (Yes or Partial in the table). Four leave it unstated. Rating counts are the numbers on the listing. None shown means the listing had no rating count. Price model names the model only. Dollar amounts are not listed. Reve's plans are on [How much does Reve cost?](/guides/how-much-does-reve-cost/).
 
 The same rows are in the [CSV](/guides/data/womens-peptide-and-cycle-tracker-apps-2026-12.csv).
 
@@ -271,11 +271,11 @@ The same rows are in the [CSV](/guides/data/womens-peptide-and-cycle-tracker-app
 | [Petal](https://apps.apple.com/us/app/petal-your-peptide-companion/id6760715320) | Kris Diallo | iPhone, iOS 18.0 or later | Free to download. Some features require a subscription. | None shown | Not stated | Not stated | Photos on-device. Other data not stated. | Not stated | Not stated | Not stated |
 | [Protocol Her](https://apps.apple.com/us/app/protocol-her-peptide-tracker/id6778563718) | DZ LABS LLC | iPhone, iOS 17.0 or later | Free to download. Optional subscription. | 4.8 from 10 ratings | Yes. A cycle log kept next to the protocol. | Yes. A PDF of the logged history. | On-device | No | Yes | Not stated |
 | [Reko](https://apps.apple.com/us/app/reko-peptide-glp-1-tracker/id6818500286) | Digital Utopia SRL | iPhone, iPad, and Apple Watch. iOS 18.0 or later, and watchOS 10.0 or later. | Free to download. A subscription is required to log your own records. | None shown | Yes. Period days and flow, marked where a medicine started, changed, or stopped. No period predictions. | Yes. A file of the record, and doses as a spreadsheet. | On-device, with optional cloud backup | No | Yes | Not stated |
-| [Revé](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) | Reve Health | iPhone, iOS 17.0 or later | Free to download. Subscription required. [Plans](/guides/how-much-does-reve-cost/). | 5 from 4 ratings | Yes. Every dose, check-in, and measurement is tagged with cycle phase. Supplements are logged with a dose. | Yes. Export a copy in the app. | Cloud (hosted by Supabase) | Yes. You create an account with Sign in with Apple or Google. | Yes | Yes |
+| [Reve](https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933) | Reve Health | iPhone, iOS 17.0 or later | Free to download. Subscription required. [Plans](/guides/how-much-does-reve-cost/). | 5 from 4 ratings | Yes. Every dose, check-in, and measurement is tagged with cycle phase. Supplements are logged with a dose. | Yes. Export a copy in the app. | Cloud (hosted by Supabase) | Yes. You create an account with Sign in with Apple or Google. | Yes | Yes |
 | [Sundial by Tan Girl](https://apps.apple.com/us/app/sundial-by-tan-girl/id6762102865) | Crafted Digital LLC | iPhone, iOS 17.0 or later | Free to download. A subscription is offered. | None shown | Yes. The today screen shows where you are in your cycle, with phase-aware insights. | Yes. The privacy page says you can email the developer for a copy. | Cloud (hosted by Supabase) | Yes. The privacy page says you sign up for an account. | Not stated | Not stated |
 | [Veraison](https://apps.apple.com/us/app/veraison-menopause-tracker/id6776006651) | Okiwaii LLC | iPhone, iOS 16.4 or later | Free to download. Optional subscription. | None shown | Partial. You can mark perimenopause, menopause, or still cycling. The subscription places notes next to the cycle. | Yes. A PDF comes with the subscription. | On-device | No | Not stated | Not stated |
 
-Revé's subtitle on the listing is Supplement Log for Women, and the badge says only for iPhone. You log peptides and supplements with a dose, timing, a schedule, and reminders. You can record mood, energy, sleep, appetite, changes you notice, measurements, and progress photos. You can compare logs phase by phase and cycle to cycle. The listing also describes plain-language reference material. The version history, in version 1.0.3, says a 90-day goal comes back at day 30, 60, and 90. The current version on the listing is 1.0.11. Revé publishes this page and is one row in the table.
+Reve's subtitle on the listing is Supplement Log for Women, and the badge says only for iPhone. You log peptides and supplements with a dose, timing, a schedule, and reminders. You can record mood, energy, sleep, appetite, changes you notice, measurements, and progress photos. You can compare logs phase by phase and cycle to cycle. The listing also describes plain-language reference material. The version history, in version 1.0.3, says a 90-day goal comes back at day 30, 60, and 90. The current version on the listing is 1.0.11. Reve publishes this page and is one row in the table.
 
 For a wider set of tracker apps, see the [December 2026 comparison](/guides/best-glp-1-and-peptide-tracker-apps-for-women/). The product page is the [peptide and menstrual cycle tracker](/peptide-menstrual-cycle-tracker/).
 
@@ -313,7 +313,7 @@ For a wider set of tracker apps, see the [December 2026 comparison](/guides/best
 
 [Wren](https://apps.apple.com/us/app/wren-glp-1-tracker-for-women/id6822161686) is the better fit when you want cycle phases next to dose days, with a PDF or CSV, and you are not logging peptides or supplements. It is not in the table for that reason.
 
-Revé is the better fit when you want the cycle phase on every peptide dose, supplement dose, check-in, and measurement, and you want to compare phase by phase and cycle to cycle. It is the weaker fit when you want no account, a one-time purchase, or a log kept on the iPhone. HER Peptides and HerHabits are one-time purchases. Protocol Her, HER Peptides, Her Peptide Tracker, HerHabits, Ovessa, and Veraison say the log stays on the iPhone and that no account is required. Her Peptide Tracker also offers optional cloud sync.
+Reve is the better fit when you want the cycle phase on every peptide dose, supplement dose, check-in, and measurement, and you want to compare phase by phase and cycle to cycle. It is the weaker fit when you want no account, a one-time purchase, or a log kept on the iPhone. HER Peptides and HerHabits are one-time purchases. Protocol Her, HER Peptides, Her Peptide Tracker, HerHabits, Ovessa, and Veraison say the log stays on the iPhone and that no account is required. Her Peptide Tracker also offers optional cloud sync.
 
 ## How we built this
 

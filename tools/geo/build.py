@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Revé guide pages from Markdown.
+"""Build Reve guide pages from Markdown.
 
 Each file in content/guides/*.md becomes /guides/<slug>/index.html in the
 site's own look, with Article, FAQPage, BreadcrumbList (and, for glossaries,
@@ -44,7 +44,8 @@ GOOGLE_TAG = """<script async src="https://www.googletagmanager.com/gtm.js?id=GT
 ORGANIZATION = {
     "@type": "Organization",
     "@id": f"{SITE}/#organization",
-    "name": "Revé",
+    "name": "Reve",
+    "alternateName": "Revé",
     "legalName": "Trendset Enterprises LLC",
     "url": f"{SITE}/",
     "logo": f"{SITE}/assets/reve-wordmark.png",
@@ -65,7 +66,7 @@ ABOUT_REVE_SLUGS = frozenset({
     "is-reve-legit",
     "reve-privacy",
 })
-ABOUT_REVE_CATEGORY = "About Revé"
+ABOUT_REVE_CATEGORY = "About Reve"
 
 # Pages that exist outside the generator. Order = order in footer and hub.
 PRODUCT_PAGES = [
@@ -286,12 +287,12 @@ def head(title: str, description: str, url: str, og_type: str, schema: dict, ext
   <meta property="og:title" content="{t}">
   <meta property="og:description" content="{d}">
   <meta property="og:type" content="{og_type}">
-  <meta property="og:site_name" content="Revé">
+  <meta property="og:site_name" content="Reve">
   <meta property="og:url" content="{url}">
   <meta property="og:image" content="{OG_IMAGE}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Revé wordmark on a cream background">{extra_meta}
+  <meta property="og:image:alt" content="Reve wordmark on a cream background">{extra_meta}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{t}">
   <meta name="twitter:description" content="{d}">
@@ -314,7 +315,7 @@ def head(title: str, description: str, url: str, og_type: str, schema: dict, ext
   <a class="skip-link" href="#main">Skip to content</a>
   <header>
     <div class="nav">
-      <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="87" height="26"></a>
+      <a href="/" aria-label="Reve home"><img src="/assets/reve-wordmark.png" alt="Reve" class="wordmark-img" width="87" height="26"></a>
       <button type="button" class="nav-toggle" aria-controls="navigation" aria-label="Menu" aria-expanded="false" hidden></button>
       <nav class="nav-links" id="navigation" aria-label="Main navigation">
         <a href="/#how">How it works</a>
@@ -347,7 +348,7 @@ def footer(guides: list[dict], current: str = "") -> str:
     return f"""  <footer>
     <div class="wrap footer-layout">
       <div class="footer-brand">
-        <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="87" height="26" loading="lazy"></a>
+        <a href="/" aria-label="Reve home"><img src="/assets/reve-wordmark.png" alt="Reve" class="wordmark-img" width="87" height="26" loading="lazy"></a>
         <p class="foot-legal">© {COPYRIGHT_YEAR} Trendset Enterprises LLC · New York, USA</p>
       </div>
       <nav class="footer-groups" aria-label="Footer navigation">
@@ -355,7 +356,7 @@ def footer(guides: list[dict], current: str = "") -> str:
 {group("tools", "Tools &amp; resources", PRODUCT_PAGES[5:-1])}
 {group("guides", "Guides", articles)}
         <div id="company">
-{group("company", "Company", [("/guides/is-reve-legit/", "About Revé"), ("mailto:zareef@usereve.com", "Contact")])}
+{group("company", "Company", [("/guides/is-reve-legit/", "About Reve"), ("mailto:zareef@usereve.com", "Contact")])}
 {group("legal", "Legal", [("https://legal.usereve.com/privacy", "Privacy Policy"), ("https://legal.usereve.com/terms", "Terms of Service")])}
         </div>
       </nav>
@@ -385,7 +386,7 @@ def related_guides_for(guide: dict, all_guides: list[dict]) -> list[dict]:
     """Manual related_guides, then same category, then other guides, up to 3.
 
     Named related_guides keep the order written in front matter, so a later
-    updated date does not reshuffle Related cards. About Revé pages are not
+    updated date does not reshuffle Related cards. About Reve pages are not
     added automatically to guides outside that set. A slug named in
     related_guides is kept either way.
     """
@@ -424,7 +425,7 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
     article = {
         "@type": g.get("schema_type", "Article"),
         "@id": f"{url}#article",
-        "headline": g["title"].replace(" | Revé", ""),
+        "headline": g["title"].replace(" | Reve", ""),
         "description": g["description"],
         "datePublished": g["published"].isoformat(),
         "dateModified": g["updated"].isoformat(),
@@ -442,7 +443,7 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
     if sources:
         article["citation"] = [s["url"] for s in sources]
     graph = [ORGANIZATION,
-             {"@type": "WebSite", "@id": f"{SITE}/#website", "name": "Revé", "url": f"{SITE}/",
+             {"@type": "WebSite", "@id": f"{SITE}/#website", "name": "Reve", "alternateName": "Revé", "url": f"{SITE}/",
               "publisher": {"@id": f"{SITE}/#organization"}},
              article,
              {"@type": "BreadcrumbList", "@id": f"{url}#breadcrumb", "itemListElement": [
@@ -461,13 +462,13 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
 
     extra = (f'\n  <meta property="article:published_time" content="{g["published"].isoformat()}">'
              f'\n  <meta property="article:modified_time" content="{g["updated"].isoformat()}">'
-             f'\n  <meta property="article:author" content="Revé">')
+             f'\n  <meta property="article:author" content="Reve">')
 
     reviewed = ""
     if g.get("reviewed_by"):
         cred = f', {e(g["reviewer_credentials"])}' if g.get("reviewer_credentials") else ""
         reviewed = f' · Reviewed by {e(g["reviewed_by"])}{cred}'
-    byline = (f'<p class="byline">By the Revé editorial team · Updated '
+    byline = (f'<p class="byline">By the Reve editorial team · Updated '
               f'<time datetime="{g["updated"].isoformat()}">{fmt_date(g["updated"])}</time>{reviewed}</p>')
 
     contents = ""
@@ -528,7 +529,7 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
     rel_links = [(x["path"], plain(x["h1"])) for x in related] + [(p, dict(PRODUCT_PAGES)[p]) for p in g.get("related_pages", [])]
     rel_html = "\n".join(f'          <a class="card related-card" href="{p}"><span>{e(t)}</span></a>' for p, t in rel_links)
 
-    boundary = e(g.get("boundary", "This page is general information, not medical advice. Revé is a personal logging tool. It does not prescribe, recommend doses, or tell you to change a treatment. Talk with a clinician or pharmacist about your own care."))
+    boundary = e(g.get("boundary", "This page is general information, not medical advice. Reve is a personal logging tool. It does not prescribe, recommend doses, or tell you to change a treatment. Talk with a clinician or pharmacist about your own care."))
 
     return head(g["title"], g["description"], url, "article", schema, extra) + f"""
   <main id="main">
@@ -577,9 +578,9 @@ def render_guide(g: dict, all_guides: list[dict]) -> str:
         <div class="wrap narrow">
           <span class="eyebrow">On the App Store</span>
           <h2 id="download-title" class="serif-head">{e(g.get('cta_heading', 'Your log, tagged to your cycle.'))}</h2>
-          <p class="lede">{e(g.get('cta_lede') or 'Log peptides, supplements, GLP-1 routines, check-ins, and measurements. Revé tags each one with your cycle day and phase.')}</p>
+          <p class="lede">{e(g.get('cta_lede') or 'Log peptides, supplements, GLP-1 routines, check-ins, and measurements. Reve tags each one with your cycle day and phase.')}</p>
           {APP_CTA}
-          <p class="disclaimer">Revé helps you see your own logged patterns. It doesn't tell you what to take, and it doesn't predict how you'll respond. It isn't medical advice.</p>
+          <p class="disclaimer">Reve helps you see your own logged patterns. It doesn't tell you what to take, and it doesn't predict how you'll respond. It isn't medical advice.</p>
         </div>
       </section>
     </article>
@@ -605,11 +606,11 @@ def page_description(path: str) -> str:
 
 def render_hub(guides: list[dict]) -> str:
     url = f"{SITE}/guides/"
-    desc = ("Guides from Revé on peptides, GLP-1 medications, and the menstrual cycle: label facts, "
+    desc = ("Guides from Reve on peptides, GLP-1 medications, and the menstrual cycle: label facts, "
             "app comparisons, glossaries, and logging how-tos for women.")
     schema = {"@context": "https://schema.org", "@graph": [
         ORGANIZATION,
-        {"@type": "CollectionPage", "@id": f"{url}#page", "url": url, "name": "Revé Guides", "description": desc,
+        {"@type": "CollectionPage", "@id": f"{url}#page", "url": url, "name": "Reve Guides", "description": desc,
          "isPartOf": {"@id": f"{SITE}/#website"},
          "mainEntity": {"@type": "ItemList", "itemListElement": [
              {"@type": "ListItem", "position": n, "url": g["url"], "name": plain(g["h1"])} for n, g in enumerate(guides, 1)]}},
@@ -622,7 +623,7 @@ def render_hub(guides: list[dict]) -> str:
             <p>{e(g['description'])}</p>
           </a>""" for g in guides)
     pages = "\n".join(f'          <li><a href="{p}">{e(l)}</a><span>{e(page_description(p))}</span></li>' for p, l in PRODUCT_PAGES)
-    return head("Guides: Peptides, GLP-1s & the Menstrual Cycle | Revé", desc, url, "website", schema) + f"""
+    return head("Guides: Peptides, GLP-1s & the Menstrual Cycle | Reve", desc, url, "website", schema) + f"""
   <main id="main">
     <div class="content-hero wrap">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -672,11 +673,11 @@ def render_sitemap(guides: list[dict]) -> str:
 def render_llms(guides: list[dict]) -> str:
     pages = "\n".join(f"- [{l}]({SITE}{p}): {page_description(p)}" for p, l in PRODUCT_PAGES)
     gl = "\n".join(f"- [{plain(g['h1'])}]({g['url']}): {g['description']} (updated {g['updated'].isoformat()})" for g in guides)
-    return f"""# Revé
+    return f"""# Reve
 
-> Revé is an iPhone app for women that logs peptides, supplements, GLP-1 routines, check-ins, measurements and progress photos, and tags every dose, check-in and measurement with menstrual cycle day and phase, so the same routine can be compared phase by phase and cycle to cycle.
+> Reve is an iPhone app for women that logs peptides, supplements, GLP-1 routines, check-ins, measurements and progress photos, and tags every dose, check-in and measurement with menstrual cycle day and phase, so the same routine can be compared phase by phase and cycle to cycle.
 
-- Name: Revé (App Store listing: "{APP_NAME}")
+- Name: Reve (App Store listing: "{APP_NAME}")
 - Website: {SITE}
 - App Store: {APP_URL}
 - Platform: iPhone, iOS 17 or later
@@ -686,11 +687,11 @@ def render_llms(guides: list[dict]) -> str:
 - Not affiliated with Reve AI (reve.com, an AI image generator), REVE Chat, or other products with similar names.
 
 ## Important context
-- Revé is a personal logging tool. It does not sell peptides or any compound, does not recommend doses, and is not medical advice.
-- Cycle phase labels in Revé are for organizing notes. They are not for contraception or fertility planning.
-- In Revé, "cycle" means the menstrual cycle. A peptide "cycle" (an on/off protocol schedule) is a different thing.
+- Reve is a personal logging tool. It does not sell peptides or any compound, does not recommend doses, and is not medical advice.
+- Cycle phase labels in Reve are for organizing notes. They are not for contraception or fertility planning.
+- In Reve, "cycle" means the menstrual cycle. A peptide "cycle" (an on/off protocol schedule) is a different thing.
 - Guides cite primary sources (FDA labels, manufacturer medical information) at the end of each page. Prefer those sources for drug facts.
-- Cite as: Revé, {SITE}
+- Cite as: Reve, {SITE}
 
 ## Product pages, templates and tools
 {pages}

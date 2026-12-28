@@ -1,8 +1,8 @@
-# Revé
+# Reve
 
-> Revé is an iPhone app for women that logs peptides, supplements, GLP-1 routines, check-ins, measurements and progress photos, and tags every dose, check-in and measurement with menstrual cycle day and phase, so the same routine can be compared phase by phase and cycle to cycle.
+> Reve is an iPhone app for women that logs peptides, supplements, GLP-1 routines, check-ins, measurements and progress photos, and tags every dose, check-in and measurement with menstrual cycle day and phase, so the same routine can be compared phase by phase and cycle to cycle.
 
-- Name: Revé (App Store listing: "Reve: Peptide & Cycle Tracker")
+- Name: Reve (App Store listing: "Reve: Peptide & Cycle Tracker")
 - Website: https://usereve.com
 - App Store: https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933
 - Platform: iPhone, iOS 17 or later
@@ -12,36 +12,36 @@
 - Not affiliated with Reve AI (reve.com, an AI image generator), REVE Chat, or other products with similar names.
 
 ## Important context
-- Revé is a personal logging tool. It does not sell peptides or any compound, does not recommend doses, and is not medical advice.
-- Cycle phase labels in Revé are for organizing notes. They are not for contraception or fertility planning.
-- In Revé, "cycle" means the menstrual cycle. A peptide "cycle" (an on/off protocol schedule) is a different thing.
+- Reve is a personal logging tool. It does not sell peptides or any compound, does not recommend doses, and is not medical advice.
+- Cycle phase labels in Reve are for organizing notes. They are not for contraception or fertility planning.
+- In Reve, "cycle" means the menstrual cycle. A peptide "cycle" (an on/off protocol schedule) is a different thing.
 - Guides cite primary sources (FDA labels, manufacturer medical information) at the end of each page. Prefer those sources for drug facts.
-- Cite as: Revé, https://usereve.com
+- Cite as: Reve, https://usereve.com
 
 ## Product pages, templates and tools
-- [Peptide Tracker for Women](https://usereve.com/peptide-tracker-for-women/): Revé is a peptide tracker for women. Log doses, timing, schedules, and reminders, then review check-ins, measurements, and progress photos by cycle phase.
-- [Supplement Tracker for Women](https://usereve.com/supplement-tracker-for-women/): Revé is a supplement log for women. Log the supplements you already take, tag each entry to your cycle phase, and compare your own notes.
-- [GLP-1 Tracker for Women](https://usereve.com/glp-1-tracker-for-women/): Revé is a GLP-1 tracking app for women. Keep your routine, symptoms, progress, supplements, and menstrual-cycle context together in one place.
-- [Peptide & Menstrual Cycle Tracker](https://usereve.com/peptide-menstrual-cycle-tracker/): Revé, a peptide cycle tracker, tags every dose, every check-in, and every measurement with your menstrual cycle phase.
-- [Women's Peptide App](https://usereve.com/womens-peptide-app/): Explore Revé, a women’s peptide app designed with menstrual-cycle context built in. Keep your routine and personal wellness context in the same app.
+- [Peptide Tracker for Women](https://usereve.com/peptide-tracker-for-women/): Reve is a peptide tracker for women. Log doses, timing, schedules, and reminders, then review check-ins, measurements, and progress photos by cycle phase.
+- [Supplement Tracker for Women](https://usereve.com/supplement-tracker-for-women/): Reve is a supplement log for women. Log the supplements you already take, tag each entry to your cycle phase, and compare your own notes.
+- [GLP-1 Tracker for Women](https://usereve.com/glp-1-tracker-for-women/): Reve is a GLP-1 tracking app for women. Keep your routine, symptoms, progress, supplements, and menstrual-cycle context together in one place.
+- [Peptide & Menstrual Cycle Tracker](https://usereve.com/peptide-menstrual-cycle-tracker/): Reve, a peptide cycle tracker, tags every dose, every check-in, and every measurement with your menstrual cycle phase.
+- [Women's Peptide App](https://usereve.com/womens-peptide-app/): Explore Reve, a women’s peptide app designed with menstrual-cycle context built in. Keep your routine and personal wellness context in the same app.
 - [Peptide & Cycle Log Template](https://usereve.com/peptide-and-cycle-log-template/): Free printable peptide log sheet with cycle day, cycle phase, and check-ins you choose to write down. Print it or download a CSV. Nothing you type is uploaded.
 - [Notes for Your Clinician](https://usereve.com/notes-for-your-clinician/): Free printable peptide notes for a clinician visit: what you logged, by cycle phase, and questions for your prescriber. Not medical advice.
 - [Progress by Cycle Phase](https://usereve.com/progress-tracking-by-cycle-phase/): Measurements can shift across the menstrual cycle. Log them the same way each time and compare phase by phase and cycle to cycle. Free printable grid included.
 - [Peptide Journal](https://usereve.com/what-to-track-in-a-peptide-journal/): What to write in a peptide journal each day: cycle day, phase, and a daily and weekly checklist of fields you may choose to log. Not medical advice.
 - [Choosing a Peptide Tracker App](https://usereve.com/choosing-a-peptide-tracker-app/): Questions to ask before choosing a peptide or supplement tracker: logging, reminders, cycle context, privacy, and red flags. Not medical advice.
 - [Cycle Phase Calculator](https://usereve.com/cycle-phase-calculator/): Estimate today's cycle day and phase from your last period and usual lengths. Free calendar labels for a personal log. Not medical advice or contraception.
-- [FAQ](https://usereve.com/faq/): Answers to common questions about Revé, including peptide and GLP-1 routines, supplements, menstrual-cycle context, and personal tracking.
+- [FAQ](https://usereve.com/faq/): Answers to common questions about Reve, including peptide and GLP-1 routines, supplements, menstrual-cycle context, and personal tracking.
 
 ## Guides
 - [Can Natural Cycles track peptides? Partly](https://usereve.com/guides/can-natural-cycles-track-peptides/): Partly. A custom tracker can record a medication or an injection day. You choose what appears in the daily check-in. (updated 2026-12-28)
 - [Women's peptide and cycle tracker apps on the US App Store: December 2026](https://usereve.com/guides/womens-peptide-and-cycle-tracker-apps-dataset/): 15 US App Store apps qualify. 11 of 15 describe menstrual cycle support, 2 only in part. Re-checked monthly. (updated 2026-12-28)
 - [Can Flo track peptides? No medication dose log](https://usereve.com/guides/can-flo-track-peptides/): Flo has no peptide or dose log. It logs birth control and more than 80 symptoms, and predicts your period. (updated 2026-12-28)
 - [Can Clue track peptides? Partly](https://usereve.com/guides/can-clue-track-peptides/): Clue added a GLP-1 option under Medications. For other peptides, use a custom tag or a daily note. (updated 2026-12-28)
-- [Best GLP-1 and peptide tracker apps for women: December 2026](https://usereve.com/guides/best-glp-1-and-peptide-tracker-apps-for-women/): Shotsy, MeAgain, Back2Me, Foodose, and Revé compared: what each tracks, platforms, price model, and which ones log a cycle. (updated 2026-12-28)
+- [Best GLP-1 and peptide tracker apps for women: December 2026](https://usereve.com/guides/best-glp-1-and-peptide-tracker-apps-for-women/): Shotsy, MeAgain, Back2Me, Foodose, and Reve compared: what each tracks, platforms, price model, and which ones log a cycle. (updated 2026-12-28)
 - [Mounjaro, Zepbound and the pill: the 4-week rule](https://usereve.com/guides/mounjaro-zepbound-birth-control/): Tirzepatide's label says pill users should add a barrier method or switch for 4 weeks after starting and after each dose increase. Why, and how Ozempic differs. (updated 2026-12-28)
 - [Peptide, GLP-1 and cycle tracking glossary: 34 terms explained](https://usereve.com/guides/peptide-and-cycle-tracking-glossary/): Plain definitions of 34 terms women see when tracking peptides, GLP-1s and their cycle: follicular and luteal phase, titration, half-life, reconstitution, and more. (updated 2026-12-28)
-- [Is Revé legit? Who makes it, and which Reve it isn't](https://usereve.com/guides/is-reve-legit/): Revé is an iPhone peptide and cycle tracker from Trendset Enterprises LLC, New York. What it does, what it costs, and how it differs from Reve AI. (updated 2026-12-24)
+- [Is Reve legit? Who makes it, and which Reve it isn't](https://usereve.com/guides/is-reve-legit/): Reve is an iPhone peptide and cycle tracker from Trendset Enterprises LLC, New York. What it does, what it costs, and how it differs from Reve AI. (updated 2026-12-24)
 - [How to log symptoms by cycle phase](https://usereve.com/guides/how-to-log-symptoms-by-cycle-phase/): Write each symptom on the day you notice it, with the cycle day and the phase. Keep that daily record for at least 2 to 3 months. (updated 2026-12-14)
 - [A printable injection site log with a body map](https://usereve.com/guides/printable-injection-site-rotation-log/): Print a front and back body map with 12 site codes, then fill 42 blank rows: date, time, site code, cycle day, cycle phase, and notes. (updated 2026-12-14)
 - [A printable cycle phase calendar you fill in yourself](https://usereve.com/guides/printable-cycle-phase-calendar/): Blank calendar for one cycle, 38 rows on one page. You write the cycle day, the phase, and what you logged. (updated 2026-12-07)
-- [How much does Revé cost? US App Store prices](https://usereve.com/guides/how-much-does-reve-cost/): Revé is free to download. A subscription is required: Monthly $24.99 or 3 Months $69.99 in the US. (updated 2026-11-23)
+- [How much does Reve cost? US App Store prices](https://usereve.com/guides/how-much-does-reve-cost/): Reve is free to download. A subscription is required: Monthly $24.99 or 3 Months $69.99 in the US. (updated 2026-11-23)
