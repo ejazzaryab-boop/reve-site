@@ -9,24 +9,24 @@
 </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Injection Site Rotation Log | Revé</title>
+  <title>Injection Site Rotation Log | Reve</title>
   <meta name="description" content="Print a front and back body map with 12 site codes, then fill 42 blank rows: date, time, site code, cycle day, cycle phase, and notes.">
   <link rel="canonical" href="https://usereve.com/guides/printable-injection-site-rotation-log/">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta property="og:title" content="Injection Site Rotation Log | Revé">
+  <meta property="og:title" content="Injection Site Rotation Log | Reve">
   <meta property="og:description" content="Print a front and back body map with 12 site codes, then fill 42 blank rows: date, time, site code, cycle day, cycle phase, and notes.">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Revé">
+  <meta property="og:site_name" content="Reve">
   <meta property="og:url" content="https://usereve.com/guides/printable-injection-site-rotation-log/">
   <meta property="og:image" content="https://usereve.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Revé wordmark on a cream background">
+  <meta property="og:image:alt" content="Reve wordmark on a cream background">
   <meta property="article:published_time" content="2026-11-29">
   <meta property="article:modified_time" content="2026-12-14">
-  <meta property="article:author" content="Revé">
+  <meta property="article:author" content="Reve">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Injection Site Rotation Log | Revé">
+  <meta name="twitter:title" content="Injection Site Rotation Log | Reve">
   <meta name="twitter:description" content="Print a front and back body map with 12 site codes, then fill 42 blank rows: date, time, site code, cycle day, cycle phase, and notes.">
   <meta name="twitter:image" content="https://usereve.com/assets/og-image.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -37,8 +37,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/content.css?v=footer-groups-2">
-  <link rel="stylesheet" href="/assets/guide.css?v=guides-1">
+  <link rel="stylesheet" href="/assets/site.css?v=cycle-1">
+  <link rel="stylesheet" href="/assets/content.css?v=cycle-1">
+  <link rel="stylesheet" href="/assets/guide.css?v=cycle-1">
+  <script defer src="/assets/site.js"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,7 +48,8 @@
     {
       "@type": "Organization",
       "@id": "https://usereve.com/#organization",
-      "name": "Revé",
+      "name": "Reve",
+      "alternateName": "Revé",
       "legalName": "Trendset Enterprises LLC",
       "url": "https://usereve.com/",
       "logo": "https://usereve.com/assets/reve-wordmark.png",
@@ -64,7 +67,8 @@
     {
       "@type": "WebSite",
       "@id": "https://usereve.com/#website",
-      "name": "Revé",
+      "name": "Reve",
+      "alternateName": "Revé",
       "url": "https://usereve.com/",
       "publisher": {
         "@id": "https://usereve.com/#organization"
@@ -170,10 +174,10 @@
         },
         {
           "@type": "Question",
-          "name": "Does the Revé app include this body map?",
+          "name": "Does the Reve app include this body map?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Revé logs the dose, time and schedule with the cycle phase on each entry. Use this sheet alongside it to track sites."
+            "text": "No. Reve logs the dose, time and schedule with the cycle phase on each entry. Use this sheet alongside it to track sites."
           }
         },
         {
@@ -193,14 +197,16 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header>
-    <div class="wrap nav">
-      <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="87" height="26"></a>
-      <nav class="nav-links" aria-label="Main navigation">
+    <div class="nav">
+      <a href="/" aria-label="Reve home"><img src="/assets/reve-wordmark.png" alt="Reve" class="wordmark-img" width="87" height="26"></a>
+      <button type="button" class="nav-toggle" aria-controls="navigation" aria-label="Menu" aria-expanded="false" hidden></button>
+      <nav class="nav-links" id="navigation" aria-label="Main navigation">
+        <a href="/#how">How it works</a>
+        <a href="/#features">Features</a>
         <a href="/guides/">Guides</a>
         <a href="/faq/">FAQ</a>
-        <a href="/#company">Company</a>
-        <a href="mailto:zareef@usereve.com">Contact</a>
       </nav>
+      <a class="nav-store" href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933">App Store</a>
     </div>
   </header>
 
@@ -213,7 +219,7 @@
         <span class="eyebrow"><span class="dot" aria-hidden="true"></span> Printable logs</span>
         <h1 id="page-title">A printable <em>injection site log</em> with a body map</h1>
         <p class="lede">Checked Dec 14, 2026. Print the map, write a site code on a blank row, and keep the paper for yourself and your clinician.</p>
-        <p class="byline">By the Revé editorial team · Updated <time datetime="2026-12-14">Dec 14, 2026</time></p>
+        <p class="byline">By the Reve editorial team · Updated <time datetime="2026-12-14">Dec 14, 2026</time></p>
       </div>
 
       <div class="wrap">
@@ -292,7 +298,7 @@
 <aside class="callout"><p>Change your injection site from one injection to the next, at least 1 in apart. This will keep your skin healthy and help your body absorb the medicine well.</p></aside>
 <p>That passage is quoted from MedlinePlus. Follow your clinician's instructions. This sheet records the code you write.</p>
 <div class="site-sheet">
-<p class="sheet-kicker">Revé. Personal record.</p>
+<p class="sheet-kicker">Reve. Personal record.</p>
 <h2 class="sheet-title">Front and back site map</h2>
 <p class="sheet-lead">Left and right mean your own left and right. On the front drawing, your left is on the right side of the page, as if you're facing someone. On the back drawing, your left is on the left side of the page, as if you're standing behind them. The dot on the front is the navel. It is not a code. U1 and U2 are the same codes on both drawings.</p>
 <div class="site-maps">
@@ -382,7 +388,7 @@
 <h2 id="the-blank-log">The blank log</h2>
 <p>42 blank rows are on the sheet. If you use one row a day, that is 6 weeks. If you write on fewer days, the same sheet lasts longer. Print another copy when you want more lines. Leave a row blank when you have nothing to write.</p>
 <div class="log-sheet">
-<p class="sheet-kicker">Revé. Personal record. usereve.com/guides/printable-injection-site-rotation-log/</p>
+<p class="sheet-kicker">Reve. Personal record. usereve.com/guides/printable-injection-site-rotation-log/</p>
 <h2 class="sheet-title">Injection site log</h2>
 <p class="sheet-note">Cycle phase: menstrual, follicular, ovulatory, or luteal. Notes: mood, energy, sleep, appetite, or anything else you choose to write. Follow your clinician's instructions.</p>
 <div class="log-scroll">
@@ -446,7 +452,7 @@
 </div>
 </div>
 <h2 id="on-your-phone">On your phone</h2>
-<p><a href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933" rel="noopener">Revé's US App Store listing</a> says each check-in and each measurement is tagged with your cycle phase. You can record mood, energy, sleep, appetite, and changes you notice, and you can compare logs phase by phase and cycle to cycle. This page is the paper record.</p>
+<p><a href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933" rel="noopener">Reve's US App Store listing</a> says each check-in and each measurement is tagged with your cycle phase. You can record mood, energy, sleep, appetite, and changes you notice, and you can compare logs phase by phase and cycle to cycle. This page is the paper record.</p>
 <p>For other notes on paper, use the <a href="/peptide-and-cycle-log-template/">cycle log template</a>. Lines you may want at a visit are on <a href="/notes-for-your-clinician/">notes for your clinician</a>. How a log sits next to the menstrual cycle is on the <a href="/peptide-menstrual-cycle-tracker/">menstrual cycle tracker</a> page.</p>
       </div>
 
@@ -473,8 +479,8 @@
             <p>Use the <a href="/cycle-phase-calculator/">cycle phase calculator</a> to estimate the phase for a date, or the phase your own tracking shows.</p>
           </div>
           <div class="card feature-card">
-            <h3>Does the Revé app include this body map?</h3>
-            <p>No. Revé logs the dose, time and schedule with the cycle phase on each entry. Use this sheet alongside it to track sites.</p>
+            <h3>Does the Reve app include this body map?</h3>
+            <p>No. Reve logs the dose, time and schedule with the cycle phase on each entry. Use this sheet alongside it to track sites.</p>
           </div>
           <div class="card feature-card">
             <h3>What paper size should I choose?</h3>
@@ -501,7 +507,7 @@
         <div class="related-grid">
           <a class="card related-card" href="/guides/can-clue-track-peptides/"><span>Can Clue track peptides? Partly</span></a>
           <a class="card related-card" href="/guides/peptide-and-cycle-tracking-glossary/"><span>Peptide, GLP-1 and cycle tracking glossary: 34 terms explained</span></a>
-          <a class="card related-card" href="/guides/is-reve-legit/"><span>Is Revé legit? Who makes it, and which Reve it isn&#x27;t</span></a>
+          <a class="card related-card" href="/guides/is-reve-legit/"><span>Is Reve legit? Who makes it, and which Reve it isn&#x27;t</span></a>
           <a class="card related-card" href="/peptide-and-cycle-log-template/"><span>Peptide &amp; Cycle Log Template</span></a>
           <a class="card related-card" href="/cycle-phase-calculator/"><span>Cycle Phase Calculator</span></a>
           <a class="card related-card" href="/what-to-track-in-a-peptide-journal/"><span>Peptide Journal</span></a>
@@ -520,12 +526,12 @@
         <div class="wrap narrow">
           <span class="eyebrow">On the App Store</span>
           <h2 id="download-title" class="serif-head">Your log, tagged to your cycle.</h2>
-          <p class="lede">Log peptides, supplements, GLP-1 routines, check-ins, and measurements. Revé tags each one with your cycle day and phase.</p>
+          <p class="lede">Log peptides, supplements, GLP-1 routines, check-ins, and measurements. Reve tags each one with your cycle day and phase.</p>
           <div class="app-store-cta">
-            <a href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"><img src="/assets/app-store-badge.svg" alt="Download Reve: Peptide &amp; Cycle Tracker on the App Store" width="120" height="40"></a>
+            <a href="https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"><img src="/assets/app-store-badge.svg" alt="Download Reve: Peptide &amp; Cycle Tracker on the App Store" width="120" height="40" loading="lazy"></a>
             <span class="search-note">Search Reve: Peptide &amp; Cycle Tracker on the App Store.</span>
           </div>
-          <p class="disclaimer">Revé helps you see your own logged patterns. It doesn't tell you what to take, and it doesn't predict how you'll respond. It isn't medical advice.</p>
+          <p class="disclaimer">Reve helps you see your own logged patterns. It doesn't tell you what to take, and it doesn't predict how you'll respond. It isn't medical advice.</p>
         </div>
       </section>
     </article>
@@ -534,35 +540,55 @@
   <footer>
     <div class="wrap footer-layout">
       <div class="footer-brand">
-        <a href="/" aria-label="Revé home"><img src="/assets/reve-wordmark.png" alt="Revé" class="wordmark-img" width="74" height="22"></a>
+        <a href="/" aria-label="Reve home"><img src="/assets/reve-wordmark.png" alt="Reve" class="wordmark-img" width="87" height="26" loading="lazy"></a>
         <p class="foot-legal">© 2026 Trendset Enterprises LLC · New York, USA</p>
       </div>
       <nav class="footer-groups" aria-label="Footer navigation">
         <div class="footer-group" role="group" aria-labelledby="footer-explore">
           <span id="footer-explore" class="eyebrow">Explore</span>
-          <a href="/guides/">Guides</a>
           <a href="/peptide-tracker-for-women/">Peptide Tracker for Women</a>
           <a href="/supplement-tracker-for-women/">Supplement Tracker for Women</a>
           <a href="/glp-1-tracker-for-women/">GLP-1 Tracker for Women</a>
           <a href="/peptide-menstrual-cycle-tracker/">Peptide &amp; Menstrual Cycle Tracker</a>
           <a href="/womens-peptide-app/">Women&#x27;s Peptide App</a>
+          <a href="/guides/">Guides</a>
+          <a href="/faq/">FAQ</a>
+        </div>
+        <div class="footer-group" role="group" aria-labelledby="footer-tools">
+          <span id="footer-tools" class="eyebrow">Tools &amp; resources</span>
           <a href="/peptide-and-cycle-log-template/">Peptide &amp; Cycle Log Template</a>
           <a href="/notes-for-your-clinician/">Notes for Your Clinician</a>
           <a href="/progress-tracking-by-cycle-phase/">Progress by Cycle Phase</a>
           <a href="/what-to-track-in-a-peptide-journal/">Peptide Journal</a>
           <a href="/choosing-a-peptide-tracker-app/">Choosing a Peptide Tracker App</a>
           <a href="/cycle-phase-calculator/">Cycle Phase Calculator</a>
-          <a href="/faq/">FAQ</a>
         </div>
+        <div class="footer-group" role="group" aria-labelledby="footer-guides">
+          <span id="footer-guides" class="eyebrow">Guides</span>
+          <a href="/guides/best-glp-1-and-peptide-tracker-apps-for-women/">Best tracker apps for women</a>
+          <a href="/guides/can-clue-track-peptides/">Can Clue track peptides?</a>
+          <a href="/guides/can-flo-track-peptides/">Can Flo track peptides?</a>
+          <a href="/guides/can-natural-cycles-track-peptides/">Can Natural Cycles track peptides?</a>
+          <a href="/guides/how-much-does-reve-cost/">Reve cost</a>
+          <a href="/guides/how-to-log-symptoms-by-cycle-phase/">Log symptoms by phase</a>
+          <a href="/guides/is-reve-legit/">Is Reve legit?</a>
+          <a href="/guides/mounjaro-zepbound-birth-control/">Tirzepatide &amp; birth control</a>
+          <a href="/guides/peptide-and-cycle-tracking-glossary/">Glossary</a>
+          <a href="/guides/printable-cycle-phase-calendar/">Cycle phase calendar</a>
+          <a href="/guides/printable-injection-site-rotation-log/" aria-current="page">Injection site log</a>
+          <a href="/guides/womens-peptide-and-cycle-tracker-apps-dataset/">December 2026 dataset</a>
+        </div>
+        <div id="company">
         <div class="footer-group" role="group" aria-labelledby="footer-company">
           <span id="footer-company" class="eyebrow">Company</span>
-          <a href="/guides/is-reve-legit/">About Revé</a>
+          <a href="/guides/is-reve-legit/">About Reve</a>
           <a href="mailto:zareef@usereve.com">Contact</a>
         </div>
         <div class="footer-group" role="group" aria-labelledby="footer-legal">
           <span id="footer-legal" class="eyebrow">Legal</span>
           <a href="https://legal.usereve.com/privacy">Privacy Policy</a>
           <a href="https://legal.usereve.com/terms">Terms of Service</a>
+        </div>
         </div>
       </nav>
     </div>

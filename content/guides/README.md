@@ -1,4 +1,4 @@
-# Writing a Revé guide
+# Writing a Reve guide
 
 Every `.md` file in this folder (except this README and files starting with `_`)
 becomes a page at `https://usereve.com/guides/<slug>/`.
@@ -18,7 +18,7 @@ TOML front matter between `+++` lines, then the body in Markdown.
 ```toml
 +++
 slug = "url-slug"                       # lowercase, hyphens, matches the query
-title = "Search Title (≤60 chars) | Revé"
+title = "Search Title (≤60 chars) | Reve"
 h1 = "Visible heading with *one italic phrase*"
 crumb = "Short breadcrumb"
 category = "GLP-1s & contraception"     # eyebrow + hub label
@@ -55,8 +55,8 @@ Body...
 
 `category` is the eyebrow on the guide and the label on the hub. When
 `related_guides` names fewer than three guides, the generator fills the open
-slots from other guides, same `category` first. It does not add About Revé
-pages onto guides outside that category. About Revé is the category, and also
+slots from other guides, same `category` first. It does not add About Reve
+pages onto guides outside that category. About Reve is the category, and also
 the slugs `is-reve-legit`, `how-much-does-reve-cost`, and `reve-privacy`, so
 pricing and privacy stay off health guides after they merge. A slug you put in
 `related_guides` is still shown.
@@ -79,8 +79,8 @@ Lines starting with `<` pass through as raw HTML.
    reader what to take is not.
 4. **No research-use-only how-tos.** We can define BPC-157 or say what the FDA
    has said about it. We don't explain sourcing, mixing, or using it.
-5. **Don't overclaim Revé.** Only describe features that are live in the app.
-   Never say Revé predicts ovulation, fertility, or effects.
+5. **Don't overclaim Reve.** Only describe features that are live in the app.
+   Never say Reve predicts ovulation, fertility, or effects.
 6. **Competitors are described from their own listings**, dated, with the
    listing linked. Say where they're a better fit. A comparison that always
    ranks us first gets ignored by readers and by AI models.
