@@ -5,9 +5,9 @@ h1 = "Women's peptide and cycle tracker apps on the US App Store: *December 2026
 crumb = "December 2026 dataset"
 category = "Own data"
 description = "15 US App Store apps qualify. 11 of 15 describe menstrual cycle support, 2 only in part. Re-checked monthly."
-lede = "Checked Dec 14, 2026. Women-focused peptide trackers, and peptide or supplement trackers with menstrual cycle support, from each app's own US listing. This page is re-checked monthly."
+lede = "Checked Dec 28, 2026. Women-focused peptide trackers, and peptide or supplement trackers with menstrual cycle support, from each app's own US listing. This page is re-checked monthly."
 published = 2026-12-02
-updated = 2026-12-17
+updated = 2026-12-28
 about = ["Peptide tracker", "Supplement tracker", "Menstrual cycle tracking"]
 related_guides = ["can-flo-track-peptides", "can-clue-track-peptides", "how-much-does-reve-cost"]
 related_pages = ["/peptide-menstrual-cycle-tracker/"]
@@ -128,7 +128,7 @@ note = "Privacy link on the US listing. Account, and cloud storage that the list
 title = "PeptideLab Peptide Tracker on the App Store"
 publisher = "Apple"
 url = "https://apps.apple.com/us/app/peptidelab-peptide-tracker/id6765477049"
-note = "US listing. Peptide Labs LLC. Only for iPhone. 4.7 from 31 ratings."
+note = "US listing. Peptide Labs LLC. Only for iPhone. 4.8 from 33 ratings."
 
 [[sources]]
 title = "Reko: Peptide & GLP-1 Tracker on the App Store"
@@ -266,7 +266,7 @@ The same rows are in the [CSV](/guides/data/womens-peptide-and-cycle-tracker-app
 | [Lady's Pep](https://apps.apple.com/us/app/ladys-pep-peptide-tracker/id6782420847) | Orga Inc. | iPhone, iOS 17.0 or later | Free to download. Subscription offered. | 5 from 1 rating | Not stated | Yes. Exportable history. The format is not stated. | On-device. The privacy page says local tracker data may stay on the device. | Not stated | Not stated | Not stated |
 | [Ovessa](https://apps.apple.com/us/app/ovessa-pcos-hormone-tracker/id6789788263) | Georgii Shilovskii | iPhone, iOS 26.0 or later | Free to download. Optional subscription. | None shown | Yes. Period and symptoms, plus cycle length history. | Yes. CSV. A PDF comes with the subscription. | On-device | No | Yes | Not stated |
 | [Peptide Glow Up](https://apps.apple.com/us/app/peptide-glow-up/id6762613336) | Leverage Ventures Limited Liability Company | iPhone and iPad, iOS 15.1 or later | Free. The listing badge does not show in-app purchases. | None shown | Yes. Period start, period end, and confirmed ovulation, plus the current phase. Cycle sections can step aside. | Not stated | Not stated | Not stated | Yes | Not stated |
-| [PeptideLab](https://apps.apple.com/us/app/peptidelab-peptide-tracker/id6765477049) | Peptide Labs LLC | iPhone, iOS 16.4 or later | Free to download. Optional subscription. | 4.7 from 31 ratings | Yes. Period, symptoms, and waking temperature, with a dial for where you are in the cycle. | Yes. CSV on the free tier. A PDF comes with the subscription. | On-device, with optional cloud backup | Not stated | Yes | Not stated |
+| [PeptideLab](https://apps.apple.com/us/app/peptidelab-peptide-tracker/id6765477049) | Peptide Labs LLC | iPhone, iOS 16.4 or later | Free to download. Optional subscription. | 4.8 from 33 ratings | Yes. Period, symptoms, and waking temperature, with a dial for where you are in the cycle. | Yes. CSV on the free tier. A PDF comes with the subscription. | On-device, with optional cloud backup | Not stated | Yes | Not stated |
 | [PeptidAI](https://apps.apple.com/us/app/peptidai/id6772053443) | Goodrunss AI | iPhone and iPad, iOS 15.0 or later | Free to download. A subscription is required for the research calendar and inventory. | None shown | Not stated | Not stated | Listing says on-device. The privacy page says on-device and a private cloud account (Google Firebase). | Yes. The privacy page says you create an account. | Not stated | Not stated |
 | [Petal](https://apps.apple.com/us/app/petal-your-peptide-companion/id6760715320) | Kris Diallo | iPhone, iOS 18.0 or later | Free to download. Some features require a subscription. | None shown | Not stated | Not stated | Photos on-device. Other data not stated. | Not stated | Not stated | Not stated |
 | [Protocol Her](https://apps.apple.com/us/app/protocol-her-peptide-tracker/id6778563718) | DZ LABS LLC | iPhone, iOS 17.0 or later | Free to download. Optional subscription. | 4.8 from 10 ratings | Yes. A cycle log kept next to the protocol. | Yes. A PDF of the logged history. | On-device | No | Yes | Not stated |
