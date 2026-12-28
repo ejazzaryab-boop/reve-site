@@ -36,7 +36,7 @@ jobs:
                 }
                 await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
                 await page.waitForTimeout(650);
-                const capture = (file,fullPage=true)=>page.screenshot({path:'review/'+file+'.jpg',type:'jpeg',quality:88,fullPage});
+                const capture = (file,fullPage=true)=>page.screenshot({path:'review/'+file+'.jpg',type:'jpeg',quality:84,fullPage});
                 await capture(name+'-'+layout);
                 if(name==='home' && layout==='desktop'){
                   for (const id of ['journal','phase','ratings','signals','logged']){
@@ -66,3 +66,10 @@ jobs:
           name: reve-screenshots
           path: review/*.jpg
           retention-days: 14
+      - name: Return public page captures to the review client
+        run: |
+          for image in review/{home-desktop,home-mobile,guide-desktop,guide-mobile,ratings}.jpg; do
+            echo "PREVIEW-$image"
+            base64 -w 4096 "$image"
+            echo "END-$image"
+          done
