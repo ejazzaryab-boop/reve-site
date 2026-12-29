@@ -32,7 +32,7 @@ SITE = "https://usereve.com"
 APP_URL = "https://apps.apple.com/us/app/reve-peptide-cycle-tracker/id6810085933"
 APP_NAME = "Reve: Peptide & Cycle Tracker"
 OG_IMAGE = f"{SITE}/assets/og-image.png"
-CSS_VERSION = "cycle-1"
+CSS_VERSION = "cycle-2"
 # Google tag (GA4). Same snippet as the hand-written pages; must sit right after <head>.
 GOOGLE_TAG = """<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFD2QR3K"></script>
 <script>
@@ -40,6 +40,8 @@ GOOGLE_TAG = """<script async src="https://www.googletagmanager.com/gtm.js?id=GT
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>"""
+
+INSTAGRAM_URL = "https://www.instagram.com/reve_health/"
 
 ORGANIZATION = {
     "@type": "Organization",
@@ -53,7 +55,7 @@ ORGANIZATION = {
     "address": {"@type": "PostalAddress", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US"},
     # Add every official profile here (X, Instagram, TikTok, LinkedIn...). sameAs is
     # how search engines and LLMs connect the brand to its accounts.
-    "sameAs": [APP_URL],
+    "sameAs": [APP_URL, INSTAGRAM_URL],
 }
 
 # Filled when related_guides names fewer than this many other guides.
@@ -350,6 +352,9 @@ def footer(guides: list[dict], current: str = "") -> str:
       <div class="footer-brand">
         <a href="/" aria-label="Reve home"><img src="/assets/reve-wordmark.png" alt="Reve" class="wordmark-img" width="87" height="26" loading="lazy"></a>
         <p class="foot-legal">© {COPYRIGHT_YEAR} Trendset Enterprises LLC · New York, USA</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/reve_health/" target="_blank" rel="noopener me" aria-label="Reve on Instagram" title="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /><path d="M8.5 12a3.5 3.5 0 1 0 7 0a3.5 3.5 0 0 0 -7 0" /><path d="M17 7v.01" /></svg></a>
+        </div>
       </div>
       <nav class="footer-groups" aria-label="Footer navigation">
 {group("explore", "Explore", PRODUCT_PAGES[:5] + [("/guides/", "Guides"), ("/faq/", "FAQ")])}
